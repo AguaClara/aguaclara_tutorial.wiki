@@ -7,7 +7,7 @@ plugins as necessary
 * Learn Atom basics such as: linting files, opening projects, refactoring variable
 and function names, find and replace text, opening the terminal, running code
 with Hydrogen
-* Learn about the wonderful packages that Atom provides that will benefit your work
+
 
 # Atom: Text Editor or IDE?
 Which program a coder decides to write their code in defines the tools at their
@@ -46,8 +46,26 @@ Hydrogen is an Atom package that provides an interactive coding environment that
 
 ## How do I install Hydrogen?
 There are two ways to install Hydrogen:
-* The first way involves installation through Atom's settings pane, which you can access through the menu bar or "Cmnd" + ",". Once you're in the installation tab, simply search for Hydrogen and click install.
+* The first way involves installation through Atom's settings pane, which you can access through the menu bar or "Cmnd" + "," or "Ctrl" + ",". Once you're in the installation tab, simply search for Hydrogen and click install.
 * The other way requires Shell Commands to be installed for Atom, which can be done from the menu bar. Once you've successfully done that, simply run `apm install hydrogen` in your Command Shell or Terminal.
 
 ## What are some resources for Hydrogen in case I get stuck?
 One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Within aguaclara_tutorial, there's a Hydrogen wiki page with all the basics consolidated into an easy-to-ready format that should help you get started with your work. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
+
+# Teletype for Atom
+## What is Teletype?
+In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a script in real time, just like Google Docs, but for code!
+
+## How do I install Teletype?
+Just like Hydrogen, there are two ways to install Teletype:
+* Using the settings pane, simply search for Teletype and click install.
+* Or through Terminal or Command Shell, type `apm install teletype`.
+
+## A Helpful Note About Teletype
+Since Teletype is in beta development, changes are constantly being made. These changes may be major or insignificant, and may not be backwards compatible between versions. To make sure Teletype is always working, your team should consistently check for and install updates to be on the same version and be connected.
+
+## Teletype Resources
+Like Hydrogen, the Internet is your greatest source for learning about and troubleshooting Teletype. A good starting point is the developer's [page](https://teletype.atom.io). Alternatively, you can check out the Teletype Tutorial wiki page within aguaclara_tutorial to learn about the basics.
+
+# GitHub for Atom
+Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the GitHub tutorial wiki page within aguaclara_tutorial. This page also has useful information about the different GitHub terminology.
