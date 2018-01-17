@@ -1,3 +1,5 @@
+![Atom Logo](http://www.prototypingwithframer.com/wp-content/uploads/2015/07/atom-logo.jpg)
+
 # Learning Objectives
 * Understand the difference between an IDE and a text editor
 * Understand how Atom plugins work and be able to search, install, and use the
