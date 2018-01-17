@@ -4,9 +4,8 @@
 * Understand the difference between an IDE and a text editor
 * Understand how Atom plugins work and be able to search, install, and use the
 plugins as necessary
-* Update Atom so that it is in sync with the official AguaClara sync-settings file
 * Learn Atom basics such as: linting files, opening projects, refactoring variable
-and function names, find and replace text,, opening the terminal, running code
+and function names, find and replace text, opening the terminal, running code
 with Hydrogen
 
 # Atom: Text Editor or IDE?
@@ -34,7 +33,14 @@ with our Version Control System (VCS)
 source technology
 * AguaClara can customize Atom to its unique coding environment and share that customization with all students to enable easy collaboration
 * Atom is blazingly fast
+* Atom supports Markdown, a new way for report writing
 
 [**To read more about why we chose atom and how to do most anything in Atom,
 check out the Atom Flight
 Manual!**](http://flight-manual.atom.io/getting-started/sections/why-atom/)
+
+# Hydrogen for Atom
+## What is Hydrogen and why is it important to us?
+Hydrogen is an interactive coding environment that works supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. For people who haven't had experience with Jupyter Notebooks, Hydrogen is analogous to a Wolfram Mathematica Notebook. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python!
+
+## How do I install Hydrogen?
