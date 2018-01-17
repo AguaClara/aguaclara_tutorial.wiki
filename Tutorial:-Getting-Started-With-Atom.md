@@ -7,6 +7,7 @@ plugins as necessary
 * Learn Atom basics such as: linting files, opening projects, refactoring variable
 and function names, find and replace text, opening the terminal, running code
 with Hydrogen
+* Learn about the wonderful packages that Atom provides that will benefit your work
 
 # Atom: Text Editor or IDE?
 Which program a coder decides to write their code in defines the tools at their
@@ -41,6 +42,12 @@ Manual!**](http://flight-manual.atom.io/getting-started/sections/why-atom/)
 
 # Hydrogen for Atom
 ## What is Hydrogen and why is it important to us?
-Hydrogen is an interactive coding environment that works supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. For people who haven't had experience with Jupyter Notebooks, Hydrogen is analogous to a Wolfram Mathematica Notebook. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python!
+Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. For people who haven't had experience with Jupyter Notebooks, Hydrogen is analogous to a Wolfram Mathematica Notebook. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Additionally, Hydrogen and Atom can be used to write research reports in Markdown.
 
 ## How do I install Hydrogen?
+There are two ways to install Hydrogen:
+* The first way involves installation through Atom's settings pane, which you can access through the menu bar or "Cmnd" + ",". Once you're in the installation tab, simply search for Hydrogen and click install.
+* The other way requires Shell Commands to be installed for Atom, which can be done from the menu bar. Once you've successfully done that, simply run `apm install hydrogen` in your Command Shell or Terminal.
+
+## What are some resources for Hydrogen in case I get stuck?
+One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Within aguaclara_tutorial, there's a Hydrogen wiki page with all the basics consolidated into an easy-to-ready format that should help you get started with your work. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
