@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Learning Objectives](#learning-objectives)
+- [Atom: Text Editor or IDE?](#atom-text-editor-or-ide)
+- [Hydrogen for Atom](#hydrogen-for-atom)
+  - [What is Hydrogen and why is it important to us?](#what-is-hydrogen-and-why-is-it-important-to-us)
+  - [How do I install Hydrogen?](#how-do-i-install-hydrogen)
+  - [What are some resources for Hydrogen in case I get stuck?](#what-are-some-resources-for-hydrogen-in-case-i-get-stuck)
+- [Teletype for Atom](#teletype-for-atom)
+  - [What is Teletype?](#what-is-teletype)
+  - [How do I install Teletype?](#how-do-i-install-teletype)
+  - [A Helpful Note About Teletype](#a-helpful-note-about-teletype)
+  - [Teletype Resources](#teletype-resources)
+- [GitHub for Atom](#github-for-atom)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ![Atom Logo](http://www.prototypingwithframer.com/wp-content/uploads/2015/07/atom-logo.jpg)
 
 # Learning Objectives
