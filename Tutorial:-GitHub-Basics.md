@@ -28,10 +28,13 @@ Now that the chef has written down the recipe, she will want to update the resta
 ## Merge Conflicts
 Now let's say two chefs were working on changing the recipe for the same sandwich simultaneously. One decides to add cheese to the BLT, while the other doesn't like tomato so he takes that out and puts in avocado instead. When they go to publish the recipe (push), the restaurant manager won't know which recipe to use. This is called a merge conflict. How a merge conflict is resolved is explained in more detail below.
 
+# Updating your Profile
+When you log in to GitHub, click on the icon in the top right. There should be a dropdown which has "Your profile" as one of the first options. Click there and then you'll be able to modify your profile settings. Please fill in your real name so that we will be able to quickly recognize who we're assigning issues to. After that feel free to change your settings however you'd like. Make sure to click the green update profile button at the bottom so the changes are saved.
+
 # Repositories
 ## Creating a Repository
 <!-- add photos so that people can follow along -->
-Creating a repository is simple. We'll do this through the GitHub website. <!-- add link to website -->
+Creating a repository is simple. We'll do this through the [GitHub Website](https://www.github.com). First go to the [AguaClara Team Page](https://github.com/AguaClara)
 
 ## Cloning a Repository
 
