@@ -33,10 +33,17 @@ When you log in to GitHub, click on the icon in the top right. There should be a
 
 # Repositories
 ## Creating a Repository
-<!-- add photos so that people can follow along -->
-Creating a repository is simple. We'll do this through the [GitHub Website](https://www.github.com). First go to the [AguaClara Team Page](https://github.com/AguaClara)
+Creating a repository is simple. We'll do this through the [GitHub Website](https://www.github.com). First go to the [AguaClara Team Page](https://github.com/AguaClara).
+
+![AguaClaraHomePage](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/AguaClaraHome.png)
+
+Now click on the green "New" button, and this will direct you to a repository creation page. Each subteam lead should create a repository with the name of their subteam. Put in a description of what your subteam does and check the create a README button. Now go ahead and click the green Create repository button.
+
+![CreateRepository](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/CreateRepo.png)
 
 ## Cloning a Repository
+Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
+This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green "Clone or download" button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise 
 
 # Resolving Merge Conflicts in GitHub
 <!-- add photos so that people can follow along -->
