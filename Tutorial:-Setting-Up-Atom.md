@@ -64,11 +64,8 @@ Manual!**](http://flight-manual.atom.io/getting-started/sections/why-atom/)
 Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Hydrogen also allows you to run Python code within any Markdown file.
 
 ## How do I install Hydrogen?
-You can run the Hydrogen installation through Atom's settings pane, which you can access through the menu bar or "Cmnd" + "," or "Ctrl" + ",". Once you're in the installation tab, simply search for Hydrogen and click install.
+You can run the Hydrogen installation through Atom's settings pane, which you can access through the menu bar or `Cmnd + ,` or `Ctrl + ,`. Once you're in the installation tab, simply search for Hydrogen and click install.
 
-
-## What are some resources for Hydrogen in case I get stuck?
-One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Within aguaclara_tutorial, there's a Hydrogen wiki page with all the basics consolidated into an easy-to-ready format that should help you get started with your work. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
 
 # Teletype for Atom
 ## What is Teletype?
@@ -81,8 +78,6 @@ Just like Hydrogen, navigate to the settings pane, search for Teletype and click
 ## A Helpful Note About Teletype
 Since Teletype is in beta development, changes are constantly being made. These changes may be major or insignificant, and may not be backwards compatible between versions. To make sure Teletype is always working, your team should consistently check for and install updates to be on the same version and be connected.
 
-## Teletype Resources
-Like Hydrogen, the Internet is your greatest source for learning about and troubleshooting Teletype. A good starting point is the developer's [page](https://teletype.atom.io). Alternatively, you can check out the Teletype Tutorial wiki page within aguaclara_tutorial to learn about the basics.
 
 # GitHub for Atom
 Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the GitHub tutorial wiki page within aguaclara_tutorial. This page also has useful information about the different GitHub terminology.
