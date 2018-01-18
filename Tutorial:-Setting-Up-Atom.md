@@ -42,7 +42,7 @@ Manual!**](http://flight-manual.atom.io/getting-started/sections/why-atom/)
 
 # Hydrogen for Atom
 ## What is Hydrogen and why is it important to us?
-Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. For people who haven't had experience with Jupyter Notebooks, Hydrogen is analogous to a Wolfram Mathematica Notebook. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Additionally, Hydrogen and Atom can be used to write research reports in Markdown.
+Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Hydrogen also allows you to run Python code within any Markdown file.
 
 ## How do I install Hydrogen?
 There are two ways to install Hydrogen:
