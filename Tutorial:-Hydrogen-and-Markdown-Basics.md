@@ -2,9 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Using Hydrogen in the context of AguaClara](#using-hydrogen-in-the-context-of-aguaclara)
+- [Using Hydrogen and Markdown in the context of AguaClara](#using-hydrogen-and-markdown-in-the-context-of-aguaclara)
 - [How do I write Python code in a `.md` file?](#how-do-i-write-python-code-in-a-md-file)
 - [Running the code with Hydrogen](#running-the-code-with-hydrogen)
+  - [`Hydrogen: Run`](#hydrogen-run)
+  - [`Hydrogen: Run All` and `Hydrogen: Run All Above`](#hydrogen-run-all-and-hydrogen-run-all-above)
+- [How do I know if my code has been executed by Hydrogen?](#how-do-i-know-if-my-code-has-been-executed-by-hydrogen)
 - [What are some resources for Hydrogen in case I get stuck?](#what-are-some-resources-for-hydrogen-in-case-i-get-stuck)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -35,7 +38,20 @@ print(myGreeting)
   * If you're on a line that begins a loop, `Hydrogen: Run` will evaluate the entire loop.
   * If you're on a blank line, `Hydrogen: Run` will run the first block of code above your current position.
 
+## `Hydrogen: Run All` and `Hydrogen: Run All Above`
+`Hydrogen: Run All` and `Hydrogen: Run All Above` are two useful functions that enable you to run an entire script without selecting all the code. Unfortunately, both commands are not supported within a `.md` file, and will only be helpful if you work out of a `.py` file.
 
+* To use `Hydrogen: Run All`, simply press `Cmnd + Cntrl + Enter` anywhere in your code.
+* To use `Hydrogen: Run All Above`, you'll have to use `Cmnd + Shift + P` to open the Atom palette and search for the command itself since it doesn't come with a keybinding by default.
+
+# How do I know if my code has been executed by Hydrogen?
+The great thing about Hydrogen is that it's incredibly easy to know if the Python code you wrote is syntactically correct and executable. If we look at the code I wrote above, and use `Hydrogen: Run` on the block, we'll get two things to show up. The first thing we'll see is a little check mark next to the line `myGreeting = 'Welcome to AguaClara!'`. This check indicates that Hydrogen has evaluated that code, but since that line is purely a variable assignment with no output, Hydrogen won't produce any output. In the line containing `print(myGreeting)`, Hydrogen outputs the string "Welcome to AguaClara!" because the `print()` function in Python produces an output.
+
+![GoodHydrogenRun](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/GoodHydrogenRun.png)
+
+Hydrogen will also tell you when your code is bad and won't execute by giving you the error message that any other Python interpreter would give if you attempted to run the same bad code. In the case of our sample code, I left out a single quote at the end of my message, so Python couldn't interpret it as a `string`, and Hydrogen told me what the syntax error was in the message.
+
+![BadHydrogenRun](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/BadHydrogenRun.png)
 
 # What are some resources for Hydrogen in case I get stuck?
 One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
