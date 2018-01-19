@@ -61,9 +61,7 @@ This is done by cloning the repository. Let's all clone the aguaclara_tutorial r
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
 
-![TopBar](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/GitHubTopBar.png)
-
-![TopBarTest]([Images/GitHubTopBar.png])
+![TopBarTest](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/GitHubTopBar.png)
 
 # Creating an Issue
 Creating an issue is as simple as editing the wiki. Just go to the `Issues` section on the top bar and then click `New issue`. Let's call the first issue for each subteam "Update the wiki". You should put a good enough description of the issue so that anyone could read it and begin working on the problem. Attaching images can help explain the issue better. You can also assign people to the issue and add it to a project (more on that later) on the right side.
