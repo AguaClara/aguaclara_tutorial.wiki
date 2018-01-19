@@ -56,12 +56,14 @@ Now click on the green `New` button, and this will direct you to a repository cr
 
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
-This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise copy the URL. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `Git Clone: Clone`. Paste the URL into the "Clone From" box and press `Clone`.
+This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise copy the URL. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `Git Clone: Clone`. Paste the URL into the `Clone From` box and press `Clone`.
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
 
 ![TopBar](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/GitHubTopBar.png)
+
+![TopBarTest]([Images/GitHubTopBar.png])
 
 # Creating an Issue
 Creating an issue is as simple as editing the wiki. Just go to the `Issues` section on the top bar and then click `New issue`. Let's call the first issue for each subteam "Update the wiki". You should put a good enough description of the issue so that anyone could read it and begin working on the problem. Attaching images can help explain the issue better. You can also assign people to the issue and add it to a project (more on that later) on the right side.
@@ -69,10 +71,15 @@ Creating an issue is as simple as editing the wiki. Just go to the `Issues` sect
 ![NewIssue](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/NewIssue.png)
 
 # Creating a Project
+First go to the `Projects` section of the top bar, then click `Create a project`. Now name your project and add a description. You can change the project template through the dropdown, but for the task map we'll use the blank template.
+
+![TaskMap](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/TaskMap.png)
+
+You can edit the columns to have whatever organization you'd like, but if you're not sure what would work best we'd suggest trying the example above. Once the columns are created, just click `+ Add cards` to search through the issues associated with your subteam's repository and add them to the project board.
 
 # Using Toggl
-<!-- add photos so that people can follow along -->
+To use Toggl, first install the plugin for your preferred browser. During installation be sure to enable permissions for github.com. Once Toggl is installed create an account
 
-# Resolving Merge Conflicts in GitHub
+# Resolving Merge Conflicts
 <!-- add photos so that people can follow along -->
 Most of you probably won't have merge conflicts, but if you do this is how to resolve them.
