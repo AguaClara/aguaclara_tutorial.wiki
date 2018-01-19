@@ -74,6 +74,6 @@ Perhaps the best part of Atom is GitHub integration, which comes installed with 
 # How do I install these great packages?
 The great part about your struggle with `sync-settings` is that it automatically installed all the packages that AguaClara will use when you set it up according to the [Atom IDE Installation Wiki](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation). If there are other great packages that you enjoy using, but aren't found in `sync-settings`, you can simply download them through the installation tab in Atom's settings. To navigate to the settings, you can use the menu bar, or use `Cmnd + ,` or `Cntrl + ,`. You should be brought to a page that looks like this:
 
-![InstallPackages](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/InstallPackages.png)
+![InstallPackages](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/InstallPackages.png)
 
 On this page, you can search for any package you like by simply typing in its name. If at any point you find a package that the whole team might benefit from, let us know and we'll consider adding it in!
