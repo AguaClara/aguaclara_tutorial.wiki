@@ -21,7 +21,7 @@ readme](https://atom.io/packages/sync-settings). (Note you can install either
 through the command line OR through Atom directly.)
 3. We will use the `Sync Settings: Fork` command in Atom to sync your Atom
 settings to the official settings for AguaClara. To run a command in Atom, open
-the command palette by pressing `cmd + shift + P` on mac, or `cntrl + shift + P`
+the command palette by pressing `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P`
 on Windows, and search for the `Sync Settings: Fork` command. Atom should prompt
 for a Gist ID. This ID will point to the [AguaClara Atom Settings
 Gist](https://gist.github.com/ethan92429/8cb1fed2721e41873e9bcb315c804579).

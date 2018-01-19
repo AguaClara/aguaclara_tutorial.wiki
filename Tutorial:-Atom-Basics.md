@@ -6,14 +6,11 @@
 - [Atom: Text Editor or IDE?](#atom-text-editor-or-ide)
 - [Hydrogen for Atom](#hydrogen-for-atom)
   - [What is Hydrogen and why is it important to us?](#what-is-hydrogen-and-why-is-it-important-to-us)
-  - [How do I install Hydrogen?](#how-do-i-install-hydrogen)
-  - [What are some resources for Hydrogen in case I get stuck?](#what-are-some-resources-for-hydrogen-in-case-i-get-stuck)
 - [Teletype for Atom](#teletype-for-atom)
   - [What is Teletype?](#what-is-teletype)
-  - [How do I install Teletype?](#how-do-i-install-teletype)
   - [A Helpful Note About Teletype](#a-helpful-note-about-teletype)
-  - [Teletype Resources](#teletype-resources)
 - [GitHub for Atom](#github-for-atom)
+- [How do I install these great packages?](#how-do-i-install-these-great-packages)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -65,16 +62,18 @@ Hydrogen is an Atom package that provides an interactive coding environment that
 
 # Teletype for Atom
 ## What is Teletype?
-In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a script in real time, just like Google Docs, but for code!
+In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a file in real time, just like Google Docs, but for code!
 
 ## A Helpful Note About Teletype
 Since Teletype is in beta development, changes are constantly being made. These changes may be major or insignificant, and may not be backwards compatible between versions. To make sure Teletype is always working, your team should consistently check for and install updates to be on the same version and be connected.
 
 
 # GitHub for Atom
-Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the GitHub tutorial wiki page within aguaclara_tutorial. This page also has useful information about the different GitHub terminology.
+Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the [GitHub Basics Wiki](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-GitHub-Basics) within aguaclara_tutorial. This page also has useful information about the different GitHub terminology and how to use GitHub in Atom.
 
-## How do I install these great packages?
+# How do I install these great packages?
 The great part about your struggle with `sync-settings` is that it automatically installed all the packages that AguaClara will use when you set it up according to the [Atom IDE Installation Wiki](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation). If there are other great packages that you enjoy using, but aren't found in `sync-settings`, you can simply download them through the installation tab in Atom's settings. To navigate to the settings, you can use the menu bar, or use `Cmnd + ,` or `Cntrl + ,`. You should be brought to a page that looks like this:
 
 ![InstallPackages](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/InstallPackages.png)
+
+On this page, you can search for any package you like by simply typing in its name. If at any point you find a package that the whole team might benefit from, let us know and we'll consider adding it in!
