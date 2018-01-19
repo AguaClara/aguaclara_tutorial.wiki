@@ -8,8 +8,14 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Sharing a Portal
+# How is Teletype different from Google Docs?
+For one thing, Google Docs doesn't support programming languages like Atom with Teletype can, but you already knew that. The other main difference between the two is the fact that Teletype requires someone to host a portal. These portals are secure and private, meaning the person hosting the portal can choose who has the power to work on the file. Each time you and your team members want to collaborate on one file, a new portal will have to be made.
 
+# Where can I access Teletype?
+On the bottom tool bar in Atom, you'll notice different icons on the far left and far right sides. The Teletype icon is a little antenna that looks like this: ![TeletypeIcon](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/TTeletypeIcon.png)
+
+# Sharing a Portal
+If your team
 
 # Joining a  Portal
 
