@@ -72,7 +72,7 @@ You can run the Hydrogen installation through Atom's settings pane, which you ca
 In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a script in real time, just like Google Docs, but for code!
 
 ## How do I install Teletype?
-Just like Hydrogen, navigate to the settings pane, search for Teletype and click install.
+Just like Hydrogen, navigate to the settings pane, search for Teletype within the installation tab and click install.
 
 
 ## A Helpful Note About Teletype
