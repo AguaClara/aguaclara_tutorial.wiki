@@ -42,7 +42,7 @@ My variable assignments from my first code block are recognized in my second cod
 ## `Hydrogen: Run`
 `Hydrogen: Run` is the most basic command for running your code, and will execute exactly what you tell it to. The quick keystroke to perform this action is `Cmnd + Enter` or `Cntrl + Enter`. There are several ways to use `Hydrogen: Run`.
 
-* **Selected Code:** If you've highlighted a block of code and performe `Hydrogen: Run`, the entire block of code will be executed.
+* **Selected Code:** If you've highlighted a block of code and perform `Hydrogen: Run`, the entire block of code will be executed.
 * **Current Block:** If you haven't highlighted any code, Hydrogen will attempt to run code on or before the line your cursor is on.
   * If you're on a line with a complete code expression, `Hydrogen: Run` will evaluate that line only.
   * If you're on a line that begins a loop, `Hydrogen: Run` will evaluate the entire loop.
