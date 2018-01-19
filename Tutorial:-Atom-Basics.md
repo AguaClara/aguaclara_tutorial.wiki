@@ -63,17 +63,9 @@ Manual!**](http://flight-manual.atom.io/getting-started/sections/why-atom/)
 ## What is Hydrogen and why is it important to us?
 Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Hydrogen also allows you to run Python code within any Markdown file.
 
-## How do I install Hydrogen?
-You can run the Hydrogen installation through Atom's settings pane, which you can access through the menu bar or `Cmnd + ,` or `Ctrl + ,`. Once you're in the installation tab, simply search for Hydrogen and click install.
-
-
 # Teletype for Atom
 ## What is Teletype?
 In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a script in real time, just like Google Docs, but for code!
-
-## How do I install Teletype?
-Just like Hydrogen, navigate to the settings pane, search for Teletype within the installation tab and click install.
-
 
 ## A Helpful Note About Teletype
 Since Teletype is in beta development, changes are constantly being made. These changes may be major or insignificant, and may not be backwards compatible between versions. To make sure Teletype is always working, your team should consistently check for and install updates to be on the same version and be connected.
@@ -81,3 +73,8 @@ Since Teletype is in beta development, changes are constantly being made. These 
 
 # GitHub for Atom
 Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the GitHub tutorial wiki page within aguaclara_tutorial. This page also has useful information about the different GitHub terminology.
+
+## How do I install these great packages?
+The great part about your struggle with `sync-settings` is that it automatically installed all the packages that AguaClara will use when you set it up according to the [Atom IDE Installation Wiki](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation). If there are other great packages that you enjoy using, but aren't found in `sync-settings`, you can simply download them through the installation tab in Atom's settings. To navigate to the settings, you can use the menu bar, or use `Cmnd + ,` or `Cntrl + ,`. You should be brought to a page that looks like this:
+
+![InstallPackages](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/InstallPackages.png)
