@@ -2,6 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [How is Teletype different from Google Docs?](#how-is-teletype-different-from-google-docs)
+- [Where can I access Teletype?](#where-can-i-access-teletype)
 - [Sharing a Portal](#sharing-a-portal)
 - [Joining a  Portal](#joining-a--portal)
 - [Teletype Resources](#teletype-resources)
