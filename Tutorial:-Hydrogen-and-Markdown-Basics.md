@@ -28,6 +28,16 @@ In your `.md` file, the resulting output will look something like this:
 myGreeting = 'Welcome to AguaClara!'
 print(myGreeting)
 ```
+
+Now lets say I want to insert a block of plain text like this sentence after a block of code, but decide that I want to continue developing my code after the plain text. Instead of starting a new code block and adding everything I previously coded in the old block into my new code block, I can simply continue writing my code where I left off. For example, say I want to append something to `myGreeting` in a code block after this paragraph. All I have to do to implement this is as follows:
+
+```python
+myNewGreeting = myGreeting + ' I hope you have a fun time!'
+print(myNewGreeting)
+```
+
+My variable assignments from my first code block are recognized in my second code block, meaning my assignments for `myGreeting` carries between the two blocks.
+
 # Running the code with Hydrogen
 ## `Hydrogen: Run`
 `Hydrogen: Run` is the most basic command for running your code, and will execute exactly what you tell it to. The quick keystroke to perform this action is `Cmnd + Enter` or `Cntrl + Enter`. There are several ways to use `Hydrogen: Run`.
