@@ -56,7 +56,7 @@ Now click on the green `New` button, and this will direct you to a repository cr
 
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
-This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise copy the URL. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for "Git Clone: Clone". Paste the URL into the "Clone From" box and press `Clone`
+This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise copy the URL. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `Git Clone: Clone`. Paste the URL into the "Clone From" box and press `Clone`
 
 # Creating a Wiki
 <!-- add photos so that people can follow along -->
