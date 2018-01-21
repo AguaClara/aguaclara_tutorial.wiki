@@ -41,18 +41,18 @@ Now that the chef has written down the recipe, she will want to update the resta
 ## Merge Conflicts
 Now let's say two chefs were working on changing the recipe for the same sandwich simultaneously. One decides to add cheese to the BLT, while the other doesn't like tomato so he takes that out and puts in avocado instead. When they go to publish the recipe (push), the restaurant manager won't know which recipe to use. This is called a merge conflict. How a merge conflict is resolved is explained in more detail below.
 
-# Updating your Profile
+# Updating Your Profile
 When you log in to GitHub, click on the icon in the top right. There should be a dropdown which has "Your profile" as one of the first options. Click there and then you'll be able to modify your profile settings. Please fill in your real name so that we will be able to quickly recognize who we're assigning issues to. After that feel free to change your settings however you'd like. Make sure to click the green update profile button at the bottom so the changes are saved.
 
 # Repositories
 ## Creating a Repository
 Creating a repository is simple. We'll do this through the [GitHub Website](https://www.github.com). First go to the [AguaClara Team Page](https://github.com/AguaClara).
 
-![AguaClaraHomePage](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/AguaClaraHome.png)
+![AguaClaraHomePage](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/AguaClaraHome.png)
 
 Now click on the green `New` button, and this will direct you to a repository creation page. Each subteam lead should create a repository with the name of their subteam. Put in a description of what your subteam does and check the create a README box. Now go ahead and click the green `Create repository` button.
 
-![CreateRepository](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/CreateRepo.png)
+![CreateRepository](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/CreateRepo.png)
 
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
@@ -66,12 +66,12 @@ Once you've created and cloned your repository the wiki will be created automati
 # Creating an Issue
 Creating an issue is as simple as editing the wiki. Just go to the `Issues` section on the top bar and then click `New issue`. Let's call the first issue for each subteam "Update the wiki". You should put a good enough description of the issue so that anyone could read it and begin working on the problem. Attaching images can help explain the issue better. You can also assign people to the issue and add it to a project (more on that later) on the right side.
 
-![NewIssue](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/NewIssue.png)
+![NewIssue](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/NewIssue.png)
 
 # Creating a Project
 First go to the `Projects` section of the top bar, then click `Create a project`. Now name your project and add a description. You can change the project template through the dropdown, but for the task map we'll use the blank template.
 
-![TaskMap](/Users/kjuan25/Documents/GitHub/aguaclara_tutorial.wiki/Images/TaskMap.png)
+![TaskMap](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/TaskMap.png)
 
 You can edit the columns to have whatever organization you'd like, but if you're not sure what would work best we'd suggest trying the example above. Once the columns are created, just click `+ Add cards` to search through the issues associated with your subteam's repository and add them to the project board.
 
