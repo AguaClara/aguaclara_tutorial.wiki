@@ -9,6 +9,7 @@
   - [`Hydrogen: Run All` and `Hydrogen: Run All Above`](#hydrogen-run-all-and-hydrogen-run-all-above)
 - [How do I know if my code has been executed by Hydrogen?](#how-do-i-know-if-my-code-has-been-executed-by-hydrogen)
 - [What are some resources for Hydrogen in case I get stuck?](#what-are-some-resources-for-hydrogen-in-case-i-get-stuck)
+- [What are some resources to learn about writing in Markdown?](#what-are-some-resources-to-learn-about-writing-in-markdown)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -65,3 +66,6 @@ Hydrogen will also tell you when your code is bad and won't execute by giving yo
 
 # What are some resources for Hydrogen in case I get stuck?
 One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
+
+# What are some resources to learn about writing in Markdown?
+Markdown is a really easy word processing language compared to LaTeX. Here's a great [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to learn about writing in Markdown.
