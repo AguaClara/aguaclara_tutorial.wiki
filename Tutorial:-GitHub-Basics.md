@@ -56,7 +56,7 @@ Now click on the green `New` button, and this will direct you to a repository cr
 
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
-This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. Copy the URL shown. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `GitHub: Clone`. Paste the URL into the `Clone From` box and put the path to your GitHub folder in the `To directory` box.
+This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. Copy the URL shown. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `GitHub: Clone`. Paste the URL into the `Clone From` box and put the path to your GitHub folder, e.g. for me it's `Users/Fletch/Documents/GitHub/aguaclara_tutorial`, in the `To directory` box.
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
@@ -83,5 +83,6 @@ To use Toggl, first install the plugin for your preferred browser. During instal
 Now if you open a GitHub issue there will be a red `Start timer` button that appears on the right side. You can specify what project the work falls under and add tags. When you're done working simply return to the issue and press stop timer. Now on toggl.com you can look at your dashboard to look at different graphs of how much time you've spent working on each issue.
 
 # Resolving Merge Conflicts
-<!-- add photos so that people can follow along -->
-Most of you probably won't have merge conflicts, but if you do this is how to resolve them.
+Most of you probably won't have merge conflicts, but if you do they're easy to resolve in Atom. When a merge conflict occurs during a push, Atom will pop up `Use me` buttons like in the picture below, and simply click on the button for the code block you'd like to keep.
+
+![MergeConflict](https://user-images.githubusercontent.com/401128/27737141-6f7ae2f6-5d7d-11e7-9312-87c8611e7328.png)
