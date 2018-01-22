@@ -8,7 +8,14 @@
 - [Python Guide](#python-guide)
   - [Basic math operations](#basic-math-operations)
   - [Basic logical operations](#basic-logical-operations)
-  - [Python `math` Package](#python-math-package)
+  - [Conditionals and loops](#conditionals-and-loops)
+    - [`if else` Statements](#if-else-statements)
+    - [`elif`](#elif)
+    - [`for` loops](#for-loops)
+    - [`while` loops](#while-loops)
+    - [Nested conditionals and loops](#nested-conditionals-and-loops)
+  - [Built-in Python functions](#built-in-python-functions)
+  - [Python `math` package](#python-math-package)
   - [Arrays and lists in Python](#arrays-and-lists-in-python)
   - [Advanced math functions](#advanced-math-functions)
   - [Units](#units)
@@ -97,7 +104,60 @@ x >= y # Returns true if x >= y, otherwise it returns false
 x <= y # Returns true if x <= y, otherwise it returns false
 ```
 
-## Python `math` Package
+## Conditionals and loops
+Just like MATLAB, Python has `if else` statements, `for` loops, and `while loops`.
+
+### `if else` Statements
+When writing an `if else` statement, your condition must always be followed by a colon `:`. This is what a good `if else` statement looks like:
+
+```python
+if x == 5:
+  print('x is 5')
+else:
+  print('x is not 5')
+```
+
+### `elif`
+If you have more than two conditions, you can add `elif` to add actions for your extra conditions.
+
+```python
+if x == 5:
+  print('x is 5')
+elif X == 6:
+  print('x is 6')
+else:
+  print('x is neither 5 nor 6')  
+```
+
+### `for` loops
+Like `if` statements, `for` loops must end with a colon `:` at the end of your header. You must also include an `in` when writing your header. When ending a for loop, you don't need an `end` statement like in MATLAB. However, any code written after the `for` and indented to the right of the `for` will be interpreted as Python to be executed within the loop. To start new code out side the loop, you must write your code such that it is no longer indented pas the `for`. A good `for` loop looks as such:
+
+```python
+for i in range(10):
+  print('i is now: ', i)
+
+for j in range(10):
+  print('j is now: ', j)
+  print('Iteration has ended') # This is bad because "Iteration has ended" will be printed 10 times
+```
+
+### `while` loops
+`while` loops in Python work exactly like in MATLAB, but with similar syntax as a Python `for` loop. A colon `:` is needed after your conditional, and indentation is important to separate code that's executed within the loop and code that's executed outside the loop. Below is what a `while` loop looks like.
+
+```python
+x = 0
+while x != 10:
+  print('x is ', x)
+  x = x + 1
+```
+
+### Nested conditionals and loops
+Nested conditionals and loops in Python work exactly like they do in MATLAB, but be sure to use correct Python syntax for your loops and conditionals.
+
+## Built-in Python functions
+Python has a lot of built-in functions that you can use to code. Read about the syntax and what they do [here](https://docs.python.org/3/library/functions.html).
+
+## Python `math` package
 Python also comes with a pre-installed math package with a whole assortment of different functions and mathematical values like `pi` and `e`. In order to use the package, you'll have to `import` the package at the start of your script. Below I've imported the math function.
 
 ```python
@@ -291,7 +351,7 @@ When coding for AguaClara, you should stick closely to our style guide and varia
 # Python practice and putting it all together
 There are a number of great resources to learn more about coding in Python on the Internet.
 * Cornell's CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
-  - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics
+  - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics.
 * [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
 * [StackOverFlow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
 
