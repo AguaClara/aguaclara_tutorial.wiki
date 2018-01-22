@@ -2,8 +2,297 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Syntax Guide](#syntax-guide)
+- [Why code in Python?](#why-code-in-python)
+- [Differences between Python and MATLAB](#differences-between-python-and-matlab)
+  - [Some helpful resources to transition between the two languages](#some-helpful-resources-to-transition-between-the-two-languages)
+- [Python Guide](#python-guide)
+  - [Basic math operations](#basic-math-operations)
+  - [Basic logical operations](#basic-logical-operations)
+  - [Python `math` Package](#python-math-package)
+  - [Arrays and lists in Python](#arrays-and-lists-in-python)
+  - [Advanced math functions](#advanced-math-functions)
+  - [Units](#units)
+  - [Writing a function in Python](#writing-a-function-in-python)
+  - [Plotting and pandas](#plotting-and-pandas)
+  - [`aide_design utility`](#aide_design-utility)
+  - [`aide_design physchem`](#aide_design-physchem)
+  - [`aide_design pipedatabase`](#aide_design-pipedatabase)
+- [AguaClara coding standards and variable naming](#aguaclara-coding-standards-and-variable-naming)
+- [Python practice and putting it all together](#python-practice-and-putting-it-all-together)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Syntax Guide
+# Why code in Python?
+Python is an incredibly powerful open-source programming language that's incredibly easy to use and learn. AguaClara is making the switch from Mathcad to Python in order to keep up with the times and stay true to our open-source philosophy. If you're on this Wiki page, chances are good that you're confused or feel uncomfortable around a new programming language. But that's ok! As long as you've learned how to program before, whether in MATLAB or any other language, there's very little difference in the programming methods. The only differences that you might detect are little nuances in syntax.
+
+# Differences between Python and MATLAB
+* **Indentation** - When writing functions or using statements, Python recognizes code blocks from the way they are indented. A code block is a group of statements that, together, perform a task. A block begins with a header that is followed by one or more statements that are indented with respect to the header. The indentation indicates to the Python interpreter, and to programmers that are reading the code, that the indented statements and the preceding header form a code block.
+* **Suppressing Statements** - Unlike MATLAB, you do not need a semi-colon to suppress a statement in Python.
+* **Indexing** - MATLAB starts at index 1 whereas Python starts at index 0.
+* **Functions**
+  - In MATLAB, functions are written by invoking the keyword `function`, the return parameter(s), the equal to sign, the function name and the input parameters. A function is terminated with `end`.
+  ```
+  function y = average(x)
+  if ~isvector(x)
+      error('Input must be a vector')
+  end
+  y = sum(x)/length(x);
+  end
+  ```
+  - In Python, functions can be written by using the keyword `def`, followed by the function name and then the input parameters in paranthesis followed by a colon. A function is terminated with `return`.
+  ```python
+  def average(x):
+     if ~isvector(x)
+         raise VocationError("Input must be a vector")
+     return sum(x)/length(x)
+  ```
+
+* **Statements** - `for` loops and `if` statements do not require the keyword "end" in Python. The loop header in MATLAB varies from that of Python. Check examples below:
+  - In MATLAB:
+  ```matlab
+  s = 10;                                               
+  H = zeros(s);                                                                  
+  for c = 1:s                                          
+    for r = 1:s                                         
+        H(r,c) = 1/(r+c-1);                                                  
+    end
+  end
+  ```
+  - In Python:
+  ```python
+  s = 10
+  H = []
+  for (r in range(s)):
+    for (c in range(s)):
+      H[r][c].append(1/(r + c - 1))
+  ```
+
+* **Printing in Python** - In Python printing is `print()`, whereas MATLAB uses `disp()`.
+
+## Some helpful resources to transition between the two languages
+* [Numpy for MATLAB users](https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html)
+* [Stepping from MATLAB to Python](http://stsievert.com/blog/2015/09/01/matlab-to-python/)
+* [Python for MATLAB Users, UC Boulder](http://researchcomputing.github.io/meetup_fall_2014/pdfs/fall2014_meetup13_python_matlab.pdf)
+
+# Python Guide
+## Basic math operations
+Python follows PEMDAS when performing basic math operations, but when you're working with a lot of math operations, use parentheses liberally as it will ensure the calculation is performed exactly how you want. The list below shows you these basic operations in Python language.
+
+```python
+3 + 4 # This is addition
+3 - 4 # This is subtraction
+3 / 4 # This is division
+3 ** 4 # This is raising to a power
+```
+
+## Basic logical operations
+When writing a conditional statement, you'll typically use logical operators to set the conditions for which a statement will be executed. These operators are shown in Python syntax as follows:
+
+```python
+x == y # Returns true if x and y are the same, otherwise it returns false
+x != y # Returns true if x and y are not the same, otherwise it returns false
+x > y # Returns true if x > y, otherwise it returns false
+x < y # Returns true if x < y, otherwise it returns false
+x >= y # Returns true if x >= y, otherwise it returns false
+x <= y # Returns true if x <= y, otherwise it returns false
+```
+
+## Python `math` Package
+Python also comes with a pre-installed math package with a whole assortment of different functions and mathematical values like `pi` and `e`. In order to use the package, you'll have to `import` the package at the start of your script. Below I've imported the math function.
+
+```python
+import math as m
+```
+
+Notice how I abbreviated the `math` package as `m`. This is because Python uses dot notation, so every time I want to use a function within `math`, I have to do `m.function()`, which is much simpler than using `math.function()`. For example, say I want to use `sin()` to get the value of sin(pi), I would have to call it like so:
+
+```python
+myValue = m.sin(m.pi)
+```
+The Python `math` package has a whole bunch of useful mathematical functions that you can read about [here](https://docs.python.org/3/library/math.html).
+
+## Arrays and lists in Python
+Python has no native array type. Instead, it has lists, which are defined using `[ ]`:
+
+```python
+myList = [0, 1, 2, 3]
+```
+
+In order to use arrays, we will utilize the NumPy package, which comes with the Anaconda installation. Like the `math` package, NumPy has to be imported into your code. Typically, we will import it as `np` as you will see in a lot of AguaClara code. To turn my list into an array, I would simply write this code:
+
+```python
+import numpy as np
+myArray = np.array(myList)
+```
+
+To make a 2D array, I can use the same `np.array()` command. Below is an example of how to make a 2D array.
+
+```python
+my2DArray = np.array([[1 ,2, 3], [4, 5, 6], [7, 8, 9]])
+```
+
+If I want to pull out a single row or column from my 2D array, I would do the following:
+
+```python
+my2DArray[:,1] # This will give me the middle column
+
+my2DArray[1,:] # This will give me the middle row
+```
+
+To find the length of a 1D array or size or shape of a 2D array, I can do the following:
+
+```python
+len(myArray) # This tells me the length of myArray
+
+np.size(my2DArray) # This tells me the size of my2DArray
+
+np.shape(my2DArray) # This tells me the dimensions of my2DArray
+```
+
+NumPy arrays also support units, which are mentioned later in this guide. If I wanted to apply units to my array, I would run this code:
+
+```python
+from aide_design.units import unit_registry as u
+myArrayUnits = myArray * u.m
+```
+
+Say I want an array of a specified size starting from 0, something that would be helpful for generating a plot. I could use `np.arange()` to do this. If I want an array from 0 to 9, or of size 10, I would simply run `np.arange(10)`. I can also specify two bounds and a step size if I want to have even greater control over my array. To do this, I would still use `np.arange()`, but with 3 inputs as such: `np.arange(low, high, step size)`, so `np.arange(0, 1, 0.1)` would give me an array from 0 to, but not including, 1 in 0.1 increments.
+
+NumPy has many capabilities, which I won't be able to discuss in-depth on the Wiki, but [here's](https://www.dataquest.io/blog/numpy-cheat-sheet/) a great guide to learn more about NumPy's power.
+
+## Advanced math functions
+In the rare case that your code requires something more than the basic math operations that Python has built-in, you can take advantage of the SciPy package, which also comes with Anaconda. SciPy is great for things like calculus, differential equations, linear algebra, and statistics. You can learn more about it [here](https://docs.scipy.org/doc/scipy/reference/).
+
+## Units
+In engineering, units are incredibly important to us. They help as a sanity check to confirm our answers or reveal problems with our solutions. We'll be using Pint. AguaClara has an AIDE package that includes a unit registry for all of our calculations. To install the package, simply run `pip install aide_design` in your Command Shell (PC) or Terminal (Mac). To update the package, use `pip install -U no-deps aide_design` or `sudo pip install aide_design --upgrade` if the other did not work.
+
+When we use units for our calculations, we'll have to import it. In all of the AguaClara design code, this will be done as follows:
+
+```python
+from aide_design.units import unit_registry as u
+```
+
+Now we are ready to use units. As an example of how to use them, say I want to define a flow rate with units of mL/s. I would simply do as follows:
+
+```python
+QPlant = 10 * u.mL / u.s
+```
+Let's say I want to convert the units to its metric base units m<sup>3</sup>/s. I can do this in two ways.
+
+```python
+# If I already know the base units, I can do this:
+QPlant.to(u.m ** 3 / u.s)
+
+# Or I can do this:
+QPlant.to_base_units()
+```
+Pint also includes constants, which you can find [here](https://github.com/hgrecco/pint/blob/master/pint/constants_en.txt).
+
+## Writing a function in Python
+During the semester, you may find yourself performing a repetitive calculation for which we don't have a function written in one of the `aide_design` modules. The most efficient way to perform the repetitive calculations is to write a function for it.
+
+These are the important steps to take when writing a function:
+* A function block always starts with `def` followed by the name of your function and parentheses.
+* In your parentheses go you input parameters or arguments.
+* After the parentheses, you must end with a colon `:`.
+* When you start adding to the body of your below your function header, there should be an indentation, which Atom will do for you.
+* A fruitful function, one in which we obtain a useable result, ends with a `return` statement.
+  - An empty `return` statement is the same thing as getting nothing back from your function that you can use later.
+* A good function always describes what it does in good detail.
+  - Your function should always start with a docstring, or `"""` followed by a description of what the function does, and end with `"""`.
+  - Comments using `#` should be used liberally to describe what a line does, and why it's being used.
+
+Say for example I want to write a function to determine the number of moles of an ideal gas given a pressure, volume, and temperature. I can do this in two ways as shown below.
+
+```python
+def nmoles(P, V, T):
+  """This function takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
+  n = P * V / (u.R * T.to(u.kelvin)).to_base_units()
+  return n
+
+def nmoles_alt(P, V, T):
+  """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
+  return (P * V / (u.R * T.to(u.kelvin)).to_base_units())
+```
+
+You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
+
+## Plotting and pandas
+A lot of us are comfortable plotting in Excel or MATLAB, but did you know Python has the same capabilities, and is just as good? With the `pandas` package, Python has the capability of opening and parsing data from a `.csv` file. You can then use this data with `matplotlib.pyplot` to plot your raw data. Anaconda automatically comes with these packages.
+
+In order to use these packages, we must `import` them like all others. For AguaClara code, you'll see them imported in this way:
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+```
+
+Using `pandas` to read and use data is relatively simple, and the developers have created nice tutorials on how to use the package [here](http://pandas.pydata.org/pandas-docs/stable/tutorials.html).
+
+Plotting in Python is relatively straight forward. Below is an example of how to plot the entrance length of fully developed flow of water with velocity of 1 m/s at room temperature as a function of pipe diameter, d.
+
+```python
+import numpy as np
+from aide_design import physchem as pc
+from aide_design import unit_registry as u
+
+xArray = u.Quantity(np.arange(0, 0.5, 0.01), u.m)
+
+@u.wraps(None, [u.m / u.s, u.m, u.m ** 2 / u.s], False)
+def re_flat_plate(velocity, dist, nu):
+  """This function calculates the Reynolds Number for flow past a plate using fluid velocity, plate length, and kinematic viscosity."""
+  return (velocity * dist / nu)
+
+plt.plot(xArray, 5 * xArray / np.sqrt(re_flat_plate(1, xArray, pc.viscosity_kinematic(293 * u.kelvin))), '-')
+plt.xlabel('Distance From Leading Edge (Meters)')
+plt.ylabel('Boundary Layer Thickness (Meters)')
+plt.title('Blasius Solution for Water at 293 K')
+plt.show()
+```
+
+When I run the above code, I get the following plot:
+
+![PlotExample](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/PlotExample.png)
+
+For more tutorials on plotting, check out this [page](https://matplotlib.org/users/pyplot_tutorial.html) or this [page](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python). You can also access a `matplotlib` cheatsheet [here](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Matplotlib_Cheat_Sheet.pdf).
+
+## `aide_design utility`
+The `aide_design` package comes with a utility module that contains some useful functions. In all of the AguaClara code, it is imported as such:
+
+```python
+from aide_design import utility as ut
+```
+
+One of the most useful functions is `ut.sig(x, n)` as Python has a tendency to give us more digits than we require. The function gives us our value `x` with `n` sig figs. We won't go in-depth as to what other functions there are, but you can read about them [here](https://github.com/AguaClara/aide_design/blob/master/utility.py).
+
+## `aide_design physchem`
+The `aide_design` also comes with a physchem module, which contains many important functions related to fluids, hydraulics, flocculation, and sedimentation. In all of the AguaClara code, it is imported as such:
+
+```python
+from aide_design import physchem as pc
+```
+
+To learn about what functions are included in this module, take a look at the script [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).
+
+## `aide_design pipedatabase`
+`aide_design` also includes a pipe database. This module includes functions related to pipe sizing, and is always imported as such:
+
+```python
+from aide_design import pipedatabase as pipe
+```
+
+You can learn about the different functions by looking [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
+
+# AguaClara coding standards and variable naming
+When coding for AguaClara, you should stick closely to our style guide and variable naming conventions.
+* For variable naming, check out [this Wiki page](https://github.com/AguaClara/aide_design/wiki/Variable-Naming).
+* For coding standards, check out [this Wiki page](https://github.com/AguaClara/aide_design/wiki/Standards).
+
+# Python practice and putting it all together
+There are a number of great resources to learn more about coding in Python on the Internet.
+* Cornell's CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
+  - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics
+* [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
+* [StackOverFlow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
+
+At this point, you are now ready to start coding for AguaClara. You and your team should take what you've learned from this short Wiki tutorial and the resources presented here to try to refactor one of your team's Mathcad files. You'll know if your code works if the results in Mathcad are the same as those produced using Python. If your team has no Mathcad files to refactor, try out the tutorial on this repository.
