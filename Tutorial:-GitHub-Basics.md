@@ -56,7 +56,7 @@ Now click on the green `New` button, and this will direct you to a repository cr
 
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
-This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. If you have GitHub desktop installed you can simply click "Open in Desktop." Otherwise copy the URL. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `Git Clone: Clone`. Paste the URL into the `Clone From` box and press `Clone`.
+This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. Copy the URL shown. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `GitHub: Clone`. Paste the URL into the `Clone From` box and put the path to your GitHub folder in the `To directory` box.
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
@@ -76,7 +76,11 @@ First go to the `Projects` section of the top bar, then click `Create a project`
 You can edit the columns to have whatever organization you'd like, but if you're not sure what would work best we'd suggest trying the example above. Once the columns are created, just click `+ Add cards` to search through the issues associated with your subteam's repository and add them to the project board.
 
 # Using Toggl
-To use Toggl, first install the plugin for your preferred browser. During installation be sure to enable permissions for github.com. Once Toggl is installed create an account
+To use Toggl, first install the plugin for your preferred browser. During installation be sure to enable permissions for github.com. Once Toggl is installed create an account.
+
+![StartTimer](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/StartTimer.png)
+
+Now if you open a GitHub issue there will be a red `Start timer` button that appears on the right side. You can specify what project the work falls under and add tags. When you're done working simply return to the issue and press stop timer. Now on toggl.com you can look at your dashboard to look at different graphs of how much time you've spent working on each issue.
 
 # Resolving Merge Conflicts
 <!-- add photos so that people can follow along -->
