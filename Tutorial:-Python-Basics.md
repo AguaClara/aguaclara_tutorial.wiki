@@ -9,7 +9,7 @@
   - [Basic math operations](#basic-math-operations)
   - [Basic logical operations](#basic-logical-operations)
   - [Conditionals and loops](#conditionals-and-loops)
-    - [`if else` Statements](#if-else-statements)
+    - [`if else` statements](#if-else-statements)
     - [`elif`](#elif)
     - [`for` loops](#for-loops)
     - [`while` loops](#while-loops)
@@ -107,7 +107,7 @@ x <= y # Returns true if x <= y, otherwise it returns false
 ## Conditionals and loops
 Just like MATLAB, Python has `if else` statements, `for` loops, and `while loops`.
 
-### `if else` Statements
+### `if else` statements
 When writing an `if else` statement, your condition must always be followed by a colon `:`. This is what a good `if else` statement looks like:
 
 ```python
