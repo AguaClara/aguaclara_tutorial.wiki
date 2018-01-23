@@ -308,7 +308,7 @@ Using `pandas` to read and use data is relatively simple, and the developers hav
 
 Plotting in Python is relatively straight forward. Below is an example of how to plot the entrance length of fully developed flow of water with velocity of 1 m/s at room temperature as a function of pipe diameter, d, using the Blasius Equation:
 
-$$ \delta = \frac{5x}{\sqrt{Re_x}} $$
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/BlasiusEq.png"  width=200>
 
 ```python
 import numpy as np
