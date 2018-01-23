@@ -18,12 +18,10 @@
   - [Python `math` package](#python-math-package)
   - [Arrays and lists in Python](#arrays-and-lists-in-python)
   - [Advanced math functions](#advanced-math-functions)
+  - [`aide_design` package](#aide_design-package)
   - [Units](#units)
   - [Writing a function in Python](#writing-a-function-in-python)
   - [Plotting and pandas](#plotting-and-pandas)
-  - [`aide_design utility`](#aide_design-utility)
-  - [`aide_design physchem`](#aide_design-physchem)
-  - [`aide_design pipedatabase`](#aide_design-pipedatabase)
 - [AguaClara coding standards and variable naming](#aguaclara-coding-standards-and-variable-naming)
 - [Python practice and putting it all together](#python-practice-and-putting-it-all-together)
 
@@ -212,7 +210,7 @@ np.shape(my2DArray) # This tells me the dimensions of my2DArray
 NumPy arrays also support units, which are mentioned later in this guide. If I wanted to apply units to my array, I would run this code:
 
 ```python
-from aide_design.units import unit_registry as u
+from aide_design.play import*
 myArrayUnits = myArray * u.m
 ```
 
@@ -223,14 +221,33 @@ NumPy has many capabilities, which I won't be able to discuss in-depth on the Wi
 ## Advanced math functions
 In the rare case that your code requires something more than the basic math operations that Python has built-in, you can take advantage of the SciPy package, which also comes with Anaconda. SciPy is great for things like calculus, differential equations, linear algebra, and statistics. You can learn more about it [here](https://docs.scipy.org/doc/scipy/reference/).
 
-## Units
-In engineering, units are incredibly important to us. They help as a sanity check to confirm our answers or reveal problems with our solutions. We'll be using Pint. AguaClara has an AIDE package that includes a unit registry for all of our calculations. To install the package, simply run `pip install aide_design` in your Command Shell (PC) or Terminal (Mac). To update the package, use `pip install -U no-deps aide_design` or `sudo pip install aide_design --upgrade` if the other did not work.
+## `aide_design` package
+AguaClara has a python package called `aide_design`, which comes with many useful modules including `unit_registry`, `physchem`, `utility`, and `pipedatabase`. The `unit_registry` module allows us to apply units to our calculations, which is talked about later. The `physchem` module comes with many pre-defined functions related to hydraulics, flocculation, and sedimentation to name a few. You can explore all the different functions and inputs along with what they calculate [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).The `utility` module comes with many functions that do useful things unrelated to the physical/chemical process of water treatment. An important function you can find in this module might be something like a sig-fig function. To explore the different functions available, go [here](https://github.com/AguaClara/aide_design/blob/master/utility.py). Lastly, the `pipedatabase` module contains many functions related to pipe sizing. You can check out the different functions available [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
 
-When we use units for our calculations, we'll have to import it. In all of the AguaClara design code, this will be done as follows:
+To install the package, simply run `pip install aide_design` in your Command Shell (PC) or Terminal (Mac). To update the package, use `pip install -U no-deps aide_design` or `sudo pip install aide_design --upgrade` if the other did not work.
+
+In order to use these modules within your Python script, you'll have to import them. At the start of your Python code, you should write the line of code as shown below to take advantage of the packages:
 
 ```python
-from aide_design.units import unit_registry as u
+from aide_design.play import*
 ```
+
+In all code written for AguaClara, the modules are always specified using dot notation with abbreviations for the module names. Here's a quick guide for what the abbreviations are:
+
+* `pc` is used to abbreviate the `physchem` module
+* `u` is used to abbreviate the `unit_registry` module
+* `ut` is used to abbreviate the `utility` module
+* `pipe` is used to abbreviate the `pipedatabase` module
+
+When I want to use a function or something from these modules, I have to use dot notation. For example, if I want to make use of a Reynolds Number function in `physchem`, I would do this:
+
+```python
+pc.re_pipe(1, 1, 1) # Note that the 1s are the function's respective inputs (Flow Rate, Pipe Diameter, and Kinematic Viscosity)
+```
+
+
+## Units
+In engineering, units are incredibly important to us. They help as a sanity check to confirm our answers or reveal problems with our solutions. We'll be using Pint. The `aide_design` package that you installed comes with the necessary units module. When you use the import code as shown in the `aide_design` packages section of this Wiki, your script will have access to the unit registry.
 
 Now we are ready to use units. As an example of how to use them, say I want to define a flow rate with units of mL/s. I would simply do as follows:
 
@@ -295,8 +312,7 @@ Plotting in Python is relatively straight forward. Below is an example of how to
 
 ```python
 import numpy as np
-from aide_design import physchem as pc
-from aide_design import unit_registry as u
+from aide_design.play import*
 
 xArray = u.Quantity(np.arange(0, 0.5, 0.01), u.m)
 
@@ -318,32 +334,6 @@ When I run the above code, I get the following plot:
 
 For more tutorials on plotting, check out this [page](https://matplotlib.org/users/pyplot_tutorial.html) or this [page](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python). You can also access a `matplotlib` cheatsheet [here](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Matplotlib_Cheat_Sheet.pdf).
 
-## `aide_design utility`
-The `aide_design` package comes with a utility module that contains some useful functions. In all of the AguaClara code, it is imported as such:
-
-```python
-from aide_design import utility as ut
-```
-
-One of the most useful functions is `ut.sig(x, n)` as Python has a tendency to give us more digits than we require. The function gives us our value `x` with `n` sig figs. We won't go in-depth as to what other functions there are, but you can read about them [here](https://github.com/AguaClara/aide_design/blob/master/utility.py).
-
-## `aide_design physchem`
-The `aide_design` also comes with a physchem module, which contains many important functions related to fluids, hydraulics, flocculation, and sedimentation. In all of the AguaClara code, it is imported as such:
-
-```python
-from aide_design import physchem as pc
-```
-
-To learn about what functions are included in this module, take a look at the script [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).
-
-## `aide_design pipedatabase`
-`aide_design` also includes a pipe database. This module includes functions related to pipe sizing, and is always imported as such:
-
-```python
-from aide_design import pipedatabase as pipe
-```
-
-You can learn about the different functions by looking [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
 
 # AguaClara coding standards and variable naming
 When coding for AguaClara, you should stick closely to our style guide and variable naming conventions.
