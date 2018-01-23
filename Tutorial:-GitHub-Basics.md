@@ -63,6 +63,7 @@ Now click on the green `New` button, and this will direct you to a repository cr
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
 This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. Copy the URL shown. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `GitHub: Clone`. Paste the URL into the `Clone From` box and put the path to your GitHub folder, e.g. for me it's `Users/Fletch/Documents/GitHub/aguaclara_tutorial`, in the `To directory` box.
+[Here](https://knowledge.autodesk.com/community/screencast/cd8c1cb7-511e-45aa-a7b6-7af02b868bd0) is a video demonstrating this. 
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
