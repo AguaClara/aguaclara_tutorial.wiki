@@ -9,14 +9,20 @@
   - [Commit](#commit)
   - [Push](#push)
   - [Merge Conflicts](#merge-conflicts)
-- [Updating your Profile](#updating-your-profile)
+- [Updating Your Profile](#updating-your-profile)
 - [Repositories](#repositories)
   - [Creating a Repository](#creating-a-repository)
   - [Cloning a Repository](#cloning-a-repository)
-- [Creating a Wiki](#creating-a-wiki)
+- [Editing a Wiki](#editing-a-wiki)
 - [Creating an Issue](#creating-an-issue)
+- [Creating a Project](#creating-a-project)
+- [How to use GitHub in Atom](#how-to-use-github-in-atom)
+  - [Adding a project folder](#adding-a-project-folder)
+  - [Navigating branches](#navigating-branches)
+  - [Pushing and pulling](#pushing-and-pulling)
+  - [Committing](#committing)
 - [Using Toggl](#using-toggl)
-- [Resolving Merge Conflicts in GitHub](#resolving-merge-conflicts-in-github)
+- [Resolving Merge Conflicts](#resolving-merge-conflicts)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -74,6 +80,43 @@ First go to the `Projects` section of the top bar, then click `Create a project`
 ![TaskMap](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/TaskMap.png)
 
 You can edit the columns to have whatever organization you'd like, but if you're not sure what would work best we'd suggest trying the example above. Once the columns are created, just click `+ Add cards` to search through the issues associated with your subteam's repository and add them to the project board.
+
+# How to use GitHub in Atom
+The wonderful part about Atom is that GitHub is integrated directly into it. The GitHub GUI in Atom makes all of the Git commands easy to use.
+
+## Adding a project folder
+Before you can start working on a project, you'll have to add the project folder to Atom. Project folders are the same things as repositories, so every time you add a project folder, you're adding the entire repository to Atom. To add a project forlder, use `Cmnd + Shift + O` or `Cntrl + Shift + O`, and navigate to the repository you wish to work out of. Your project will then appear in a side bar within the Atom interface. Clicking on it enables you to open any file within the repository.
+
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/GitProject.png" height=600>
+
+## Navigating branches
+On the bottom right hand corner of Atom, there's a toolbar with many different icons. One of them shows what branch your file is in within a given repository. It should look something like this:
+
+![Branch](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Branch.png)
+
+Clicking on that icon will being up a window that allows you to switch branches and create a new branch.
+![SwitchNewBranch](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/SwitchNewBranch.png)
+
+## Pushing and pulling
+On the same toolbar as the branch icon, there's an icon that enables you to push, pull, or fetch. It looks like this:
+
+![PushPullIcon](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/PushPullIcon.png)
+
+Clicking on it will give you a window to push or pull.
+
+![PushPullWindow](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/PushPullWindow.png)
+
+## Committing
+To open the GitHub commit GUI, use `Cntrl + Shift + 9`, or find it in `Toggle Git Tab` within `GitHub` under the `Packages` tab in the menu bar. The GUI looks like this:
+
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/GitGUI.png" height=700>
+
+When you save a file that's in one of the repositories your working on using `Save As`, `Cmnd + S`, or `Cntrl + S`, the file name will appear uder the `Unstaged Changes` tab. In order to commit your files, you first have to stage them either using the `Stage All` button or selecting the files you want to stage and staging them using a right click on the file name. Once you've done that, the files will appear under `Staged Changes`.
+
+You won't be able to commit your file until you write your `Commit message`, so make sure you fill it out with detailed info about the changes made to the files. Once you've filled out your message, you can click `Commit`. After committing, you're ready to push!
+
+If you ever want to modify a commit, click `Ammend`, and you can change anything you want about the last commit you made.
+
 
 # Using Toggl
 To use Toggl, first install the plugin for your preferred browser. During installation be sure to enable permissions for github.com. Once Toggl is installed create an account.
