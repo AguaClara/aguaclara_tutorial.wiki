@@ -44,7 +44,7 @@ Python is an incredibly powerful open-source programming language that's incredi
   y = sum(x)/length(x);
   end
   ```
-  - In Python, functions can be written by using the keyword `def`, followed by the function name and then the input parameters in paranthesis followed by a colon. A function is terminated with `return`.
+  - In Python, functions can be written by using the keyword `def`, followed by the function name and then the input parameters in parentheses followed by a colon. A function is terminated with `return`.
   ```python
   def average(x):
      if ~isvector(x)
