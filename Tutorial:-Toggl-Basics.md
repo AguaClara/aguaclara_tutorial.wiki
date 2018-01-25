@@ -71,8 +71,11 @@ Once you're about to **start a new task**, follow these steps to start tracking 
 ![Writing Task Description GIF](https://media.giphy.com/media/xT1R9MRBnCAiA14r2E/giphy.gif)
 
 3. Click the folder icon, make sure you're on the "AguaClara" workspace, and select your subteam "Project".
+
 ![Workspace and Project Selection GIF](https://media.giphy.com/media/l3diY5Uf3pmOH4QRa/giphy.gif)
+
 4. Click the green play icon to start tracking time and start working.
+
 5. When you're finished with the task, click the red stop button to stop tracking time. The task should appear on your activity log.
 ![Stop Timer GIF](https://media.giphy.com/media/26wkSiv6VBufTpWuc/giphy.gif)
 
