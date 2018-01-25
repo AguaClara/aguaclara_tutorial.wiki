@@ -282,14 +282,17 @@ These are the important steps to take when writing a function:
 Say for example I want to write a function to determine the number of moles of an ideal gas given a pressure, volume, and temperature. I can do this in two ways as shown below.
 
 ```python
+from aide_design.play import*
 def nmoles(P, V, T):
   """This function takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  n = P * V / (u.R * T.to(u.kelvin)).to_base_units()
+  n = (P.to(u.atm) * V.to(u.liter) / u.R * T.to(u.kelvin)).to_base_units()
   return n
+
 
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  return (P * V / (u.R * T.to(u.kelvin)).to_base_units())
+  return (P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin)).to_base_units())
+
 ```
 
 You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
