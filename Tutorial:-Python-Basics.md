@@ -342,6 +342,7 @@ When coding for AguaClara, you should stick closely to our style guide and varia
 
 # Python practice and putting it all together
 There are a number of great resources to learn more about coding in Python on the Internet.
+* In this repository, there is an interactive tutorial that contains some coding practice problems that supplements this Wiki.
 * Cornell's CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
   - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics.
 * [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
