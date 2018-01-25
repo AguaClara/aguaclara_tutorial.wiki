@@ -282,14 +282,17 @@ These are the important steps to take when writing a function:
 Say for example I want to write a function to determine the number of moles of an ideal gas given a pressure, volume, and temperature. I can do this in two ways as shown below.
 
 ```python
+from aide_design.play import*
 def nmoles(P, V, T):
   """This function takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  n = P * V / (u.R * T.to(u.kelvin)).to_base_units()
+  n = (P.to(u.atm) * V.to(u.liter) / u.R * T.to(u.kelvin)).to_base_units()
   return n
+
 
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  return (P * V / (u.R * T.to(u.kelvin)).to_base_units())
+  return ((P.to(u.atm) * V.to(u.liter) / u.R * T.to(u.kelvin)).to_base_units())
+
 ```
 
 You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
@@ -342,9 +345,11 @@ When coding for AguaClara, you should stick closely to our style guide and varia
 
 # Python practice and putting it all together
 There are a number of great resources to learn more about coding in Python on the Internet.
+* In this repository, there is an interactive tutorial that contains some coding practice problems that supplements this Wiki.
 * Cornell's CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
   - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics.
 * [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
 * [StackOverFlow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
+* Websites like [Code Academy](https://www.codecademy.com/catalog/subject/web-development) and [Learn Python](https://www.learnpython.org) have great interactive tutorials to learn how to code in Python.
 
 At this point, you are now ready to start coding for AguaClara. You and your team should take what you've learned from this short Wiki tutorial and the resources presented here to try to refactor one of your team's Mathcad files. You'll know if your code works if the results in Mathcad are the same as those produced using Python. If your team has no Mathcad files to refactor, try out the tutorial on this repository.
