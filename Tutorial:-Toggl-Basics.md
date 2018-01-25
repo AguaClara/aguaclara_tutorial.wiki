@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is Toggl?](#what-is-toggl)
+- [Toggl Organization](#toggl-organization)
+- [First Things First](#first-things-first)
+  - [Creating an Account](#creating-an-account)
+  - [Finding Your Subteam](#finding-your-subteam)
+  - [Download the Chrome Extension](#download-the-chrome-extension)
+- [Logging Your Hours](#logging-your-hours)
+  - [Toggl Website](#toggl-website)
+  - [Toggl Button for Chrome](#toggl-button-for-chrome)
+- [Cool, what else can I do on Toggl?](#cool-what-else-can-i-do-on-toggl)
+  - [Dashboard](#dashboard)
+- [Toggl Everywhere](#toggl-everywhere)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # What is Toggl?
 Toggl is a web-based time tracking tool that allows the user to log time spent on any task at the click of a button. Toggl can be used on a variety of devices from Windows computers to iPhones. With Toggl, you'll be able to easily log your weekly 10 hours anywhere on the web!
 
