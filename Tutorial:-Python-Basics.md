@@ -346,5 +346,6 @@ There are a number of great resources to learn more about coding in Python on th
   - You can learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics.
 * [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
 * [StackOverFlow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
+* Websites like [Code Academy](https://www.codecademy.com/catalog/subject/web-development) and [Learn Python](https://www.learnpython.org) have great interactive tutorials to learn how to code in Python.
 
 At this point, you are now ready to start coding for AguaClara. You and your team should take what you've learned from this short Wiki tutorial and the resources presented here to try to refactor one of your team's Mathcad files. You'll know if your code works if the results in Mathcad are the same as those produced using Python. If your team has no Mathcad files to refactor, try out the tutorial on this repository.
