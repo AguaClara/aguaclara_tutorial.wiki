@@ -88,9 +88,11 @@ on your extensions toolbar in Chrome. If you click on that <img src="https://goo
 To **start a new task**:
 
 1. Click on "Start New".
+
 ![Start New GIF](https://media.giphy.com/media/3o6nUXEsCYVvKb9rDW/giphy.gif)
 
 2. Write a description of your task and select your subteam "Project" under AguaClara.
+
 ![Writing Description with Button GIF](https://media.giphy.com/media/l3diKfxsS25N7o3tu/giphy.gif)
 
 3. Click "Done". _The grey Toggl button should now be red._
