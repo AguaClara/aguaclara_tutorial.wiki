@@ -291,7 +291,7 @@ def nmoles(P, V, T):
 
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  return (P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin)).to_base_units())
+  return ((P.to(u.atm) * V.to(u.liter) / u.R * T.to(u.kelvin)).to_base_units())
 
 ```
 
