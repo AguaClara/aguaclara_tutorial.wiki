@@ -41,7 +41,7 @@ Once you are added to our Toggl team, you'll receive an **email in your Cornell 
 After you've registered, you should automatically be added to the AguaClara Toggl Team. You can check this at the bottom left corner. If you are in the AguaClara workspace, AguaClara should appear under your name. Otherwise, click your name and AguaClara should show up under "Workspaces".
 
 ## Finding Your Subteam
-You should have been added to your subteam "Project". You can find your subteam "Project" by clicking "Projects" under "Manage" on the left sidebar. You will only be able to see your own subteam on the "Projects" page.
+After registering, you will be added to your subteam "Project". You can find your subteam "Project" by clicking "Projects" under "Manage" on the left sidebar. You will only be able to see your own subteam on the "Projects" page.
 
 If you click into your subteam name, your page should look like this:
 
