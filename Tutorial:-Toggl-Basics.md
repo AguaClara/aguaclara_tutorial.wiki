@@ -103,6 +103,20 @@ To **continue your previous task**, click "Continue Latest" and Toggl will immed
 
 # Cool, what else can I do on Toggl?
 
+## Github Integration
+
+Toggl makes your life easier in so many ways. One of those ways is being easily accessible from a wide selection of websites! We're going to be using a lot of Github in AguaClara, so here we'll talk about how we can give Toggl permission to appear in Github issues.
+
+1. Click on the Toggl button in Chrome and open up settings. You should be in the "Permissions" tab now.
+
+2. Scroll through the websites and click on github&#46;com OR if you're feeling like you want Toggl on absolutely everything possible... just click "Enable All".
+
+![Toggl Permissions Tab](https://goo.gl/xxySX2)
+
+Tada! Now you should be able to see the lovely red Toggl button in Github when you open up an issue.
+
+![Toggl Infiltrates Github](https://goo.gl/eqw5vF)
+
 ## Dashboard
 
 One of the coolest features about Toggl is the "Dashboard" interface. On the Dashboard, you can see a detailed report of what you've been working on this week and for how long, as well as what your team has been working on. For subteam leads, this feature will be incredibly helping in managing accountability of each member of the team. But in general, this is a great way for any team member to get a better idea of whether or not they are putting in the appropriate amount of time into work for the team.
