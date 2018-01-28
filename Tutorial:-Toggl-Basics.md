@@ -12,6 +12,7 @@
   - [Toggl Website](#toggl-website)
   - [Toggl Button for Chrome](#toggl-button-for-chrome)
 - [Cool, what else can I do on Toggl?](#cool-what-else-can-i-do-on-toggl)
+  - [Github Integration](#github-integration)
   - [Dashboard](#dashboard)
 - [Toggl Everywhere](#toggl-everywhere)
 
