@@ -19,7 +19,7 @@ For Windows users, the best results come from a clean installation of Anaconda. 
 
 ![AnacondaWindowsInstall](https://user-images.githubusercontent.com/8585379/34488291-e6dc3a74-efa5-11e7-9559-3b046d3afd2a.png)
 
-(***Note: The image is for Anaconda2, but we'll always use Anaconda3. You should still get this option for Anaconda3***)
+***(Note: The image is for Anaconda2, but we'll always use Anaconda3. You should still get this option for Anaconda3)***
 
 ## Mac Users
 For Mac users, the process is slightly different. Once you've installed Atom and Anaconda, go to Atom and press `Cmnd + Shift + P`. Type into the search bar "`init`". The result you should click on is `Application: Open Your Init Script`. At this point, an `init.coffee` file will open. You'll want to copy this piece of code into the file:
