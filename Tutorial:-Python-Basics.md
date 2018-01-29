@@ -270,7 +270,7 @@ During the semester, you may find yourself performing a repetitive calculation f
 
 These are the important steps to take when writing a function:
 * A function block always starts with `def` followed by the name of your function and parentheses.
-* In your parentheses go you input parameters or arguments.
+* In your parentheses go your input parameters or arguments.
 * After the parentheses, you must end with a colon `:`.
 * When you start adding to the body of your below your function header, there should be an indentation, which Atom will do for you.
 * A fruitful function, one in which we obtain a useable result, ends with a `return` statement.
@@ -284,18 +284,18 @@ Say for example I want to write a function to determine the number of moles of a
 ```python
 def nmoles(P, V, T):
   """This function takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  P = P * u.atm
-  V = V * u.liter
-  T = T * u.kelvin
+  P = P * u.atm # Applies units to pressure
+  V = V * u.liter # Applies units to volume
+  T = T * u.kelvin # Applies units to temperature
   n = (P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin))).to_base_units()
   return n
 
 
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  P = P * u.atm
-  V = V * u.liter
-  T = T * u.kelvin
+  P = P * u.atm # Applies units to pressure
+  V = V * u.liter # Applies units to volume
+  T = T * u.kelvin # Applies units to temperature
   return ((P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin))).to_base_units())
 ```
 
