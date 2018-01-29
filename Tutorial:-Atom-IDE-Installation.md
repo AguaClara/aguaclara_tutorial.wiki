@@ -2,16 +2,17 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Using Anaconda packages in Atom](#using-anaconda-packages-in-atom)
+- [Using Anaconda Packages in Atom](#using-anaconda-packages-in-atom)
   - [PC Users](#pc-users)
   - [Mac Users](#mac-users)
+- [Installing the `aide_design` Package for AguaClara](#installing-the-aide_design-package-for-aguaclara)
 - [Setting Up Atom for AguaClara Development](#setting-up-atom-for-aguaclara-development)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ![Atom Logo](http://www.prototypingwithframer.com/wp-content/uploads/2015/07/atom-logo.jpg)
 
-# Using Anaconda packages in Atom
+# Using Anaconda Packages in Atom
 In order to take advantage to some amazing Python packages that Anaconda provides, we'll have to do some manipulation for Atom to detect and use these great packages.
 
 ## PC Users
@@ -29,6 +30,10 @@ process.env.PATH = ['/Users/kjuan25/anaconda3/bin/', process.env.PATH].join(':')
 
 In your file, be sure to replace `/Users/kjuan25/anaconda3/bin/` with the location of your bin file within the Anaconda folder. You can find this by opening Terminal and typing `which python`. You should be sure to omit the `python` after `.../bin/`. Once the code has been pasted into the `init.coffee` file, save the file, close it, and restart Atom.
 
+# Installing the `aide_design` Package for AguaClara
+AguaClara has a python package called `aide_design`, which comes with many useful modules including `unit_registry`, `physchem`, `utility`, and `pipedatabase`. The `unit_registry` module allows us to apply units to our calculations, which is talked about later. The `physchem` module comes with many pre-defined functions related to hydraulics, flocculation, and sedimentation to name a few. You can explore all the different functions and inputs along with what they calculate [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).The `utility` module comes with many functions that do useful things unrelated to the physical/chemical process of water treatment. To explore the different functions available, go [here](https://github.com/AguaClara/aide_design/blob/master/utility.py). Lastly, the `pipedatabase` module contains many functions related to pipe sizing. You can check out the different functions available [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
+
+To install the package, simply run `pip install aide_design` in your Command Shell (PC) or Terminal (Mac). To update the package, use `pip install -U no-deps aide_design` or `sudo pip install aide_design --upgrade` if the other did not work.
 
 # Setting Up Atom for AguaClara Development
 Below are the steps for installing atom and syncing your settings/ package list
