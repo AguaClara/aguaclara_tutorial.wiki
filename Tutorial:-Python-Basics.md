@@ -224,6 +224,8 @@ In the rare case that your code requires something more than the basic math oper
 ## `aide_design` package
 AguaClara has a python package called `aide_design`, which comes with many useful modules including `unit_registry`, `physchem`, `utility`, and `pipedatabase`. The `unit_registry` module allows us to apply units to our calculations, which is talked about later. The `physchem` module comes with many pre-defined functions related to hydraulics, flocculation, and sedimentation to name a few. You can explore all the different functions and inputs along with what they calculate [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).The `utility` module comes with many functions that do useful things unrelated to the physical/chemical process of water treatment. To explore the different functions available, go [here](https://github.com/AguaClara/aide_design/blob/master/utility.py). Lastly, the `pipedatabase` module contains many functions related to pipe sizing. You can check out the different functions available [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
 
+In addition to the modules developed by AguaClara, the `aide_design` package imports third party packages that are useful for calculations and data manipulation. These include `numpy`, which is useful for arrays, `matplotlib`, which is used for plotting, and `pandas`, which can be used to extract data from files like a `.csv`.
+
 To install the package, simply run `pip install aide_design` in your Command Shell (PC) or Terminal (Mac). To update the package, use `pip install -U no-deps aide_design` or `sudo pip install aide_design --upgrade` if the other did not work.
 
 In order to use these modules within your Python script, you'll have to import them. At the start of your Python code, you should write the line of code as shown below to take advantage of the packages:
@@ -238,6 +240,14 @@ In all code written for AguaClara, the modules are always specified using dot no
 * `u` is used to abbreviate the `unit_registry` module
 * `ut` is used to abbreviate the `utility` module
 * `pipe` is used to abbreviate the `pipedatabase` module
+* `exp` is used to abbreviate the `expert_inputs` module
+* `mat` is used to abbreviate the `materials_database` mmodule
+* `k` is used to abbreviate the `k_value_of_reductions_utility` module
+* `pipline` is used to abbreviate the `pipeline_utility` module
+* `np` is used to abbreviate the NumPy package
+* `pd` is used to abbreviate the Pandas package
+* `plt` is used to abbreviate MatPlotLib's plotting module
+
 
 When I want to use a function or something from these modules, I have to use dot notation. For example, if I want to make use of a Reynolds Number function in `physchem`, I would do this:
 
@@ -287,16 +297,15 @@ def nmoles(P, V, T):
   P = P * u.atm # Applies units to pressure
   V = V * u.liter # Applies units to volume
   T = T * u.kelvin # Applies units to temperature
-  n = (P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin))).to_base_units()
+  n = (P * V / (u.R * T)).to_base_units() # Calculates the number of moles
   return n
-
 
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
   P = P * u.atm # Applies units to pressure
   V = V * u.liter # Applies units to volume
   T = T * u.kelvin # Applies units to temperature
-  return ((P.to(u.atm) * V.to(u.liter) / (u.R * T.to(u.kelvin))).to_base_units())
+  return ((P * V / (u.R * T)).to_base_units())
 ```
 
 You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
