@@ -17,3 +17,8 @@ I think this error comes from the fact that by running an if-else statement line
 ![IfElseSolution](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/IfElse2.png)
 
 # Linter/Pycodestyle and Teletype
+When editing Python code while using Teletype you may see an error similar to the one in the picture below. This error stems from something Teletype does when you are accessing a file that's not on your computer.
+
+![LinterError](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/LinterError.png)
+
+At the moment we don't have a fix, so just continue working as usual and try not to get too annoyed at all the red boxes popping up.
