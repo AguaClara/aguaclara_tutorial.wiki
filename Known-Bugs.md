@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [If-Else Statements in Hydrogen](#if-else-statements-in-hydrogen)
+- [Linter/Pycodestyle and Teletype](#linterpycodestyle-and-teletype)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # If-Else Statements in Hydrogen
 If you are using Hydrogen and are using `Shift + Enter`, `Cmnd + Enter`, or `Cntrl + Enter` to run python code then you may have noticed an error when trying to use if-else statements similar to the one below.
 
