@@ -5,6 +5,7 @@
 - [Git Terminology](#git-terminology)
   - [Repository](#repository)
   - [Branches and Forks](#branches-and-forks)
+  - [Clone](#clone)
   - [Pull](#pull)
   - [Commit](#commit)
   - [Push](#push)
@@ -35,6 +36,11 @@ A repository is like a folder in Git. If AguaClara were a restaurant chain, then
 ## Branches and Forks
 A repository can have a number of different branches and forks. These branches allow different people to make edits to the code without disrupting each other. This is sort of like how one chef could be working on a BLT while another scooped ice cream (for the record, an ice cream cone is a sandwich). Then at the end the branches can be merged together. If some of the ice cream melted onto the BLT then there might be a merge conflict which needs to be resolved (this is explained in more detail below). Most research teams will use only a single branch, the master.
 
+## Clone
+When you first want to access a repository locally you'll have to clone it. By cloning the repository you make a local copy to which you'll be able to pull updates from online and push your changes to the repository. If pulling and pushing don't make sense yet don't worry, just read the sections below.
+
+P.S. I'm not sure how exactly cloning works in the sandwich analogy, ideas are welcome
+
 ## Pull
 A pull request takes the most recent version of whatever branch you're in and downloads it onto your computer. Basically the chef double checks the recipe for his sandwich and updates it accordingly. Then from there he can modify the sandwich from the most recent recipe in order to minimize conflicts.
 
@@ -63,7 +69,7 @@ Now click on the green `New` button, and this will direct you to a repository cr
 ## Cloning a Repository
 Once you've created a repository, you'll want to show your subteam members how to create a copy of it on their computers so that they'll be able to push and pull.
 This is done by cloning the repository. Let's all clone the aguaclara_tutorial repository so that you get the hang of it. First go to the [repository](https://github.com/AguaClara/aguaclara_tutorial) and click on the green `Clone or Download` button. Copy the URL shown. Then open Atom and press `Cmnd + Shift + P` on mac, or `Cntrl + Shift + P` and search for `GitHub: Clone`. Paste the URL into the `Clone From` box and put the path to your GitHub folder, e.g. for me it's `Users/Fletch/Documents/GitHub/aguaclara_tutorial`, in the `To directory` box.
-[Here](https://knowledge.autodesk.com/community/screencast/cd8c1cb7-511e-45aa-a7b6-7af02b868bd0) is a video demonstrating this. 
+[Here](https://knowledge.autodesk.com/community/screencast/cd8c1cb7-511e-45aa-a7b6-7af02b868bd0) is a video demonstrating this.
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
