@@ -1,3 +1,10 @@
-# If Else Statements
+# If-Else Statements in Hydrogen
+If you are using Hydrogen and are using `Shift + Enter`, `Cmnd + Enter`, or `Cntrl + Enter` to run python code then you may have noticed an error when trying to use if-else statements similar to the one below.
+
+![IfElseError](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/IfElse1.png)
+
+I think this error comes from the fact that by running an if-else statement line-by-line the else is not properly associated with the if, leading to a syntax error. Fortunately the solution is simple, just highlight the entire block of code containing the if-else statement and then use `Shift + Enter`, `Cmnd + Enter`, or `Cntrl + Enter` to run it.
+
+![IfElseSolution](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/IfElse2.png)
 
 # Linter/Pycodestyle and Teletype
