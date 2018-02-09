@@ -177,10 +177,10 @@ Python has no native array type. Instead, it has lists, which are defined using 
 myList = [0, 1, 2, 3]
 ```
 
-In order to use arrays, we will utilize the NumPy package, which comes with the Anaconda installation. Like the `math` package, NumPy has to be imported into your code. Typically, we will import it as `np` as you will see in a lot of AguaClara code. To turn my list into an array, I would simply write this code:
+In order to use arrays, we will utilize the NumPy package, which comes with the Anaconda installation. Like the `math` package, NumPy has to be imported into your code. Typically, we will import it via `aide_design.play` as `np` as you will see in a lot of AguaClara code. To turn my list into an array, I would simply write this code:
 
 ```python
-import numpy as np
+from aide_design.play import*
 myArray = np.array(myList)
 ```
 
@@ -211,7 +211,6 @@ np.shape(my2DArray) # This tells me the dimensions of my2DArray
 NumPy arrays also support units, which are mentioned later in this guide. If I wanted to apply units to my array, I would run this code:
 
 ```python
-from aide_design.play import*
 myArrayUnits = myArray * u.m
 ```
 
