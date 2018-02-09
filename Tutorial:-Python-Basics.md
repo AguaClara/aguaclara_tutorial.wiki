@@ -27,10 +27,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Why code in Python?
+# Why Code in Python?
 Python is an incredibly powerful open-source programming language that's incredibly easy to use and learn. AguaClara is making the switch from Mathcad to Python in order to keep up with the times and stay true to our open-source philosophy. If you're on this Wiki page, chances are good that you're confused or feel uncomfortable around a new programming language. But that's ok! As long as you've learned how to program before, whether in MATLAB or any other language, there's very little difference in the programming methods. The only differences that you might detect are little nuances in syntax.
 
-# Differences between Python and MATLAB
+# Differences Between Python and MATLAB
 * **Indentation** - When writing functions or using statements, Python recognizes code blocks from the way they are indented. A code block is a group of statements that, together, perform a task. A block begins with a header that is followed by one or more statements that are indented with respect to the header. The indentation indicates to the Python interpreter, and to programmers that are reading the code, that the indented statements and the preceding header form a code block.
 * **Suppressing Statements** - Unlike MATLAB, you do not need a semi-colon to suppress a statement in Python.
 * **Indexing** - MATLAB starts at index 1 whereas Python starts at index 0.
@@ -74,13 +74,13 @@ Python is an incredibly powerful open-source programming language that's incredi
 
 * **Printing in Python** - In Python printing is `print()`, whereas MATLAB uses `disp()`.
 
-## Some helpful resources to transition between the two languages
+## Some Helpful Resources to Transition Between the Two Languages
 * [Numpy for MATLAB users](https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html)
 * [Stepping from MATLAB to Python](http://stsievert.com/blog/2015/09/01/matlab-to-python/)
 * [Python for MATLAB Users, UC Boulder](http://researchcomputing.github.io/meetup_fall_2014/pdfs/fall2014_meetup13_python_matlab.pdf)
 
 # Python Guide
-## Basic math operations
+## Basic Math Operations
 Python follows PEMDAS when performing basic math operations, but when you're working with a lot of math operations, use parentheses liberally as it will ensure the calculation is performed exactly how you want. The list below shows you these basic operations in Python language.
 
 ```python
@@ -90,7 +90,7 @@ Python follows PEMDAS when performing basic math operations, but when you're wor
 3 ** 4 # This is raising to a power
 ```
 
-## Basic logical operations
+## Basic Logical Operations
 When writing a conditional statement, you'll typically use logical operators to set the conditions for which a statement will be executed. These operators are shown in Python syntax as follows:
 
 ```python
@@ -102,10 +102,10 @@ x >= y # Returns true if x >= y, otherwise it returns false
 x <= y # Returns true if x <= y, otherwise it returns false
 ```
 
-## Conditionals and loops
+## Conditionals and Loops
 Just like MATLAB, Python has `if else` statements, `for` loops, and `while loops`.
 
-### `if else` statements
+### `if else` Statements
 When writing an `if else` statement, your condition must always be followed by a colon `:`. This is what a good `if else` statement looks like:
 
 ```python
@@ -127,7 +127,7 @@ else:
   print('x is neither 5 nor 6')  
 ```
 
-### `for` loops
+### `for` Loops
 Like `if` statements, `for` loops must end with a colon `:` at the end of your header. You must also include an `in` when writing your header. When ending a for loop, you don't need an `end` statement like in MATLAB. However, any code written after the `for` and indented to the right of the `for` will be interpreted as Python to be executed within the loop. To start new code out side the loop, you must write your code such that it is no longer indented pas the `for`. A good `for` loop looks as such:
 
 ```python
@@ -139,7 +139,7 @@ for j in range(10):
   print('Iteration has ended') # This is bad because "Iteration has ended" will be printed 10 times
 ```
 
-### `while` loops
+### `while` Loops
 `while` loops in Python work exactly like in MATLAB, but with similar syntax as a Python `for` loop. A colon `:` is needed after your conditional, and indentation is important to separate code that's executed within the loop and code that's executed outside the loop. Below is what a `while` loop looks like.
 
 ```python
@@ -149,13 +149,13 @@ while x != 10:
   x = x + 1
 ```
 
-### Nested conditionals and loops
+### Nested Conditionals and Loops
 Nested conditionals and loops in Python work exactly like they do in MATLAB, but be sure to use correct Python syntax for your loops and conditionals.
 
-## Built-in Python functions
+## Built-In Python Functions
 Python has a lot of built-in functions that you can use to code. Read about the syntax and what they do [here](https://docs.python.org/3/library/functions.html).
 
-## Python `math` package
+## Python `math` Package
 Python also comes with a pre-installed math package with a whole assortment of different functions and mathematical values like `pi` and `e`. In order to use the package, you'll have to `import` the package at the start of your script. Below I've imported the math function.
 
 ```python
@@ -169,7 +169,7 @@ myValue = m.sin(m.pi)
 ```
 The Python `math` package has a whole bunch of useful mathematical functions that you can read about [here](https://docs.python.org/3/library/math.html).
 
-## Arrays and lists in Python
+## Arrays and Lists in Python
 Python has no native array type. Instead, it has lists, which are defined using `[ ]`:
 
 ```python
@@ -218,10 +218,10 @@ Say I want an array of a specified size starting from 0, something that would be
 
 NumPy has many capabilities, which I won't be able to discuss in-depth on the Wiki, but [here's](https://www.dataquest.io/blog/numpy-cheat-sheet/) a great guide to learn more about NumPy's power.
 
-## Advanced math functions
-In the rare case that your code requires something more than the basic math operations that Python has built-in, you can take advantage of the SciPy package, which also comes with Anaconda. SciPy is great for things like calculus, differential equations, linear algebra, and statistics. You can learn more about it [here](https://docs.scipy.org/doc/scipy/reference/).
+## Advanced Math Functions
+In the rare case that your code requires something more than the basic math operations that Python has built-in, you can take advantage of the SciPy package, which also comes with Anaconda. SciPy is great for things like calculus, differential equations, linear algebra, and statistics. You can learn more about it [here](https://docs.scipy.org/doc/scipy/reference/). Additionally, you can perform symbolical calculations using SymPy, which you can learn about [here](http://www.sympy.org/en/index.html).
 
-## `aide_design` package
+## `aide_design` Package
 AguaClara has a python package called `aide_design`, which comes with many useful modules including `unit_registry`, `physchem`, `utility`, and `pipedatabase`. The `unit_registry` module allows us to apply units to our calculations, which is talked about later. The `physchem` module comes with many pre-defined functions related to hydraulics, flocculation, and sedimentation to name a few. You can explore all the different functions and inputs along with what they calculate [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).The `utility` module comes with many functions that do useful things unrelated to the physical/chemical process of water treatment. To explore the different functions available, go [here](https://github.com/AguaClara/aide_design/blob/master/utility.py). Lastly, the `pipedatabase` module contains many functions related to pipe sizing. You can check out the different functions available [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
 
 In addition to the modules developed by AguaClara, the `aide_design` package imports third party packages that are useful for calculations and data manipulation. These include `numpy`, which is useful for arrays, `matplotlib`, which is used for plotting, and `pandas`, which can be used to extract data from files like a `.csv`.
@@ -275,7 +275,7 @@ QPlant.to_base_units()
 ```
 Pint also includes constants, which you can find [here](https://github.com/hgrecco/pint/blob/master/pint/constants_en.txt).
 
-## Writing a function in Python
+## Writing a Function in Python
 During the semester, you may find yourself performing a repetitive calculation for which we don't have a function written in one of the `aide_design` modules. The most efficient way to perform the repetitive calculations is to write a function for it.
 
 These are the important steps to take when writing a function:
@@ -310,7 +310,7 @@ def nmoles_alt(P, V, T):
 
 You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
 
-## Plotting and pandas
+## Plotting and Pandas
 A lot of us are comfortable plotting in Excel or MATLAB, but did you know Python has the same capabilities, and is just as good? With the `pandas` package, Python has the capability of opening and parsing data from a `.csv` file. You can then use this data with `matplotlib.pyplot` to plot your raw data. Anaconda automatically comes with these packages.
 
 In order to use these packages, we must `import` them like all others. For AguaClara code, you'll see them imported in this way:
@@ -337,26 +337,56 @@ def re_flat_plate(velocity, dist, nu):
   """This function calculates the Reynolds Number for flow past a plate using fluid velocity, plate length, and kinematic viscosity."""
   return (velocity * dist / nu)
 
-plt.plot(xArray, 5 * xArray / np.sqrt(re_flat_plate(1, xArray, pc.viscosity_kinematic(293 * u.kelvin))), '-')
+plt.plot(xArray, 5 * xArray / np.sqrt(re_flat_plate(1, xArray, pc.viscosity_kinematic(293 * u.kelvin))), '-', label = 'Blasius Solution')
 plt.xlabel('Distance From Leading Edge (Meters)')
 plt.ylabel('Boundary Layer Thickness (Meters)')
 plt.title('Blasius Solution for Water at 293 K')
+plt.minorticks_on()
+plt.grid(which = 'major')
+plt.grid(which = 'minor')
+plt.legend(loc = 'lower right', ncol = 1)
+plt.tight_layout()
+plt.savefig('/Users/kjuan25/GitHub/aguaclara_tutorial/Images/Blasius_Plot.png')
 plt.show()
 ```
 
 When I run the above code, I get the following plot:
 
-![PlotExample](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/PlotExample.png)
+![PlotExample](/Images/Blasius_Plot.png)
+
+### Functions Within `matplotlib.plt`
+* `plt.plot()`
+  - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
+    - Usually you won't need to insert inputs beyond the plot label
+* `plt.xlabel()` and `plt.ylabel()`
+  - These functions take in strings to create axes labels
+* `plt.title()`
+  - This function takes in a string to make a plot title
+* `plt.minorticks_on()`
+  - Turns on the ability to use minor ticks
+* `plt.grid()`
+  - Takes in a string (either `'major'` or `'minor'`) to determine which tick lines are displayed on the plot
+* `plt.legend()`
+  - Takes a string for the location (`loc`) of the plot legend and the number of columns in your legend (`ncol`) to produce a plot legend
+* `plt.savefig()`
+  - Takes a string for a file path for where you want to save your image (this will usually be an images folder in your repository)
+  - When using a relative path, be sure to use forward slashes
+* `plt.xlim()` and `plt.ylim()`
+  - Takes a range of values (i.e. 0:0.5 for our example above) to restrict the axes range
+* `plt.tight_layout()`
+  - Ensures that your plot doesn't get cut off when saving as an image
+* `plt.show()`
+  - Shows the plot in Atom when you run the code with Hydrogen
 
 For more tutorials on plotting, check out this [page](https://matplotlib.org/users/pyplot_tutorial.html) or this [page](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python). You can also access a `matplotlib` cheatsheet [here](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Matplotlib_Cheat_Sheet.pdf).
 
 
-# AguaClara coding standards and variable naming
+# AguaClara Coding Standards and Variable Naming
 When coding for AguaClara, you should stick closely to our style guide and variable naming conventions.
 * For variable naming, check out [this Wiki page](https://github.com/AguaClara/aide_design/wiki/Variable-Naming).
 * For coding standards, check out [this Wiki page](https://github.com/AguaClara/aide_design/wiki/Standards).
 
-# Python practice and putting it all together
+# Python Practice and Putting it All Together
 There are a number of great resources to learn more about coding in Python on the Internet.
 * In this repository, there is an interactive tutorial that contains some coding practice problems that supplements this Wiki.
 * Cornell's CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
