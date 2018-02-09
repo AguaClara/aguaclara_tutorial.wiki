@@ -312,14 +312,7 @@ def nmoles_alt(P, V, T):
 You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
 
 ## Plotting and Pandas
-A lot of us are comfortable plotting in Excel or MATLAB, but did you know Python has the same capabilities, and is just as good? With the `pandas` package, Python has the capability of opening and parsing data from a `.csv` file. You can then use this data with `matplotlib.pyplot` to plot your raw data. Anaconda automatically comes with these packages.
-
-In order to use these packages, we must `import` them like all others. For AguaClara code, you'll see them imported in this way:
-
-```python
-import pandas as pd
-import matplotlib.pyplot as plt
-```
+A lot of us are comfortable plotting in Excel or MATLAB, but did you know Python has the same capabilities, and is just as good? With the `pandas` package, Python has the capability of opening and parsing data from a `.csv` file. You can then use this data with `matplotlib.pyplot` to plot your raw data. Anaconda automatically comes with these packages, and by importing `aide_design.play`, these are automatically imported into your file.
 
 Using `pandas` to read and use data is relatively simple, and the developers have created nice tutorials on how to use the package [here](http://pandas.pydata.org/pandas-docs/stable/tutorials.html).
 
@@ -328,7 +321,6 @@ Plotting in Python is relatively straight forward. Below is an example of how to
 <img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/BlasiusEq.png"  width=200>
 
 ```python
-import numpy as np
 from aide_design.play import*
 
 xArray = u.Quantity(np.arange(0, 0.5, 0.01), u.m)
