@@ -353,7 +353,7 @@ plt.show()
 
 When I run the above code, I get the following plot:
 
-![PlotExample](/Images/Blasius_Plot.png)
+[[/Images/Blasius_Plot.png|PlotExample]]
 
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
