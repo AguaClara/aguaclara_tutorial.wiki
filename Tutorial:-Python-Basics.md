@@ -347,7 +347,7 @@ plt.grid(which = 'major')
 plt.grid(which = 'minor')
 plt.legend(loc = 'lower right', ncol = 1)
 plt.tight_layout()
-plt.savefig('/Users/kjuan25/GitHub/aguaclara_tutorial/Images/Blasius_Plot.png')
+plt.savefig('./Images/Blasius_Plot.png')
 plt.show()
 ```
 
@@ -371,7 +371,8 @@ When I run the above code, I get the following plot:
   - Takes a string for the location (`loc`) of the plot legend and the number of columns in your legend (`ncol`) to produce a plot legend
 * `plt.savefig()`
   - Takes a string for a file path for where you want to save your image (this will usually be an images folder in your repository)
-  - When using a relative path, be sure to use forward slashes
+  - When using a path, be sure to use forward slashes
+  - If you're saving an image to a folder within the same repository as your Markdown file, you can use a relative path as shown above
 * `plt.xlim()` and `plt.ylim()`
   - Takes a range of values (i.e. 0:0.5 for our example above) to restrict the axes range
 * `plt.tight_layout()`
