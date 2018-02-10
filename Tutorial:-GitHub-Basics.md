@@ -75,7 +75,7 @@ This is done by cloning the repository. Let's all clone the aguaclara_tutorial r
 ## Watching a Repository
 When you create or join a repository, you'll want to watch it. This means that every time someone posts an issue, you'll be notified of what they said. To make sure you get these notifications, you'll want to make sure you receive email notifications in your profile settings. To watch a repository, simply click the eyeball button at the top of your repository as shown below.
 
-[[/Images/WatchRepo.png|WatchRepository]
+[[/Images/WatchRepo.png|WatchRepository]]
 
 # Editing a Wiki
 Once you've created and cloned your repository the wiki will be created automatically. Simply open your repository and click on the `Wiki` button in the top bar and you'll open your wiki. From there you have a few options. You can click `Edit` to modify the current page in the browser or `Clone this wiki locally` so that you'll be able to edit the wiki in a Markdown file in Atom. To create multiple pages just use the `New Page` button.
