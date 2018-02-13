@@ -255,6 +255,18 @@ When I want to use a function or something from these modules, I have to use dot
 pc.re_pipe(1, 1, 1) # Note that the 1s are the function's respective inputs (Flow Rate, Pipe Diameter, and Kinematic Viscosity)
 ```
 
+## Sig-Figs
+When you perform a calculation in Python and print the result, the output tends to be an answer that contains an unnecessary number of decimal places. In order to set the number of significant figures for your printed result, you would simply use the line as shown below:
+
+```python
+u.default_format = '.3f' # This will give my printed value in 3 significant figures
+print(4 / 7 * u.m) # This will print 0.571 meter
+
+x = 6 / 7 * u.m
+print(x) # This will print 0.857 meter
+```
+
+To change the number of significant figures displayed, simply change the 3 with your desired number of sig-figs. You only need to have `u.default_format` once in your code for all printed values to have the same number of sig-figs. It should be noted that significant figures only take place if you `print()` your calculated value with units. This means `print(3 / 9)` will still give you a lot of sig-figs.
 
 ## Units
 In engineering, units are incredibly important to us. They help as a sanity check to confirm our answers or reveal problems with our solutions. We'll be using Pint. The `aide_design` package that you installed comes with the necessary units module. When you use the import code as shown in the `aide_design` packages section of this Wiki, your script will have access to the unit registry.
