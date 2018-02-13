@@ -19,6 +19,7 @@
   - [Arrays and Lists in Python](#arrays-and-lists-in-python)
   - [Advanced Math Functions](#advanced-math-functions)
   - [`aide_design` Package](#aide_design-package)
+  - [Sig-Figs](#sig-figs)
   - [Units](#units)
   - [Writing a Function in Python](#writing-a-function-in-python)
   - [Plotting and Pandas](#plotting-and-pandas)
