@@ -4,6 +4,7 @@
 
 - [If-Else Statements in Hydrogen](#if-else-statements-in-hydrogen)
 - [Linter/Pycodestyle and Teletype](#linterpycodestyle-and-teletype)
+- [Clone Error Using `https`](#clone-error-using-https)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -22,3 +23,8 @@ When editing Python code while using Teletype you may see an error similar to th
 ![LinterError](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/LinterError.png)
 
 At the moment we don't have a fix, so just continue working as usual and try not to get too annoyed at all the red boxes popping up.
+
+# Clone Error Using `https`
+For some users, when attempting to clone a repository with a URL that contains `https`, they are given the error shown below. The current fix to this issue is to simply remove the "s" from `https` in the URL, and simply use `http`.
+
+[[/Images/httpsCloneError.png|httpsCloneError]]
