@@ -25,7 +25,7 @@ and function names, find and replace text, opening the terminal, running code
 with Hydrogen
 
 
-# Atom: Text Editor or IDE?
+# Atom: Text Editor or IDE? 
 Which program a coder decides to write their code in defines the tools at their
 disposal. This program could be a simple text editor, such as Notepad, Textedit
 or Sublime, that is light on tools but blazingly fast. But on the other hand,
