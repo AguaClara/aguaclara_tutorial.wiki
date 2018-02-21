@@ -60,6 +60,6 @@ To write a `.gitconfig` file, follow these steps:
       email = "YOUR GITHUB EMAIL"
 ```
 3. Save the file with the name `.gitconfig` to your desktop. When you do this, you will likely save it as a `.txt` or `.rtf` file. Locate the file on your desktop, and right click to get the file info and remove `.txt`, `.rtf`, or any other extension that it may have saved as.
-4. Navigate to `C:\Users\YOUR_COMPUTERS_USERNAME` for Windows or `\Users\YOUR_COMPUTERS_USERNAME` for Mac. These can be found in your File Navigator or Finder under your local drive.
+4. Navigate to `C:\Users\YOUR_COMPUTERS_USERNAME` for Windows or `/Users/YOUR_COMPUTERS_USERNAME` for Mac. These can be found in your File Navigator or Finder under your local drive.
 5. Move the `.gitconfig` file to this location.
-6. Quit and restart Atom. You should now be able to commit without running into the error above. 
+6. Quit and restart Atom. You should now be able to commit without running into the error above.
