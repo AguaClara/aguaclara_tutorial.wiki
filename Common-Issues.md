@@ -5,6 +5,7 @@
 - [If-Else Statements in Hydrogen](#if-else-statements-in-hydrogen)
 - [Linter/Pycodestyle and Teletype](#linterpycodestyle-and-teletype)
 - [Clone Error Using `https`](#clone-error-using-https)
+- [Tell Me Who You Are GitHub Error](#tell-me-who-you-are-github-error)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -28,3 +29,37 @@ At the moment we don't have a fix, so just continue working as usual and try not
 For some users, when attempting to clone a repository with a URL that contains `https`, they are given the error shown below. The current fix to this issue is to simply remove the "s" from `https` in the URL, and simply use `http`.
 
 [[/Images/httpsCloneError.png|httpsCloneError]]
+
+# Tell Me Who You Are GitHub Error
+When some people commit their changes to a file using Atom's built in GitHub, they get a red error box that asks them who they are. The error message is shown below:
+
+```
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'atomuser@WIN-VU79AHTD4PV.(none)')
+```
+
+To fix this error there are two different methods. One of them requires installing Git onto your computer. Since this is laborious, and takes time, we'll use a method that requires writing a `.gitconfig` file.
+
+To write a `.gitconfig` file, follow these steps:
+
+1. Open TextEdit for Mac or Notepad for Windows.
+2. Write the following lines in TextEdit or Notepad:
+
+```
+[user]
+      name = "YOUR GITHUB USERNAME"
+      email = "YOUR GITHUB EMAIL"
+```
+3. Save the file with the name `.gitconfig` to your desktop. When you do this, you will likely save it as a `.txt` or `.rtf` file. Locate the file on your desktop, and right click to get the file info and remove `.txt`, `.rtf`, or any other extension that it may have saved as.
+4. Navigate to `C:\Users\YOUR_COMPUTERS_USERNAME` for Windows or `\Users\YOUR_COMPUTERS_USERNAME` for Mac. These can be found in your File Navigator or Finder under your local drive.
+5. Move the `.gitconfig` file to this location.
+6. Quit and restart Atom. You should now be able to commit without running into the error above. 
