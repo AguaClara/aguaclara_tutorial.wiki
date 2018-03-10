@@ -477,6 +477,7 @@ def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature,
   and volume to determine the number of moles of an ideal gas.
 
+  >>> from aide_design.play import*
   >>> nmoles_alt(1, 10, 100)
   1.219 mole
   <Quantity(1.2186597134166985, 'mole')>
@@ -488,7 +489,6 @@ def nmoles_alt(P, V, T):
   return ((P * V / (u.R * T)).to_base_units())
 
 """
->>> from aide_design.play import*
 >>> np.array([1, 1, 1, 1])
 array([1, 1, 1, 1])
 >>> print(np.array([1, 1, 1, 1]))
