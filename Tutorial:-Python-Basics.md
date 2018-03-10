@@ -435,7 +435,7 @@ After running the test in the code block above, this is what I got:
 
 [[/Images/TestPass.png|TestPass]]
 
-Now lets say I wrote the code a long time ago and the output that I got during testing at that point in the development gave me an ouput of `<Quantity(10, 'meter')`. My doctest would look like this:
+Now lets say I wrote the code a long time ago and the output that I got during testing at that point in the development gave me an ouput of `<Quantity(10, 'meter')>`. My doctest would look like this:
 
 ```python
 from aide_design.play import*
