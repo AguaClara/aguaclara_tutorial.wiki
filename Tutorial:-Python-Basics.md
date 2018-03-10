@@ -24,6 +24,7 @@
   - [Writing a Function in Python](#writing-a-function-in-python)
   - [Plotting and Pandas](#plotting-and-pandas)
     - [Functions Within `matplotlib.plt`](#functions-within-matplotlibplt)
+- [Doctest](#doctest)
 - [AguaClara Coding Standards and Variable Naming](#aguaclara-coding-standards-and-variable-naming)
 - [Python Practice and Putting it All Together](#python-practice-and-putting-it-all-together)
 
