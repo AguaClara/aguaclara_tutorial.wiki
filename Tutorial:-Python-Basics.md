@@ -469,7 +469,7 @@ import doctest
 np.array([1, 1, 1, 1])
 print(np.array([1, 1, 1, 1]))
 
-for i in [1, 2]:
+for i in [1, 1]:
   for j in [3, 4]:
     print(i*j)
 
@@ -478,6 +478,17 @@ def nmoles_alt(P, V, T):
   and volume to determine the number of moles of an ideal gas.
 
   >>> from aide_design.play import*
+  >>> np.array([1, 1, 1, 1])
+  array([1, 1, 1, 1])
+  >>> print(np.array([1, 1, 1, 1]))
+  [1 1 1 1]
+  >>> for i in [1, 2]:
+  ...   for j in [3, 4]:
+  ...     print(i*j)
+  3
+  4
+  6
+  8
   >>> nmoles_alt(1, 10, 100)
   1.219 mole
   <Quantity(1.2186597134166985, 'mole')>
@@ -487,20 +498,6 @@ def nmoles_alt(P, V, T):
   T = T * u.kelvin # Applies units to temperature
   print((P * V / (u.R * T)).to_base_units()) # This prints the number of moles
   return ((P * V / (u.R * T)).to_base_units())
-
-"""
->>> np.array([1, 1, 1, 1])
-array([1, 1, 1, 1])
->>> print(np.array([1, 1, 1, 1]))
-[1 1 1 1]
->>> for i in [1, 2]:
-...   for j in [3, 4]:
-...     print(i*j)
-3
-4
-6
-8
-"""  
 
 doctest.testmod(verbose=True)
 ```
