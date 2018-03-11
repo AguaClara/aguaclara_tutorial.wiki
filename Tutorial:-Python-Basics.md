@@ -466,13 +466,6 @@ In the next code block, I've shown how to write doctests for code containing loo
 from aide_design.play import*
 import doctest
 
-np.array([1, 1, 1, 1])
-print(np.array([1, 1, 1, 1]))
-
-for i in [1, 1]:
-  for j in [3, 4]:
-    print(i*j)
-
 def nmoles_alt(P, V, T):
   """This function also takes in values of pressure, temperature,
   and volume to determine the number of moles of an ideal gas.
@@ -482,14 +475,22 @@ def nmoles_alt(P, V, T):
   array([1, 1, 1, 1])
   >>> print(np.array([1, 1, 1, 1]))
   [1 1 1 1]
+  >>> P = np.array([1, 1, 1, 1])
+  >>> V = np.array([])
   >>> for i in [1, 2]:
-  ...   for j in [3, 4]:
+  ...   for j in [3, 4, 5]:
+  ...     V = np.append(V, i*j)
   ...     print(i*j)
   3
   4
+  5
   6
   8
+  10
   >>> nmoles_alt(1, 10, 100)
+  1.219 mole
+  <Quantity(1.2186597134166985, 'mole')>
+  >>> nmoles_alt(P[0], V[5], 100)
   1.219 mole
   <Quantity(1.2186597134166985, 'mole')>
   """
