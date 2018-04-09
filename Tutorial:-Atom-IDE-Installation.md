@@ -16,7 +16,7 @@
 In order to take advantage to some amazing Python packages that Anaconda provides, we'll have to do some manipulation for Atom to detect and use these great packages.
 
 ## PC Users
-For Windows users, the best results come from a clean installation of Anaconda. You can find directions to uninstall [here](https://stackoverflow.com/questions/29337928/how-to-remove-anaconda-from-windows-completely). Once you've uninstalled your old Anaconda, make sure to download the latest version of Anaconda3 [here](https://www.anaconda.com/download/). When you run the installation this time around you'll need to check off the box that says "`Add Anaconda to my PATH environment variable`".
+For Windows users, the best results come from a clean installation of Anaconda. You can find directions to uninstall [here](https://stackoverflow.com/questions/29337928/how-to-remove-anaconda-from-windows-completely). Once you've uninstalled your old Anaconda, make sure to download the latest version of Anaconda3 [here](https://www.anaconda.com/download/). When you run the installation this time around you'll need to check the box that says "`Add Anaconda to my PATH environment variable`".
 
 ![AnacondaWindowsInstall](https://user-images.githubusercontent.com/8585379/34488291-e6dc3a74-efa5-11e7-9559-3b046d3afd2a.png)
 
