@@ -14,7 +14,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-![Atom Logo](http://www.prototypingwithframer.com/wp-content/uploads/2015/07/atom-logo.jpg)
+![Atom Logo](https://seeklogo.com/images/A/atom-logo-19BD90FF87-seeklogo.com.png)
 
 # Learning Objectives
 * Understand the difference between an IDE and a text editor
@@ -25,7 +25,7 @@ and function names, find and replace text, opening the terminal, running code
 with Hydrogen
 
 
-# Atom: Text Editor or IDE? 
+# Atom: Text Editor or IDE?
 Which program a coder decides to write their code in defines the tools at their
 disposal. This program could be a simple text editor, such as Notepad, Textedit
 or Sublime, that is light on tools but blazingly fast. But on the other hand,
