@@ -55,7 +55,7 @@ To push your local changes, you will use the same process as you do in atom, sta
 
 * To stage your changes, use `git add -A` The -A ensures you add all of your files you have worked on
 
-![](https://github.com/AguaClara/aguaclara_tutorial/blob/master/Images/git6.PNG)
+![](https://github.com/AguaClara/aguaclara_tutorial/blob/master/Images/git7.PNG)
 
 * To commit your changes, use the command `git commit -m "Commit Message"` and fill in the commit message with whatever you want to say about your commit.  Note that it is very important to include the -m and the commit message.  If you do not, Git will take you to an interface using the text editor Vim, which is very challenging to use.
 
