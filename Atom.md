@@ -17,12 +17,10 @@
 ![Atom Logo](https://seeklogo.com/images/A/atom-logo-19BD90FF87-seeklogo.com.png)
 
 # Learning Objectives
-* Understand the difference between an IDE and a text editor
-* Understand how Atom plugins work and be able to search, install, and use the
-plugins as necessary
-* Learn Atom basics such as: linting files, opening projects, refactoring variable
-and function names, find and replace text, opening the terminal, running code
-with Hydrogen
+
+- Understand the difference between an IDE and a text editor
+- Understand how Atom plugins work and be able to search, install, and use the plugins as necessary
+- Learn Atom basics such as: linting files, opening projects, refactoring variable and function names, find and replace text, opening the terminal, running code with Hydrogen
 
 
 # Atom: Text Editor or IDE?
