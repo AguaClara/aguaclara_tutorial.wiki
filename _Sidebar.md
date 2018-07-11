@@ -8,3 +8,8 @@
   - [Teletype](https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype)
 - [Git and Github](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github)
   - [Git in Command Line](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-in-Command-Line)
+- [Python](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python)
+- [ProCoDA](https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA)
+- [Toggl](https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl)
+- [Common Issues](https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues)
+- [Video Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Video-Tutorials)
