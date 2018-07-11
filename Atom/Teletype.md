@@ -2,6 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Teletype for Atom](#teletype-for-atom)
+  - [What is Teletype?](#what-is-teletype)
+  - [A Helpful Note About Teletype](#a-helpful-note-about-teletype)
 - [How is Teletype different from Google Docs?](#how-is-teletype-different-from-google-docs)
 - [Where can I access Teletype?](#where-can-i-access-teletype)
 - [Sharing a Portal](#sharing-a-portal)
@@ -9,6 +12,13 @@
 - [Teletype Resources](#teletype-resources)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Teletype for Atom
+## What is Teletype?
+In Mathcad, one of the limiting factors to group progress was the fact that only one person could work on the file at a time. With Teletype, multiple people can work on a file in real time, just like Google Docs, but for code!
+
+## A Helpful Note About Teletype
+Since Teletype is in beta development, changes are constantly being made. These changes may be major or insignificant, and may not be backwards compatible between versions. To make sure Teletype is always working, your team should consistently check for and install updates to be on the same version and be connected.
 
 # How is Teletype different from Google Docs?
 For one thing, Google Docs doesn't support programming languages like Atom with Teletype can, but you already knew that. The other main difference between the two is the fact that Teletype requires someone to host a portal. These portals are secure and private, meaning the person hosting the portal can choose who has the power to work on the file. Each time you and your team members want to collaborate on one file, a new portal will have to be made.

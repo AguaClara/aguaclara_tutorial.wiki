@@ -18,6 +18,7 @@
 - [Editing a Wiki](#editing-a-wiki)
 - [Creating an Issue](#creating-an-issue)
 - [Creating a Project](#creating-a-project)
+- [GitHub for Atom](#github-for-atom)
 - [How to use GitHub in Atom](#how-to-use-github-in-atom)
   - [Adding a project folder](#adding-a-project-folder)
   - [Navigating branches](#navigating-branches)
@@ -93,6 +94,9 @@ First go to the `Projects` section of the top bar, then click `Create a project`
 ![TaskMap](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/TaskMap.png)
 
 You can edit the columns to have whatever organization you'd like, but if you're not sure what would work best we'd suggest trying the example above. Once the columns are created, just click `+ Add cards` to search through the issues associated with your subteam's repository and add them to the project board.
+
+# GitHub for Atom
+Perhaps the best part of Atom is GitHub integration, which comes installed with Atom. This means there's no extra steps to install Git or GitHub packages! The beauty of GitHub integration is that all of your GitHub actions can be done through a GUI in the Atom IDE, which circumvents the need to install GitHub desktop or learn the tedious Command Shell or Terminal Git commands. To learn more about how to use the GitHub integration, check out the [GitHub Basics Wiki](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-GitHub-Basics) within aguaclara_tutorial. This page also has useful information about the different GitHub terminology and how to use GitHub in Atom.
 
 # How to use GitHub in Atom
 The wonderful part about Atom is that GitHub is integrated directly into it. The GitHub GUI in Atom makes all of the Git commands easy to use.
