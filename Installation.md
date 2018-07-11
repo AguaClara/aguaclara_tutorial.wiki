@@ -27,7 +27,7 @@ To simplify the process of installing software tools used in AguaClara, we've cr
 2. Extract the folder.
 3. Double-click the "DOUBLE-CLICK ME TO INSTALL" file.
 4. Follow the instructions in the Command Prompt/Terminal window that appears.
-    - ***NOTE***: If you accidentally close out of the window don't worry - just double-click the "DOUBLE-CLICK ME TO INSTALL" file again. It'll only install what's not yet on your computer.
+    - ***NOTE***: If you accidentally close out of the window, don't worry - just double-click the "DOUBLE-CLICK ME TO INSTALL" file again. It'll only install what's not yet on your computer.
 
 ## What's being installed?
 
