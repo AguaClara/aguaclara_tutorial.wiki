@@ -1,13 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Welcome to the AguaClara Tutorial Wiki!](#welcome-to-the-aguaclara-tutorial-wiki)
-  - [Interactive Tutorial](#interactive-tutorial)
-  - [Modifying the Wiki](#modifying-the-wiki)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Welcome to the AguaClara Tutorial Wiki!
 
 Here, you will find useful tutorials on Atom, Git and Github, Python, and other software tools used in AguaClara. All of these tutorials are meant to give you a basic understanding of these software tools, and how to best use them for your work.
