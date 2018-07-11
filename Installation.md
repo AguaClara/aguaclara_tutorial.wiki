@@ -15,6 +15,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ***TODO***: Consider splitting this up into multiple pages. -Oliver
+***TODO***: Explain why we need to use these tools, even for teams that usually don't write code.
 
 # AguaClara Development Installer (Automatic Installation)
 
