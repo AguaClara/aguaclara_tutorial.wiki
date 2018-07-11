@@ -18,7 +18,7 @@
 
 # AguaClara Development Installer (Automatic Installation)
 
-To simplify the process of installing software tools used in AguaClara, we've created the [*AguaClara Development Installers*](https://drive.google.com/drive/u/0/folders/1PfAFEBBUGNvUCRtJJgCMDGXJF83TwAzF) for Windows, MacOS, and Linux computers. Follow these instructions to install the software tools:
+To simplify the process of installing software tools used in AguaClara, we've created the [AguaClara Development Installers](https://drive.google.com/drive/u/0/folders/1PfAFEBBUGNvUCRtJJgCMDGXJF83TwAzF) for Windows, MacOS, and Linux computers. Follow these instructions to install the software tools:
 
 ## Installation Instructions
 
