@@ -4,6 +4,8 @@ Here, you will find useful tutorials on Atom, Git and Github, Python, and other 
 
 ## Interactive Tutorial
 
+***TODO***: Move this to the Atom/Hydrogen and Markdown tutorial.
+
 The [aguaclara_tutorial repository](https://github.com/AguaClara/aguaclara_tutorial) contains an [*interactive tutorial*](https://github.com/AguaClara/aguaclara_tutorial/blob/master/AguaClara_Interactive_Tutorial.md) covering the basics of the software tools used in AguaClara. To work on it:
 
 1. Ensure that [Git](https://git-scm.com/downloads) is installed.

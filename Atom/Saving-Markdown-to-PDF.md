@@ -7,6 +7,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+**NOTE**: These pictures aren't really necessary and take up a lot of space. Consider deleting them.
+
 # Save the File as HTML
 
 First open the Markdown preview if you haven't already with ```Cntrl + Shift + M```
