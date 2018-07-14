@@ -37,6 +37,8 @@ Atom starts out as a blazingly fast text editor with unlimited customization. Be
 - Atom is open source, fulfilling AguaClara's commitment to open source technology.
 - Atom can be automatically customized to be ready for use in AguaClara.
 
+To learn more about Atom, check out the [Atom Flight Manual](http://flight-manual.atom.io/getting-started/sections/why-atom/).
+
 ## Do I have to use Atom for everything?
 
 **No; feel free to try other text editors/IDE's to write Python, but Atom will always work.**
@@ -63,5 +65,3 @@ We encourage you to try out and experiment with alternative text editors/IDE's t
   - *-* Difficult to use
 
 If you so choose to use something other than Atom, you're on your own to figure out how to use it. That's not all too bad - each has extensive tutorials that are readily available online!
-
-To learn more about Atom, check out the [Atom Flight Manual](http://flight-manual.atom.io/getting-started/sections/why-atom/).
