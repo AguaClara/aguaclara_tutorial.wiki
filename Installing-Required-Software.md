@@ -89,7 +89,3 @@ In your file, be sure to replace `/Users/kjuan25/anaconda3/bin/` with the locati
 1. Open your operating system's command line, as you did when [installing Git](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Required-Software#git).
 2. Run the following command, carefully observing spaces and punctuation:
     - `pip install aguaclara_research aide_design --user
-
-***TODO***: Put this elsewhere in the tutorial. -Oliver
-
-AguaClara has a python package called `aide_design`, which comes with many useful modules including `unit_registry`, `physchem`, `utility`, and `pipedatabase`. The `unit_registry` module allows us to apply units to our calculations, which is talked about later. The `physchem` module comes with many pre-defined functions related to hydraulics, flocculation, and sedimentation to name a few. You can explore all the different functions and inputs along with what they calculate [here](https://github.com/AguaClara/aide_design/blob/master/physchem.py).The `utility` module comes with many functions that do useful things unrelated to the physical/chemical process of water treatment. To explore the different functions available, go [here](https://github.com/AguaClara/aide_design/blob/master/utility.py). Lastly, the `pipedatabase` module contains many functions related to pipe sizing. You can check out the different functions available [here](https://github.com/AguaClara/aide_design/blob/master/pipedatabase.py).
