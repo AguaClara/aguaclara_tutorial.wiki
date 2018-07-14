@@ -36,6 +36,7 @@ Atom starts out as a blazingly fast text editor with unlimited customization. Be
 - Atom works well with [Git](https://git-scm.com/) and [Github](https://github.com/), which serve a similar purpose as Google Drive, but for code.
 - Atom is open source, fulfilling AguaClara's commitment to open source technology.
 - Atom can be automatically customized to be ready for use in AguaClara.
+- Atom lets you collaborate with other team members on the same document in real time, much like with Google Drive.
 
 To learn more about Atom, check out the [Atom Flight Manual](http://flight-manual.atom.io/getting-started/sections/why-atom/).
 
