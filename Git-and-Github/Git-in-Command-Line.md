@@ -26,7 +26,7 @@ Running Git offers a new level of flexibility for managing your repositories in 
 
 To install Git, follow the instructions on [this page](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  For Windows, when installing Git through the installer, it is recommended you select the "Use Git from the Windows Command Prompt" option.  This will allow you to use all git commands through your terminal (CMD, Powershell, Anaconda) rather than having to use Git's personal terminal, Git Bash.
 
-![](https://github.com/AguaClara/aguaclara_tutorial/blob/master/Images/git1.PNG)
+![](Images/git1.PNG)
 
 # Using the Command Line
 
