@@ -5,13 +5,6 @@
 - [About the Software](#about-the-software)
   - [Why install these software tools?](#why-install-these-software-tools)
   - [What's being installed?](#whats-being-installed)
-- [Installation Instructions](#installation-instructions)
-  - [Atom & Sync Settings](#atom--sync-settings)
-  - [Git](#git)
-  - [Anaconda & Python](#anaconda--python)
-    - [PC Users](#pc-users)
-    - [Mac Users](#mac-users)
-  - [`pip` Packages](#pip-packages)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -33,17 +26,3 @@ Computer programming has played a crucial role in the work that AguaClara does, 
   - `pip`: for installing Python packages (collections of code with useful functions)
     - The [`aguaclara_research`](https://github.com/AguaClara/aguaclara_research) Python package
     - The [`aide_design`](https://github.com/AguaClara/aide_design.git) Python package
-
-# Installation Instructions
-
-## Anaconda & Python
-
-***TODO***: This entire section is misleading - AguaClara's Python packages are installed with the `pip` command, which is set up automatically when Python is installed. Anaconda provides the `conda` command, which is used to set up Python environments - a useful feature, but not what AguaClara team members will need. Hence, it makes no difference whether Anaconda is added to PATH. I'll change this section to reflect `pip` installation. -Oliver
-
-### Mac Users
-For Mac users, the process is slightly different. Once you've installed Atom and Anaconda, go to Atom and press `Cmnd + Shift + P`. Type into the search bar "`init`". The result you should click on is `Application: Open Your Init Script`. At this point, an `init.coffee` file will open. You'll want to copy this piece of code into the file:
-```
-process.env.PATH = ['/Users/kjuan25/anaconda3/bin/', process.env.PATH].join(':')
-```
-
-In your file, be sure to replace `/Users/kjuan25/anaconda3/bin/` with the location of your bin file within the Anaconda folder. You can find this by opening Terminal and typing `which python`. You should be sure to omit the `python` after `.../bin/`. Once the code has been pasted into the `init.coffee` file, save the file, close it, and restart Atom.

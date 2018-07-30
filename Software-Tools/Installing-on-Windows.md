@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Atom & Sync Settings](#atom--sync-settings)
+- [Git](#git)
+- [Anaconda & Python](#anaconda--python)
+- [`pip` Packages](#pip-packages)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Atom & Sync Settings
 
 1. Download the [Atom installer](https://atom.io/) and double-click it to begin installation. Atom should open up once it's installed.
