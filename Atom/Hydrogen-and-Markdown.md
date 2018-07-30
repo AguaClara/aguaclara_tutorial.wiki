@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Interactive Tutorial](#interactive-tutorial)
 - [Hydrogen for Atom](#hydrogen-for-atom)
   - [What is Hydrogen and why is it important to us?](#what-is-hydrogen-and-why-is-it-important-to-us)
 - [Using Hydrogen and Markdown in the context of AguaClara](#using-hydrogen-and-markdown-in-the-context-of-aguaclara)
@@ -15,6 +16,14 @@
 - [What are some resources to learn about writing in Markdown?](#what-are-some-resources-to-learn-about-writing-in-markdown)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Interactive Tutorial
+
+Now is a good time to get the [AguaClara Interactive Tutorial](https://github.com/AguaClara/aguaclara_tutorial/blob/master/AguaClara_Interactive_Tutorial.md), which covers the basics of the software tools used in AguaClara. To work on it:
+
+1. Ensure that [Git](https://git-scm.com/downloads) is installed.
+2. Navigate to Terminal (MacOS and Linux) or PowerShell (Windows).
+3. Type `git clone https://github.com/AguaClara/aguaclara_tutorial.git` and press Enter.
 
 # Hydrogen for Atom
 ## What is Hydrogen and why is it important to us?
