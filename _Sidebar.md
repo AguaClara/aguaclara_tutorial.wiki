@@ -78,8 +78,11 @@
   </ul>
 </details>
 <br>
+
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl">Toggl</a>
+<br>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues">Common Issues</a>
+<br>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Video-Tutorials">Video Tutorials</a>
