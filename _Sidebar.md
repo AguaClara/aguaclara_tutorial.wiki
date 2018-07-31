@@ -1,42 +1,85 @@
-# Table of Contents
+<h1>Table of Contents</h1>
 
-- [Home](https://github.com/AguaClara/aguaclara_tutorial/wiki)
-<ul>
-<li>
-<details open>
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki">Home</a>
+
+<details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Software-Tools">Software Tools</a>
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows">
-        Installing on Windows
-      </a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows">Installing on Windows</a>
     </li>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-MacOS">
-        Installing on MacOS
-      </a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-MacOS">Installing on MacOS</a>
     </li>
   </ul>
 </details>
-</li>
-</ul>
 
-  
-- [Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom)
-  - [Hydrogen and Markdown](https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-and-Markdown)
-  - [Saving Markdown to PDF](https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF)
-  - [Teletype](https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype)
-- [Git and Github](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github)
-  - [Git in Command Line](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-in-Command-Line)
-- [Python](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python)
-  - [Transitioning from MATLAB](https://github.com/AguaClara/aguaclara_tutorial/wiki/Transitioning-from-MATLAB)
-  - [Syntax](https://github.com/AguaClara/aguaclara_tutorial/wiki/Syntax)
-  - [Packages](https://github.com/AguaClara/aguaclara_tutorial/wiki/Packages)
-  - [Good Coding Practices](https://github.com/AguaClara/aguaclara_tutorial/wiki/Good-Coding-Practices)
-- [Cleaning a Turbidimeter](https://github.com/AguaClara/aguaclara_tutorial/wiki/Cleaning-a-Turbidimeter)<!--will reorganize this tomorrow!-->
-- [ProCoDA](https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA)
-- [Toggl](https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl)
-- [Common Issues](https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues)
-- [Video Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Video-Tutorials)
+<details>
+  <summary>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom">Atom</a>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-and-Markdown">Hydrogen-and-Markdown</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF">Saving Markdown to PDF</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype">Teletype</a>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github">Git and Github</a>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-in-Command-Line">Git in Command Line</a>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python">Python</a>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Transitioning-from-MATLAB">Transitioning from MATLAB</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Syntax">Syntax</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Packages">Packages</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Good-Coding-Practices">Good Coding Practices</a>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>
+    Research
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA">ProCoDA</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Cleaning-a-Turbidimeter">Cleaning a Turbidimeter</a>
+    </li>
+  </ul>
+</details>
+
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl">Toggl</a>
+
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues">Common Issues</a>
+
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Video-Tutorials">Video Tutorials</a>
