@@ -15,6 +15,7 @@
   - [Syntax](https://github.com/AguaClara/aguaclara_tutorial/wiki/Syntax)
   - [Packages](https://github.com/AguaClara/aguaclara_tutorial/wiki/Packages)
   - [Good Coding Practices](https://github.com/AguaClara/aguaclara_tutorial/wiki/Good-Coding-Practices)
+- [Cleaning a Turbidimeter](https://github.com/AguaClara/aguaclara_tutorial/wiki/Cleaning-a-Turbidimeter)<!--will reorganize this tomorrow!-->
 - [ProCoDA](https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA)
 - [Toggl](https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl)
 - [Common Issues](https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues)
