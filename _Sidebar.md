@@ -77,7 +77,7 @@
     </li>
   </ul>
 </details>
-
+<br>
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Toggl">Toggl</a>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues">Common Issues</a>
