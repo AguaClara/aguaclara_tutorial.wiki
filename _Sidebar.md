@@ -6,18 +6,12 @@
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Software-Tools">Software Tools</a>
   </summary>
-  <ul>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows">
-        Installing on Windows
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-MacOS">
-        Installing on MacOS
-      </a>
-    </li>
-  </ul>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows">
+      Installing on Windows
+    </a>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-MacOS">
+      Installing on MacOS
+    </a>
 </details>
 
 
