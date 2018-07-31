@@ -15,7 +15,7 @@
     </li>
   </ul>
 </details>
-
+<br>
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom">Atom</a>
@@ -32,7 +32,7 @@
     </li>
   </ul>
 </details>
-
+<br>
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github">Git and Github</a>
@@ -43,7 +43,7 @@
     </li>
   </ul>
 </details>
-
+<br>
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python">Python</a>
@@ -63,7 +63,7 @@
     </li>
   </ul>
 </details>
-
+<br>
 <details>
   <summary>
     Research
