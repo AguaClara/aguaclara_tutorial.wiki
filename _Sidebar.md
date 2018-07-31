@@ -1,9 +1,17 @@
 # Table of Contents
 
 - [Home](https://github.com/AguaClara/aguaclara_tutorial/wiki)
-- [Software Tools](https://github.com/AguaClara/aguaclara_tutorial/wiki/Software-Tools)
+
+<details open>
+  <summary>
+  - [Software Tools](https://github.com/AguaClara/aguaclara_tutorial/wiki/Software-Tools)
+  </summary>
   - [Installing on Windows](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows)
   - [Installing on MacOS](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-MacOS)
+<details>
+
+
+  
 - [Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom)
   - [Hydrogen and Markdown](https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-and-Markdown)
   - [Saving Markdown to PDF](https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF)
