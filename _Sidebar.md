@@ -73,7 +73,13 @@
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA">ProCoDA</a>
     </li>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Cleaning-a-Turbidimeter">Cleaning a Turbidimeter</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Calibration">Turbidimeter Calibration</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Cleaning">Turbidimeter Cleaning</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Turbidimeter-Problems">Common Turbidimeter Problems</a>
     </li>
   </ul>
 </details>
