@@ -1,5 +1,3 @@
-<span style="color:red"> <b> ATTN: Make image references "Images/Turbidimeter Maintenance/..." instead of "/Users/ahong7/..." </b> </span>
-
 Turbidimeters should be emptied and washed out before every experiment. <!--with distilled or tap water?-->
 Even if the reading displays 0.0 NTU, there may be clay or flocs that have collected in the top or bottom of the turbidimeter vials. These deposits can interfere with your experimental results, as they can be stirred up again by changes in flow rate.
 
