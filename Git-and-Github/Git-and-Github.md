@@ -23,7 +23,7 @@ Much of the work done in AguaClara is collaborative, so we need to be able to sh
 **Just like how a jellyfish is not a fish.**
 
 A common misconception is that Git and Github are the same thing because of the similar names. However, there are key differences between the two software tools:
-
+<!-- Make this a table -->
 - **Git** lives on your computer's command line and gives you a lot of control over managing the files that you edit.
 - **Github** is an online service that mainly stores the files that you manage; it doesn't offer as much control over them, though.
 - **Git** uploads and synchronizes the files you edit on your computer with files stored online on Github.
