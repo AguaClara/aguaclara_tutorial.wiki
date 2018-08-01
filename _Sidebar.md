@@ -2,6 +2,8 @@
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki">Home</a>
 
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Contributing-to-the-Wiki">Contributing to the Wiki</a>
+
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Software-Tools">Software Tools</a>
