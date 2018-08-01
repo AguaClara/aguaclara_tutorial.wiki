@@ -11,7 +11,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-***NOTE***: These instructions presume that you have a good understanding of how to use Markdown, Git, and Github. If that's not the case, please work through those tutorials first.
+***Prerequisites***:
+<!-- TODO: Add links -->
+
+- Markdown
+- Git
+- Github
 
 # I want a new tutorial...
 
