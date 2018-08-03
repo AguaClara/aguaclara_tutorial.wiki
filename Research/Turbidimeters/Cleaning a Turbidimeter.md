@@ -19,16 +19,16 @@ Even if the reading displays 0.0 NTU, there may be clay or flocs that have colle
 <span style="color:red"> <b> Is it?? </b> </span>
 
 <p align = center>
-<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb4.jpeg" width = 250>
-<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb5.jpeg" width = 250>
-<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb6.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb4.jpeg" width = 225>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb5.jpeg" width = 225>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb6.jpeg" width = 225>
 </p>
 
 4. Tightly screw the vial back in, wipe it with a Kim wipe free from water droplets or fingerprints, and then lock the black cylinder back into the turbidimeter.
 
 <p align = center>
 <img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb7.jpeg" width = 250>
-<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb8.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb8.png" width = 250>
 </p>
 
 5. If you used the white screws on the outflow turbidimeter tubes to block water passage, remember to unscrew them.
