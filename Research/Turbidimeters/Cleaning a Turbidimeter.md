@@ -5,30 +5,30 @@ Even if the reading displays 0.0 NTU, there may be clay or flocs that have colle
 1. Close the valves adjacent to the turbidimeter inlet and outlet so that water does not leak into it while cleaning.
 
 <p align = center>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb1.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb1.jpeg" width = 250>
 </p>
 
 2. Unlock and take out the black cylinder on top of the turbidimeter.
 
 <p align = center>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb2.jpeg" width = 250>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb3.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb2.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb3.jpeg" width = 250>
 </p>
 
 3. Unscrew the glass vial, empty and rinse it, then fill it with clean water. Tap water is sufficient. If there is still buildup or the glass is dirty wrap two Kim wipes around a brush until it is covered and use that to scrub the inside of the vial.
 <span style="color:red"> <b> Is it?? </b> </span>
 
 <p align = center>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb4.jpeg" width = 250>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb5.jpeg" width = 250>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb6.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb4.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb5.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb6.jpeg" width = 250>
 </p>
 
 4. Tightly screw the vial back in, wipe it with a Kim wipe free from water droplets or fingerprints, and then lock the black cylinder back into the turbidimeter.
 
 <p align = center>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb7.jpeg" width = 250>
-<img src="/Images/Turbidimeter Maintenance/CleanTurb8.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb7.jpeg" width = 250>
+<img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/Turbidimeter-Maintenance/CleanTurb8.jpeg" width = 250>
 </p>
 
 5. If you used the white screws on the outflow turbidimeter tubes to block water passage, remember to unscrew them.
