@@ -2,18 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [What do I need to install?](#what-do-i-need-to-install)
 - [Why install these software tools?](#why-install-these-software-tools)
-- [What's being installed?](#whats-being-installed)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Why install these software tools?
-
-**These software tools make it easier for you to conduct research and convey your findings to the rest of the team.**
-
-Computer programming has played a crucial role in the work that AguaClara does, and not just in the Apps & Algorithms teams! Research and fabrication teams benefit greatly from writing simple code to run hydraulic calculations. Furthermore, code is a great way to make your research reports interactive and intuitive. Don't worry if you've never written a line of code before - this tutorial with teach you everything you need to know.
-
-# What's being installed?
+# What do I need to install?
 
 - [Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom): for writing code.
   - [Sync Settings](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installation#setting-up-atom-for-aguaclara-development): for making your Atom settings and plug-ins ready for AguaClara development.
@@ -23,3 +17,9 @@ Computer programming has played a crucial role in the work that AguaClara does, 
   - `pip`: for installing Python packages (collections of code with useful functions)
     - The [`aguaclara_research`](https://github.com/AguaClara/aguaclara_research) Python package
     - The [`aide_design`](https://github.com/AguaClara/aide_design.git) Python package
+
+# Why install these software tools?
+
+**These software tools make it easier for you to conduct research and convey your findings to the rest of the team.**
+
+Computer programming has played a crucial role in the work that AguaClara does, and not just in the Apps & Algorithms teams! Research and fabrication teams benefit greatly from writing simple code to run hydraulic calculations. Furthermore, code is a great way to make your research reports interactive and intuitive. Don't worry if you've never written a line of code before - this tutorial with teach you everything you need to know.
