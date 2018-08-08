@@ -38,7 +38,7 @@ If you run into any errors or bugs while writing Python code, follow these gener
 2. ***Search for a solution online.*** It's very likely that someone else has experienced the same problem that you're facing, and discussed it online. Try searching for both
     - The error message
     - What you're trying to do with the code
-3. ***Ask someone for help.*** Sometimes you may not find the answer online - ask your subteam lead, RA, or someone on Apps & Algorithms for help. Better yet, open an issue on [Github](https://github.com) or a question on [Stack Overflow](https://stackoverflow.com) so that more people can see it and try to figure it out.
+3. ***Ask someone for help.*** Sometimes you may not find the answer online - ask your subteam lead, RA, or someone on Apps & Algorithms for help. Better yet, open an issue on [Github](https://github.com/AguaClara/aguaclara_tutorial/issues/new) or a question on [Stack Overflow](https://stackoverflow.com) so that more people can see it and try to figure it out.
 
 ## External Resources
 
