@@ -43,3 +43,5 @@
 1. Open **Terminal**, as you did when [installing Git](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-on-Windows#git).
 2. Run the following command, carefully observing spaces and punctuation:
     - `pip install aguaclara_research aide_design --user`
+
+Now, you're ready to get the [Interactive Tutorials]("https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials").
