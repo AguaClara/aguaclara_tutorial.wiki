@@ -17,8 +17,10 @@
     </li>
   </ul>
 </details>
+<br>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials">Interactive Tutorials</a>
+<br>
 
 <details>
   <summary>

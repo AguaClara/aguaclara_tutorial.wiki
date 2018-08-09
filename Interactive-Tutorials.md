@@ -1,4 +1,4 @@
-At the ends of some sections, you'll need to complete *interactive tutorials* from the `aguaclara_tutorial` repository; this tutorial will explain how to complete them.
+At the ends of some sections, you'll need to complete *interactive tutorials* from the `aguaclara_tutorial` repository; this tutorial will explain how to use them.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
