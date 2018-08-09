@@ -73,3 +73,4 @@ Now we'll *clone*, or download, the repository that you just forked.
 <!-- TODO: Add a screen recording of cloning the repo. -->
 
 Now, you should be able to open this repository folder in **Atom**.
+<!-- TODO: Change the above line to link to the Atom tutorial. -->
