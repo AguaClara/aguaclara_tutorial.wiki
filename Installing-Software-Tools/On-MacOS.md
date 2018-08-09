@@ -44,4 +44,4 @@
 2. Run the following command, carefully observing spaces and punctuation:
     - `pip install aguaclara_research aide_design --user`
 
-Now, you're ready to get the [Interactive Tutorials]("https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials").
+**Now, you're ready to get the [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials).**
