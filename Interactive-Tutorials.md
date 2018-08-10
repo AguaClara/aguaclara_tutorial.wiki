@@ -2,7 +2,7 @@ At the ends of some sections, you'll need to complete *interactive tutorials* fr
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
 
 - [The Command Line](#the-command-line)
   - [Why use the command line?](#why-use-the-command-line)
@@ -10,7 +10,7 @@ At the ends of some sections, you'll need to complete *interactive tutorials* fr
   - [Basic Commands](#basic-commands)
 - [Using the Interactive Tutorials](#using-the-interactive-tutorials)
   - [Fork the Repository](#fork-the-repository)
-  - [Clone your Repository](#clone-your-repository)
+  - [Clone Your Repository](#clone-your-repository)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -66,11 +66,11 @@ Now we'll *clone*, or download, the repository that you just forked.
 1. Open your *command line*.
 2. Enter `ls`
     - The command line starts in your "home" directory, which should contain folders like `Desktop/`, `Documents/`, `Pictures/`, etc.
-3. If you'd like to put the *Interactive Tutorials* elsewhere, use the *ls* and *cd* to get to your preferred directory.
+3. If you'd like to put the *Interactive Tutorials* elsewhere, use `ls` and `cd` to get to your preferred directory.
 4. Enter `git clone`, a space, and then the URL that you copied above.
+    - The command should look like `git clone https://github.com/<yourusername>/aguaclara_tutorial.git`
     - Git should begin downloading your `aguaclara_tutorial` repository to your current directory.
 
 <!-- TODO: Add a screen recording of cloning the repo. -->
 
-Now, you should be able to open this repository folder in **Atom**.
-<!-- TODO: Change the above line to link to the Atom tutorial. -->
+**Now, continue with the [Atom tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom).**

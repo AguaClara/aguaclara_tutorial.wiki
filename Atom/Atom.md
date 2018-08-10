@@ -2,7 +2,7 @@
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
 
 - [What is Atom?](#what-is-atom)
   - [Text Editor vs. IDE](#text-editor-vs-ide)
@@ -66,3 +66,5 @@ We encourage you to try out and experiment with alternative text editors/IDE's t
   - *-* Difficult to use
 
 If you so choose to use something other than Atom, you're on your own to figure out how to use it. That's not all too bad - each has extensive tutorials that are readily available online!
+
+**Now, continue with the [Markdown tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/).**
