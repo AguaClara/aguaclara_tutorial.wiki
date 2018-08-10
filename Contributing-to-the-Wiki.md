@@ -11,13 +11,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-***Prerequisites***:
-<!-- TODO: Add links -->
-
-- Markdown
-- Git
-- Github
-
 # I want a new tutorial...
 
 ## ...and I'll write it.
