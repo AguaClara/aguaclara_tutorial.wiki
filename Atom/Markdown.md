@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [What is Markdown?](#what-is-markdown)
+  - [Why use Markdown?](#why-use-markdown)
+- [Markdown Basics](#markdown-basics)
+  - [Working with Markdown Files](#working-with-markdown-files)
+  - [Basic Text](#basic-text)
+  - [Headers](#headers)
+  - [Emphasis](#emphasis)
+  - [Lists](#lists)
+  - [Links](#links)
+  - [Images](#images)
+  - [Code Formatting](#code-formatting)
+  - [Tables](#tables)
+  - [Blockquotes](#blockquotes)
+  - [Horizontal Rules](#horizontal-rules)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ![](https://www.fullstackpython.com/img/logos/markdown.png)
 
 # What is Markdown?
@@ -200,6 +221,6 @@ To add a horizontal rule, put three dashes (-) on a line.
 
 *For some more ways to use Markdown, check out the [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).*
 
-**Now, complete Lesson 1 of the interactive tutorials. It's in the `Lesson-1-Markdown.md` file in your `aguaclara_tutorial` repository.**
+**Now, complete Lesson 1 of the interactive tutorials. It's in the `Interactive-Tutorial-1-Markdown.md` file in your `aguaclara_tutorial` repository.**
 
 **Then, continue with the [Saving Markdown to PDF tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF).**

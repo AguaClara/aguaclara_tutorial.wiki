@@ -21,6 +21,7 @@
 8. Set the Gist Id to `8cb1fed2721e41873e9bcb315c804579`.
     - This synchronizes your Atom settings and plug-ins with the required [AguaClara Atom configuration](https://gist.github.com/ethan92429/8cb1fed2721e41873e9bcb315c804579).
 9. Restart Atom. `sync-settings` will do its job in the background. You can check on its progress in File > Settings > Packages.
+    - If you get a dialog box saying that `sync-settings` is out of date, click "Restore".
 
 # Git
 
