@@ -28,7 +28,7 @@
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-and-Markdown">Hydrogen-and-Markdown</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Markdown">Markdown</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF">Saving Markdown to PDF</a>
@@ -63,6 +63,9 @@
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Packages">Packages</a>
+    </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-and-Markdown">Hydrogen-and-Markdown</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Good-Coding-Practices">Good Coding Practices</a>
