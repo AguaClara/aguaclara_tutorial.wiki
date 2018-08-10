@@ -61,7 +61,8 @@ Leave an empty line between paragraphs.
 ## Headers
 
 ```
-# To write a header, write a pound symbol (#), followed by a space, followed by your header text.
+# To write a header, write a pound symbol (#), followed by a space, followed by your
+header text.
 ```
 
 # To write a header, write a pound symbol (`#`), followed by a space, followed by your header text.
@@ -131,7 +132,8 @@ Leave an empty line between paragraphs.
 ## Links
 
 ```
-To insert a link, [put the display text in square brackets and the URL in parentheses](http://aguaclara.cornell.edu).
+To insert a link, [put the display text in square brackets and the URL in parentheses]
+(http://aguaclara.cornell.edu).
 
 Unformatted URL's automatically become links: http://aguaclara.cornell.edu
 ```
@@ -143,9 +145,12 @@ Unformatted URL's automatically become links: http://aguaclara.cornell.edu
 ## Images
 
 ```
-To insert an image, put an exclamation point (!) before a link to the image. ![The display text appears when you hover over the image.](http://aguaclara.cornell.edu/images/logo.png)
+To insert an image, put an exclamation point (!) before a link to the image. ![The
+display text appears when you hover over the image.]
+(http://aguaclara.cornell.edu/images/logo.png)
 
-You can also link to local files, although they won't show up on Github online. ![This image is in the wiki repository.](../Images/AguaClaraHome.png)
+You can also link to local files, although they won't show up on Github online.
+![This image is in the wiki repository.](../Images/AguaClaraHome.png)
 ```
 
 To insert an image, put an exclamation point (!) before a link. ![The display text appears when you hover over the image.](http://aguaclara.cornell.edu/images/logo.png)
@@ -157,7 +162,8 @@ You can also link to local files, although they won't show up online on Github. 
 ````
 To add formatted code, `begin and end your code with backticks (`) `.
 
-The backtick (`) is usually found under the Esc button on your keyboard. It is NOT an apostrophe (') !
+The backtick (`) is usually found under the Esc button on your keyboard. It is NOT an
+apostrophe (') !
 
 ```
 To make a block of formatted code, begin and end your code with triple backticks (`).
@@ -165,7 +171,8 @@ To make a block of formatted code, begin and end your code with triple backticks
 
 ```python
 def foo():
-    print("Add the name of your programming language after the first triple backtics to add syntax highlighting.")
+    print("Add the name of your programming language after the first triple backticks
+    to add syntax highlighting.")
 ```
 ````
 
@@ -179,7 +186,8 @@ To make a block of formatted code, begin and end your code with triple backticks
 
 ```python
 def foo():
-    print("Add the name of your programming language after the first triple backtics to add syntax highlighting.")
+    print("Add the name of your programming language after the first triple backticks
+    to add syntax highlighting.")
 ```
 
 ## Tables
@@ -202,7 +210,8 @@ def foo():
 ## Blockquotes
 
 ```
-> To add a blockquote, write a greater than symbol (>), followed by a space, followed by your quoted text.
+> To add a blockquote, write a greater than symbol (>), followed by a space, followed
+by your quoted text.
 ```
 
 > To add a blockquote, write a greater than symbol (>), followed by a space, followed by your quoted text.
