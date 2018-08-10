@@ -8,6 +8,8 @@
   - [Working with Markdown Files](#working-with-markdown-files)
   - [Basic Text](#basic-text)
   - [Headers](#headers)
+- [To write a header, write a pound symbol (`#`), followed by a space, followed by your header text.](#to-write-a-header-write-a-pound-symbol--followed-by-a-space-followed-by-your-header-text)
+  - [Add pound symbols to write lower level (smaller) headers.](#add-pound-symbols-to-write-lower-level-smaller-headers)
   - [Emphasis](#emphasis)
   - [Lists](#lists)
   - [Links](#links)
@@ -16,6 +18,7 @@
   - [Tables](#tables)
   - [Blockquotes](#blockquotes)
   - [Horizontal Rules](#horizontal-rules)
+  - [LaTeX Formatting](#latex-formatting)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -228,6 +231,18 @@ To add a horizontal rule, put three dashes (-) on a line.
 ---
 
 *For some more ways to use Markdown, check out the [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).*
+
+## LaTeX Formatting
+
+In Atom, `Ctrl + Shift + M` will automatically display LaTeX formatted equations within Markdown files. They won't show up on this wiki page, but try pasting this line into a Markdown file in Atom:
+
+```
+$$ a^2 + b^2 = c^2 $$
+```
+
+Please refer to [this LaTeX tutorial](https://www.latex-tutorial.com/tutorials/amsmath/) to learn how to write equations.
+
+<!-- TODO: Elaborate on writing LaTeX equations. -->
 
 **Now, complete Lesson 1 of the interactive tutorials. It's in the `Interactive-Tutorial-1-Markdown.md` file in your `aguaclara_tutorial` repository.**
 
