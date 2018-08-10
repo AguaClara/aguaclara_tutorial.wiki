@@ -67,4 +67,4 @@ We encourage you to try out and experiment with alternative text editors/IDE's t
 
 If you so choose to use something other than Atom, you're on your own to figure out how to use it. That's not all too bad - each has extensive tutorials that are readily available online!
 
-**Now, continue with the [Markdown tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/).**
+**Now, continue with the [Markdown tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Markdown).**
