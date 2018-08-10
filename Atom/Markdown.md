@@ -8,8 +8,6 @@
   - [Working with Markdown Files](#working-with-markdown-files)
   - [Basic Text](#basic-text)
   - [Headers](#headers)
-- [To write a header, write a pound symbol (`#`), followed by a space, followed by your header text.](#to-write-a-header-write-a-pound-symbol--followed-by-a-space-followed-by-your-header-text)
-  - [Add pound symbols to write lower level (smaller) headers.](#add-pound-symbols-to-write-lower-level-smaller-headers)
   - [Emphasis](#emphasis)
   - [Lists](#lists)
   - [Links](#links)
