@@ -132,8 +132,8 @@ header text.
 ## Links
 
 ```
-To insert a link, [put the display text in square brackets and the URL in parentheses]
-(http://aguaclara.cornell.edu).
+To insert a link, [put the display text in square brackets and the URL in
+parentheses](http://aguaclara.cornell.edu).
 
 Unformatted URL's automatically become links: http://aguaclara.cornell.edu
 ```
@@ -186,8 +186,7 @@ To make a block of formatted code, begin and end your code with triple backticks
 
 ```python
 def foo():
-    print("Add the name of your programming language after the first triple backticks
-    to add syntax highlighting.")
+    print("Add the name of your programming language after the first triple backticks to add syntax highlighting.")
 ```
 
 ## Tables
