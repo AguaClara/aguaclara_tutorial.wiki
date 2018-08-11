@@ -5,7 +5,7 @@
 - [What is Markdown?](#what-is-markdown)
   - [Why use Markdown?](#why-use-markdown)
 - [Markdown Basics](#markdown-basics)
-  - [Working with Markdown Files](#working-with-markdown-files)
+  - [Previewing Markdown Files](#previewing-markdown-files)
   - [Basic Text](#basic-text)
   - [Headers](#headers)
   - [Emphasis](#emphasis)
@@ -36,14 +36,14 @@ Markdown is derived from **HTML**, which makes up much of the websites you visit
 
 # Markdown Basics
 
-## Working with Markdown Files
+## Previewing Markdown Files
 
-We'll be using **Atom** to view and edit Markdown files:
+We'll be using **Atom** to edit Markdown files and preview them nicely:
 
 1. Open **Atom** and open the `aguaclara_tutorial/` repository folder that you cloned (or any other project folder you have).
-2. Click on one of the `*.md` files in the left Project pane to view it.
+2. Click on one of the `*.md` files in the left Project pane to open it.
 3. Press `Ctrl + Shift + M` to open a formatted preview on the right.
-    - If a preview didn't show up, review the instructions on [installing Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software-Tools), or install the `markdown-preview-enhanced` package.
+    - If a preview didn't show up, review the instructions on [installing Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software-Tools).
 
 All Markdown files must be **text files with the `.md` file extension**. All of the text files within the `aguaclara_tutorial` repository are already Markdown files.
 
