@@ -32,7 +32,7 @@ Markdown is derived from **HTML**, which makes up much of the websites you visit
 
 - Markdown is *easy to read*, even when unformatted. Click "Edit" in the top right to see for yourself!
 - Markdown is an *open source format*, unlike Microsoft Word. Anyone can create and edit Markdown files without paying for software, fulfilling AguaClara's devotion to open source software.
-- Markdown is *easy to write*. You won't have to worry about line spacing, margins, or anything else that makes Word documents difficult to write!
+- Markdown is *easy to write*. You won't have to worry about line spacing, margins, or anything else that makes Word documents difficult to use!
 
 # Markdown Basics
 
