@@ -25,7 +25,7 @@
 
 Click on the Teletype icon (a radio tower) in the bottom right. You should see this window:
 
-![Teletype Sign In](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom-and-Markdown/Images/TeletypeSignIn.png)
+![Teletype Sign In](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown/Images/TeletypeSignIn.png)
 
 When you use Teletype for the first time, you'll need to give it access to your Github account:
 
