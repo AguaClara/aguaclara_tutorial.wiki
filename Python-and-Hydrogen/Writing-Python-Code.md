@@ -282,3 +282,6 @@ The volume of the cube is 27 inches.
 40 is even.
 ```
 
+**Now, complete Lesson 2 of the interactive tutorials. It's in the `Interactive-Tutorial-2-Python-Basics.py` file in your `aguaclara_tutorial` repository.**
+
+**Then, continue with the [Running Python Code](https://github.com/AguaClara/aguaclara_tutorial/wiki/Running-Python-Code) tutorial.**
