@@ -2,7 +2,15 @@
 
 Here, you will find useful tutorials on Atom, Git and Github, Python, and other software tools used in AguaClara. All of these tutorials are meant to give you a basic understanding of these software tools, and how to best use them for your work.
 
-**To get started, visit the [Installing Software Tools](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software-Tools) tutorial.**
+These tutorials have 5 sections:
+
+1. [Installing Software](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software)
+2. [Atom and Markdown](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown)
+3. [Python and Hydrogen](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen)
+4. [Git and Github](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github)
+5. [Research](https://github.com/AguaClara/aguaclara_tutorial/wiki/Research)
+
+**To get started, visit the [Installing Software](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software) section.**
 
 ## Helpful Links
 
