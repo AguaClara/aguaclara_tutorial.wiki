@@ -42,7 +42,7 @@
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Basics">Python Basics</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python">Writing Python</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Transitioning-from-MATLAB">Transitioning from MATLAB</a>

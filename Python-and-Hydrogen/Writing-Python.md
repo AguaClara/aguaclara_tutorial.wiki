@@ -4,7 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Writing Python](#writing-python)
+- [Writing Python in Atom](#writing-python-in-atom)
   - [How this tutorial works](#how-this-tutorial-works)
 - [Basic Operations](#basic-operations)
   - [Printing](#printing)
@@ -160,7 +160,7 @@ True
 ## Dictionaries
 
 ```python
->>> a_dict = {'key': 'value', 'integer': 5, 'float': 2.0, 'boolean': True} # Think of a real-life dictionary, word: definition.
+>>> a_dict = {'key': 'value', 'integer': 5, 'float': 2.0, 'boolean': True} # Think of a real-life dictionary. word: definition
 
 >>> a_dict
 {'key': 'value', 'integer': 5, 'float': 2.0, 'boolean': True}
@@ -176,7 +176,7 @@ value
 
 # Conditional Statements and Loops
 
-For this section, pay attention to the indentation of each line!
+For this section, pay attention to the indentation of each line! Each indent must be 4 spaces or a tab.
 
 ## `if elif else`
 
@@ -281,3 +281,4 @@ The volume of the cube is 27 inches.
 >>> parity(40)
 40 is even.
 ```
+
