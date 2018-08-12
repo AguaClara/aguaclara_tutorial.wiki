@@ -17,14 +17,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Interactive Tutorial
-
-Now is a good time to get the [AguaClara Interactive Tutorial](https://github.com/AguaClara/aguaclara_tutorial/blob/master/AguaClara_Interactive_Tutorial.md), which covers the basics of the software tools used in AguaClara. To work on it:
-
-1. Ensure that [Git](https://git-scm.com/downloads) is installed.
-2. Navigate to Terminal (MacOS and Linux) or PowerShell (Windows).
-3. Type `git clone https://github.com/AguaClara/aguaclara_tutorial.git` and press Enter.
-
 # Hydrogen for Atom
 ## What is Hydrogen and why is it important to us?
 Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Hydrogen also allows you to run Python code within any Markdown file.
@@ -79,15 +71,3 @@ The great thing about Hydrogen is that it's incredibly easy to know if the Pytho
 Hydrogen will also tell you when your code is bad and won't execute by giving you the error message that any other Python interpreter would give if you attempted to run the same bad code. In the case of our sample code, I left out a single quote at the end of my message, so Python couldn't interpret it as a `string`, and Hydrogen told me what the syntax error was in the message.
 
 ![BadHydrogenRun](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/BadHydrogenRun.png)
-
-# LaTeX formatting in Markdown
-Atom has a plug-in called `Markdown Preview Plus` that you should have installed already. This plug-in enables you to get a rendering of your Markdown file in Atom, and render LaTeX equations. To get a rendering of your Markdown file, press `Cntrl + Shift + M`
-
-To indicate where a LaTeX equation is within the file, you'll have to enclose your equation with `$$...$$`. To toggle LaTeX rendering, press `Cntrl + Shift + X`.  
-
-
-# What are some resources for Hydrogen in case I get stuck?
-One of the best resources to learn about Hydrogen is the Internet! Since it's open-source, the available resources and community members are vast. A good resource to learn about Hydrogen is from the developers themselves, which can be accessed [here](https://www.gitbook.com/book/nteract/hydrogen/details). Another great resource is [StackOverflow](https://stackoverflow.com), which is a community forum that provides solutions to all sorts of computing and programming issues. Once you've exhausted those resources, feel free to reach out to subteam leads and RAs.
-
-# What are some resources to learn about writing in Markdown?
-Markdown is a really easy word processing language compared to LaTeX. In this repository, there's an `AguaClara_Interactive_Tutorial.md` file that contains interactive Markdown, Python, and Atom tutorials. Alternatively, here's a great [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to learn about writing in Markdown.
