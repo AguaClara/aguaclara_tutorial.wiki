@@ -57,3 +57,7 @@ As the host, your collaborators can't see your Project pane or the files in it w
 As a guest, you'll need your host to open any files that you want to edit.
 
 Much like with Google Docs, you'll see differently colored cursors for each person that you're working with. Clicking on their icon in the bottom right will let you jump to whatever they're working on.
+
+**Now, feel free to try out Teletype with someone else on the `Interactive-Tutorial-1-Markdown.md` file in your `aguaclara_tutorial` repository.**
+
+**Congratulations, you've finished the [Atom and Markdown](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown) section! You can now move on to the [Python and Hydrogen](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen) section.**

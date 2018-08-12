@@ -2,10 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [What is Markdown?](#what-is-markdown)
-  - [Why use Markdown?](#why-use-markdown)
-- [Markdown Basics](#markdown-basics)
-  - [Previewing Markdown Files](#previewing-markdown-files)
+- [Using Markdown](#using-markdown)
   - [Basic Text](#basic-text)
   - [Headers](#headers)
   - [Emphasis](#emphasis)
@@ -20,23 +17,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-![](https://www.fullstackpython.com/img/logos/markdown.png)
-
-# What is Markdown?
-
-**A text file format that is easy to use and read.**
-
-Markdown is derived from **HTML**, which makes up much of the websites you visit on a daily basis. Because of that, Markdown is used to format user-submitted content on many websites, like Github - *you're reading a Markdown file right now!*
-
-## Why use Markdown?
-
-- Markdown is *easy to read*, even when unformatted. Click "Edit" in the top right to see for yourself!
-- Markdown is an *open source format*, unlike Microsoft Word. Anyone can create and edit Markdown files without paying for software, fulfilling AguaClara's devotion to open source software.
-- Markdown is *easy to write*. You won't have to worry about line spacing, margins, or anything else that makes Word documents difficult to use!
-
-# Markdown Basics
-
-## Previewing Markdown Files
+# Using Markdown
 
 We'll be using **Atom** to edit Markdown files and preview them nicely:
 
