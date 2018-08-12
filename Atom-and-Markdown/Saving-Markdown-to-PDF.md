@@ -5,4 +5,4 @@
 
 **Now, save `Interactive-Tutorial-1-Markdown.md` as a PDF and put it in your `aguaclara_tutorial` repository folder.**
 
-**Then, continue with the [Teletype Basics](https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype) tutorial.**
+**Then, continue with the [Teletype Basics](https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype-Basics) tutorial.**
