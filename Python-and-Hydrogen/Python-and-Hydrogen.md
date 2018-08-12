@@ -48,9 +48,9 @@ Apart from these tutorials, there are a number of great resources to learn more 
 
 - CS 1110 posts lectures on its website [here](https://www.cs.cornell.edu/courses/cs1110/2017fa/index.php).
   - You can also learn about general programming using Python by enrolling in CS 1133, which is 2 credits S/U and covers the basics of the language.
-- [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
-- [Stack Overflow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
+- [Learn X in Y minutes: Python](https://learnxinyminutes.com/docs/python/) is the fastest way to get a basic understanding of Python syntax.
 - [Code Academy](https://www.codecademy.com/catalog/subject/web-development) and [Learn Python](https://www.learnpython.org) have great interactive tutorials to learn how to code in Python.
+- [Stack Overflow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
 
 # What is Hydrogen?
 

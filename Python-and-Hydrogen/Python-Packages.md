@@ -146,3 +146,51 @@ When I run the above code, I get the following plot:
   - Shows the plot in Atom when you run the code with Hydrogen
 
 For more tutorials on plotting, check out this [page](https://matplotlib.org/users/pyplot_tutorial.html) or this [page](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python). You can also access a `matplotlib` cheatsheet [here](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Matplotlib_Cheat_Sheet.pdf).
+
+# Arrays and Lists in Python
+Python has no native array type. Instead, it has lists, which are defined using `[ ]`:
+
+```python
+myList = [0, 1, 2, 3]
+```
+
+In order to use arrays, we will utilize the NumPy package, which comes with the Anaconda installation. Like the `math` package, NumPy has to be imported into your code. Typically, we will import it via `aide_design.play` as `np` as you will see in a lot of AguaClara code. To turn my list into an array, I would simply write this code:
+
+```python
+from aide_design.play import*
+myArray = np.array(myList)
+```
+
+To make a 2D array, I can use the same `np.array()` command. Below is an example of how to make a 2D array.
+
+```python
+my2DArray = np.array([[1 ,2, 3], [4, 5, 6], [7, 8, 9]])
+```
+
+If I want to pull out a single row or column from my 2D array, I would do the following:
+
+```python
+my2DArray[:,1] # This will give me the middle column
+
+my2DArray[1,:] # This will give me the middle row
+```
+
+To find the length of a 1D array or size or shape of a 2D array, I can do the following:
+
+```python
+len(myArray) # This tells me the length of myArray
+
+np.size(my2DArray) # This tells me the size of my2DArray
+
+np.shape(my2DArray) # This tells me the dimensions of my2DArray
+```
+
+NumPy arrays also support units, which are mentioned later in this guide. If I wanted to apply units to my array, I would run this code:
+
+```python
+myArrayUnits = myArray * u.m
+```
+
+Say I want an array of a specified size starting from 0, something that would be helpful for generating a plot. I could use `np.arange()` to do this. If I want an array from 0 to 9, or of size 10, I would simply run `np.arange(10)`. I can also specify two bounds and a step size if I want to have even greater control over my array. To do this, I would still use `np.arange()`, but with 3 inputs as such: `np.arange(low, high, step size)`, so `np.arange(0, 1, 0.1)` would give me an array from 0 to, but not including, 1 in 0.1 increments.
+
+NumPy has many capabilities, which I won't be able to discuss in-depth on the Wiki, but [here's](https://www.dataquest.io/blog/numpy-cheat-sheet/) a great guide to learn more about NumPy's power.

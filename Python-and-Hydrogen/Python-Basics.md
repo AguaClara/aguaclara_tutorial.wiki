@@ -1,52 +1,203 @@
-# Python Guide
-## Basic Math Operations
-Python follows PEMDAS when performing basic math operations, but when you're working with a lot of math operations, use parentheses liberally as it will ensure the calculation is performed exactly how you want. The list below shows you these basic operations in Python language.
+***NOTE: This is not a comprehensive guide to Python!*** We've only put the basics that would be useful in the context of an AguaClara research report. To continue learning Python, review [these external resources](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen#external-resources).
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Writing Python](#writing-python)
+  - [How this tutorial works](#how-this-tutorial-works)
+- [Basic Operations](#basic-operations)
+  - [Printing](#printing)
+  - [Comments](#comments)
+  - [Math](#math)
+  - [Logic](#logic)
+- [Data Structures](#data-structures)
+  - [Variables](#variables)
+  - [Lists](#lists)
+  - [Dictionaries](#dictionaries)
+- [Conditional Statements and Loops](#conditional-statements-and-loops)
+  - [`if elif else`](#if-elif-else)
+  - [`for`](#for)
+  - [`while`](#while)
+  - [Nesting](#nesting)
+- [Functions](#functions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Writing Python
+
+Like with Markdown, we'll be using **Atom** to edit Python files:
+
+1. Open **Atom** and open the `aguaclara_tutorial/` repository folder that you cloned (or any other project folder you have).
+2. Click on one of the `*.py` files in the left Project pane to open it.
+
+All Python files must be **files with the `.py` file extension**.
+
+## How this tutorial works
+
+Some code examples will look like this:
 
 ```python
-3 + 4 # This is addition
-3 - 4 # This is subtraction
-3 / 4 # This is division
-3 ** 4 # This is raising to a power
+>>> print('Hydrate or diedrate')
+Hydrate or diedrate
 ```
 
-## Basic Logical Operations
-When writing a conditional statement, you'll typically use logical operators to set the conditions for which a statement will be executed. These operators are shown in Python syntax as follows:
+The triple greater-than symbols `>>>` indicate that that line of Python code is being run in the **interactive Python interpreter** in the command line. The next line is what that line of Python code would output.
+
+The **interactive Python interpreter** will be explained later on.
+
+# Basic Operations
+
+## Printing
 
 ```python
-x == y # Returns true if x and y are the same, otherwise it returns false
-x != y # Returns true if x and y are not the same, otherwise it returns false
-x > y # Returns true if x > y, otherwise it returns false
-x < y # Returns true if x < y, otherwise it returns false
-x >= y # Returns true if x >= y, otherwise it returns false
-x <= y # Returns true if x <= y, otherwise it returns false
+>>> print('You can keep strings in single quotes,')
+You can keep strings in single quotes,
+>>> print("or double quotes!")
+or double quotes!
 ```
 
-## Conditionals and Loops
-Just like MATLAB, Python has `if else` statements, `for` loops, and `while loops`.
-
-### `if else` Statements
-When writing an `if else` statement, your condition must always be followed by a colon `:`. This is what a good `if else` statement looks like:
+## Comments
 
 ```python
-if x == 5:
-  print('x is 5')
-else:
-  print('x is not 5')
+print('This code will run,') # but this will not.
+
+"""
+Here's a
+block comment!
+"""
 ```
 
-### `elif`
-If you have more than two conditions, you can add `elif` to add actions for your extra conditions.
+## Math
 
 ```python
-if x == 5:
-  print('x is 5')
-elif X == 6:
-  print('x is 6')
-else:
-  print('x is neither 5 nor 6')  
+>>> 5 + 2
+7
+>>> 5 - 2
+3
+>>> 5 * 2
+10
+>>> 5 / 2 # Dividing integers will round floats (decimals) down.
+2
+>>> 5.0 / 2.0 # Dividing floats will return floats.
+2.5
+>>> 5 ** 2 # Exponentiation
+25
+>>> 5 % 2 # Modulo
+1
+>>> (5 + 2) * 5 + 2 # PEMDAS
+37
 ```
 
-### `for` Loops
+## Logic
+
+```python
+>>> True and False # Note that all of these are case-sensitive.
+False
+>>> False or True
+True
+# Visit here for more on and/or: https://bit.ly/2vA64pM
+
+>>> 5 == 5
+True
+>>> 5 == 2
+False
+
+>>> 5 != 5
+False
+>>> 5 == 2
+True
+
+>>> 5 > 2
+True
+>>> 5 < 2
+False
+>>> 5 <= 5
+True
+>>> 5 >= 5
+True
+```
+
+# Data Structures
+
+## Variables
+
+```python
+variables = 'can store strings'
+or_integers = 5
+or_floats = 2.0
+or_booleans = True
+```
+
+## Lists
+
+```python
+>>> a_list = ['can store anything!', 5, 2.0, True]
+
+>>> a_list
+['can store anything!', 5, 2.0, True]
+>>> a_list[0]
+can store anything!
+>>> a_list[3]
+True
+
+>>> a_list.append('add an entry to the end')
+>>> a_list
+['can store anything!', 5, 2.0, True, 'add an entry to the end']
+
+>>> a_list.pop() # remove an entry from the end
+>>> a_list
+['can store anything!', 5, 2.0, True]
+
+>>> a_list[0] = 'change an entry'
+>>> a_list
+['change an entry', 5, 2.0, True]
+```
+
+## Dictionaries
+
+```python
+>>> a_dict = {'key': 'value', 'integer': 5, 'float': 2.0, 'boolean': True} # Think of a real-life dictionary, word: definition.
+
+>>> a_dict
+{'key': 'value', 'integer': 5, 'float': 2.0, 'boolean': True}
+>>> a_dict['key']
+value
+>>> a_dict['integer']
+1
+
+>>> a_dict['key'] = 'change an entry'
+>>> a_dict
+{'key': 'change an entry', 'integer': 5, 'float': 2.0, 'boolean': True}
+```
+
+# Conditional Statements and Loops
+
+## `if elif else`
+
+```python
+>>> x = 10
+>>> if(x > 10):
+...     print('x is greater than 10.')
+... elif(x < 10):
+...     print('x is less than 10.')
+... else:
+...     print('x is exactly 10.')
+... 
+x is exactly 10.
+
+# What if x was something different?
+
+>>> x = 8
+>>> # Pretend the if-elif-else statement is here
+x is less than 10.
+
+>>> x = 12
+>>> # Pretend the if-elif-else statement is here
+x is greater than 10.
+```
+
+## `for`
 Like `if` statements, `for` loops must end with a colon `:` at the end of your header. You must also include an `in` when writing your header. When ending a for loop, you don't need an `end` statement like in MATLAB. However, any code written after the `for` and indented to the right of the `for` will be interpreted as Python to be executed within the loop. To start new code out side the loop, you must write your code such that it is no longer indented pas the `for`. A good `for` loop looks as such:
 
 ```python
@@ -58,7 +209,7 @@ for j in range(10):
   print('Iteration has ended') # This is bad because "Iteration has ended" will be printed 10 times
 ```
 
-### `while` Loops
+## `while`
 `while` loops in Python work exactly like in MATLAB, but with similar syntax as a Python `for` loop. A colon `:` is needed after your conditional, and indentation is important to separate code that's executed within the loop and code that's executed outside the loop. Below is what a `while` loop looks like.
 
 ```python
@@ -68,58 +219,9 @@ while x != 10:
   x = x + 1
 ```
 
-### Nested Conditionals and Loops
-Nested conditionals and loops in Python work exactly like they do in MATLAB, but be sure to use correct Python syntax for your loops and conditionals.
+## Nesting
 
-## Arrays and Lists in Python
-Python has no native array type. Instead, it has lists, which are defined using `[ ]`:
-
-```python
-myList = [0, 1, 2, 3]
-```
-
-In order to use arrays, we will utilize the NumPy package, which comes with the Anaconda installation. Like the `math` package, NumPy has to be imported into your code. Typically, we will import it via `aide_design.play` as `np` as you will see in a lot of AguaClara code. To turn my list into an array, I would simply write this code:
-
-```python
-from aide_design.play import*
-myArray = np.array(myList)
-```
-
-To make a 2D array, I can use the same `np.array()` command. Below is an example of how to make a 2D array.
-
-```python
-my2DArray = np.array([[1 ,2, 3], [4, 5, 6], [7, 8, 9]])
-```
-
-If I want to pull out a single row or column from my 2D array, I would do the following:
-
-```python
-my2DArray[:,1] # This will give me the middle column
-
-my2DArray[1,:] # This will give me the middle row
-```
-
-To find the length of a 1D array or size or shape of a 2D array, I can do the following:
-
-```python
-len(myArray) # This tells me the length of myArray
-
-np.size(my2DArray) # This tells me the size of my2DArray
-
-np.shape(my2DArray) # This tells me the dimensions of my2DArray
-```
-
-NumPy arrays also support units, which are mentioned later in this guide. If I wanted to apply units to my array, I would run this code:
-
-```python
-myArrayUnits = myArray * u.m
-```
-
-Say I want an array of a specified size starting from 0, something that would be helpful for generating a plot. I could use `np.arange()` to do this. If I want an array from 0 to 9, or of size 10, I would simply run `np.arange(10)`. I can also specify two bounds and a step size if I want to have even greater control over my array. To do this, I would still use `np.arange()`, but with 3 inputs as such: `np.arange(low, high, step size)`, so `np.arange(0, 1, 0.1)` would give me an array from 0 to, but not including, 1 in 0.1 increments.
-
-NumPy has many capabilities, which I won't be able to discuss in-depth on the Wiki, but [here's](https://www.dataquest.io/blog/numpy-cheat-sheet/) a great guide to learn more about NumPy's power.
-
-## Writing a Function in Python
+# Functions
 During the semester, you may find yourself performing a repetitive calculation for which we don't have a function written in one of the `aide_design` modules. The most efficient way to perform the repetitive calculations is to write a function for it.
 
 These are the important steps to take when writing a function:
