@@ -56,4 +56,4 @@ As the host, your collaborators can't see your Project pane or the files in it w
 
 As a guest, you'll need your host to open any files that you want to edit.
 
-Much like with Google Docs, you'll see differently colored cursors for each person that you're working with. Clicking on their icon in the bottom right will let you jump to whatever they're working on. 
+Much like with Google Docs, you'll see differently colored cursors for each person that you're working with. Clicking on their icon in the bottom right will let you jump to whatever they're working on.
