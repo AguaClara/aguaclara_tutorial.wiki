@@ -1,4 +1,4 @@
-![Teletype Icon](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom/Images/TeletypeIcon.png)
+![Teletype Icon](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom-and-Markdown/Images/TeletypeIcon.png)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -25,7 +25,7 @@
 
 Click on the Teletype icon (a radio tower) in the bottom right. You should see this window:
 
-![Teletype Sign In](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom/Images/TeletypeSignIn.png)
+![Teletype Sign In](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom-and-Markdown/Images/TeletypeSignIn.png)
 
 When you use Teletype for the first time, you'll need to give it access to your Github account:
 
@@ -40,7 +40,7 @@ To collaborate on files, one person has to *host a portal*, then others can *joi
 
 1. In Teletype, click on the "Share" switch. You should see this window:
 
-![Teletype Portal Host](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom/Images/TeletypePortalHost.png)
+![Teletype Portal Host](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown/Images/TeletypePortalHost.png)
 
 2. *Copy* the URL and message it to your collaborators.
 
@@ -50,7 +50,7 @@ As the host, your collaborators can't see your Project pane or the files in it w
 
 1. In Teletype, click on "Join a portal". You should see this window:
 
-![Teletype Join Portal](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom/Images/TeletypeJoinPortal.png)
+![Teletype Join Portal](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown/Images/TeletypeJoinPortal.png)
 
 2. Copy the URL that your host shared, paste it in Teletype, then click "Join".
 
