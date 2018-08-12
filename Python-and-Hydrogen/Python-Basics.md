@@ -1,4 +1,4 @@
-***NOTE: This is not a comprehensive guide to Python!*** We've only put the basics that would be useful in the context of an AguaClara research report. To continue learning Python, review [these external resources](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen#external-resources).
+***NOTE: This is not a comprehensive guide to writing Python code!*** We've only put the basics that would be useful in the context of an AguaClara research report. To continue learning Python, review [these external resources](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen#external-resources).
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -24,7 +24,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Writing Python
+# Writing Python in Atom
 
 Like with Markdown, we'll be using **Atom** to edit Python files:
 
@@ -92,7 +92,7 @@ block comment!
 ## Logic
 
 ```python
->>> True and False # Note that all of these are case-sensitive.
+>>> True and False # Note that all of these words are case-sensitive.
 False
 >>> False or True
 True
@@ -123,10 +123,13 @@ True
 ## Variables
 
 ```python
-variables = 'can store strings'
-or_integers = 5
-or_floats = 2.0
-or_booleans = True
+>>> a_variable = 'can store a string'
+>>> an_integer = 5
+>>> a_float = 2.0
+>>> a_boolean = True
+
+>>> an_integer + a_float
+7.0
 ```
 
 ## Lists
@@ -173,6 +176,8 @@ value
 
 # Conditional Statements and Loops
 
+For this section, pay attention to the indentation of each line!
+
 ## `if elif else`
 
 ```python
@@ -189,69 +194,90 @@ x is exactly 10.
 # What if x was something different?
 
 >>> x = 8
->>> # Pretend the if-elif-else statement is here
+>>> # Pretend the if-elif-else statement is here.
 x is less than 10.
 
 >>> x = 12
->>> # Pretend the if-elif-else statement is here
+>>> # Pretend the if-elif-else statement is here.
 x is greater than 10.
 ```
 
 ## `for`
-Like `if` statements, `for` loops must end with a colon `:` at the end of your header. You must also include an `in` when writing your header. When ending a for loop, you don't need an `end` statement like in MATLAB. However, any code written after the `for` and indented to the right of the `for` will be interpreted as Python to be executed within the loop. To start new code out side the loop, you must write your code such that it is no longer indented pas the `for`. A good `for` loop looks as such:
 
 ```python
-for i in range(10):
-  print('i is now: ', i)
+>>> treatment_methods = ['flocculation', 'sedimentation', 'filtration']
+>>> for process in treatment_methods:
+...     print(process)
+... # "process" can be replaced with any word, and "treatment_method" can be any list.
+flocculation
+sedimentation
+filtration
 
-for j in range(10):
-  print('j is now: ', j)
-  print('Iteration has ended') # This is bad because "Iteration has ended" will be printed 10 times
+>>> for i in range(3):
+...     print(i)
+... # range() starts from 0 and counts up. Note that 3 isn't printed.
+0
+1
+2
+
+>>> for i in range(4, 8):
+...     print(i)
+... # You can also set which number range() starts from.
+4
+5
+6
+7
 ```
 
 ## `while`
-`while` loops in Python work exactly like in MATLAB, but with similar syntax as a Python `for` loop. A colon `:` is needed after your conditional, and indentation is important to separate code that's executed within the loop and code that's executed outside the loop. Below is what a `while` loop looks like.
 
 ```python
-x = 0
-while x != 10:
-  print('x is ', x)
-  x = x + 1
+>>> x = 0
+>>> while x < 3:
+...     print(str(x) + ' is less than 3.') # str() lets you attach numbers to strings.
+...     x += 1 # Shorthand for adding 1 to x (or x = x + 1).
+...
+0 is less than 3.
+1 is less than 3.
+2 is less than 3.
 ```
 
 ## Nesting
 
-# Functions
-During the semester, you may find yourself performing a repetitive calculation for which we don't have a function written in one of the `aide_design` modules. The most efficient way to perform the repetitive calculations is to write a function for it.
-
-These are the important steps to take when writing a function:
-* A function block always starts with `def` followed by the name of your function and parentheses.
-* In your parentheses go your input parameters or arguments.
-* After the parentheses, you must end with a colon `:`.
-* When you start adding to the body of your below your function header, there should be an indentation, which Atom will do for you.
-* A fruitful function, one in which we obtain a useable result, ends with a `return` statement.
-  - An empty `return` statement is the same thing as getting nothing back from your function that you can use later.
-* A good function always describes what it does in good detail.
-  - Your function should always start with a docstring, or `"""` followed by a description of what the function does, and end with `"""`.
-  - Comments using `#` should be used liberally to describe what a line does, and why it's being used.
-
-Say for example I want to write a function to determine the number of moles of an ideal gas given a pressure, volume, and temperature. I can do this in two ways as shown below.
-
 ```python
-def nmoles(P, V, T):
-  """This function takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  P = P * u.atm # Applies units to pressure
-  V = V * u.liter # Applies units to volume
-  T = T * u.kelvin # Applies units to temperature
-  n = (P * V / (u.R * T)).to_base_units() # Calculates the number of moles
-  return n
-
-def nmoles_alt(P, V, T):
-  """This function also takes in values of pressure, temperature, and volume to determine the number of moles of an ideal gas."""
-  P = P * u.atm # Applies units to pressure
-  V = V * u.liter # Applies units to volume
-  T = T * u.kelvin # Applies units to temperature
-  return ((P * V / (u.R * T)).to_base_units())
+>>> for i in range(1, 5):
+...     if i % 2 == 1: # If the remainder of i/2 is 1
+...         print(str(i) + 'is odd.')
+...     else:
+...         print(str(i) + 'is even.')
+... # Pay attention to indents when nesting statements inside of others!
+1 is odd.
+2 is even.
+3 is odd.
+4 is even.
 ```
 
-You might look at the two functions and wonder why you would choose one over the other. They both perform the same calculation and return the same result, so what's the big difference? Mostly it goes down to the complexity of your function. If you have a very long function with lots of calculations, you might opt for the top form as it greatly reduces the clutter in the `return` statement. If you're writing a relatively simple function with one or few calculations, you might be better off with the bottom form as it's slightly more concise. In the end, it's really up to your team's preference as long as you remain consistent.
+# Functions
+
+```python
+>>> def exp(base, exponent):
+...     return base ** exponent
+
+>>> exp(5, 2)
+25
+>>> exp(2, 4) + exp(10, 2)
+116
+>>> print('The volume of the cube is ' + str(exp(3, 3)) + ' inches.')
+The volume of the cube is 27 inches.
+
+>>> def parity(number):
+...     if number % 2 == 1:
+...         print(str(number) + 'is odd.')
+...     else:
+...         print(str(number) + 'is even.')
+
+>>> parity(27)
+27 is odd.
+>>> parity(40)
+40 is even.
+```
