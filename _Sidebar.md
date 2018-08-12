@@ -21,11 +21,11 @@
 <br>
 <details>
   <summary>
-    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom">Atom</a>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown">Atom and Markdown</a>
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Markdown">Markdown</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Markdown-Basics">Markdown Basics</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF">Saving Markdown to PDF</a>
@@ -38,18 +38,7 @@
 <br>
 <details>
   <summary>
-    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github">Git and Github</a>
-  </summary>
-  <ul>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-in-Command-Line">Git in Command Line</a>
-    </li>
-  </ul>
-</details>
-<br>
-<details>
-  <summary>
-    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python">Python</a>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-and-Hydrogen">Python and Hydrogen</a>
   </summary>
   <ul>
     <li>
@@ -66,6 +55,17 @@
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Good-Coding-Practices">Good Coding Practices</a>
+    </li>
+  </ul>
+</details>
+<br>
+<details>
+  <summary>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github">Git and Github</a>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-in-Command-Line">Git in Command Line</a>
     </li>
   </ul>
 </details>
