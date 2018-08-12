@@ -6,11 +6,10 @@
 
 - [What is Teletype?](#what-is-teletype)
   - [Why Teletype instead of Google Docs?](#why-teletype-instead-of-google-docs)
-- [Teletype Basics](#teletype-basics)
-  - [Setting up Teletype](#setting-up-teletype)
-  - [Using Teletype](#using-teletype)
-    - [Hosting a Portal](#hosting-a-portal)
-    - [Joining a  Portal](#joining-a--portal)
+- [Setting up Teletype](#setting-up-teletype)
+- [Using Teletype](#using-teletype)
+  - [Hosting a Portal](#hosting-a-portal)
+  - [Joining a Portal](#joining-a-portal)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
