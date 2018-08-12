@@ -1,4 +1,4 @@
-![Teletype Icon](https://raw.githubusercontent.com/wiki/AguaClara/aguaclara_tutorial/Atom-and-Markdown/Images/TeletypeIcon.png)
+![Teletype Icon](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown/Images/TeletypeIcon.png)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
