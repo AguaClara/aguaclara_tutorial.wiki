@@ -197,7 +197,7 @@ def foo():
 | --- | :---: | ---: |
 | Separate row | entries with | pipes | |
 | Use | colons | for alignment |
-| Left | Center | Right Aligned |
+| Left | Center | Right |
 
 ```
 
@@ -240,8 +240,8 @@ $$ a^2 + b^2 = c^2 $$
 
 Please refer to [this LaTeX tutorial](https://www.latex-tutorial.com/tutorials/amsmath/) to learn how to write equations.
 
-<!-- TODO: Elaborate on writing LaTeX equations. -->
+<!-- TODO: Elaborate on writing LaTeX equations in a separate tutorial. -->
 
 **Now, complete Lesson 1 of the interactive tutorials. It's in the `Interactive-Tutorial-1-Markdown.md` file in your `aguaclara_tutorial` repository.**
 
-**Then, continue with the [Saving Markdown to PDF tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF).**
+**Then, continue with the [Saving Markdown to PDF](https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF) tutorial.**
