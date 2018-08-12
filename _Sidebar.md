@@ -4,7 +4,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software-Tools">Installing Software Tools</a>
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software">Installing Software</a>
   </summary>
   <ul>
     <li>
@@ -13,13 +13,12 @@
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/On-MacOS">On MacOS</a>
     </li>
+    <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials">Interactive Tutorials</a>
+    </li>
   </ul>
 </details>
 <br>
-
-<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials">Interactive Tutorials</a>
-<br>
-
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom">Atom</a>

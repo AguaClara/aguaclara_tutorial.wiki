@@ -1,7 +1,3 @@
-There are a few software tools that you'll need to install before beginning work on AguaClara.
-
-**Go to the installation instructions for [Windows](https://github.com/AguaClara/aguaclara_tutorial/wiki/On-Windows) or [MacOS](https://github.com/AguaClara/aguaclara_tutorial/wiki/On-MacOS) to get started.**
-
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -12,6 +8,8 @@ There are a few software tools that you'll need to install before beginning work
 
 # What do I need to install?
 
+There are a few pieces of software that you'll need to install before beginning work on AguaClara:
+
 - [Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom): for writing code.
   - [Sync Settings](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installation#setting-up-atom-for-aguaclara-development): for making your Atom settings and plug-ins ready for AguaClara development.
 - [Git](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github): for maintaining and uploading your code to github.com.
@@ -20,9 +18,12 @@ There are a few software tools that you'll need to install before beginning work
   - `pip`: for installing Python packages (collections of code with useful functions)
     - The [`aguaclara_research`](https://github.com/AguaClara/aguaclara_research) Python package
     - The [`aide_design`](https://github.com/AguaClara/aide_design.git) Python package
+- [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials): for practice with using these pieces of software.
 
 # Why install these software tools?
 
 **These software tools make it easier for you to conduct research and convey your findings to the rest of the team.**
 
 Computer programming has played a crucial role in the work that AguaClara does, and not just in the Apps & Algorithms teams! Research and fabrication teams benefit greatly from writing simple code to run hydraulic calculations. Furthermore, code is a great way to make your research reports interactive and intuitive. Don't worry if you've never written a line of code before - this tutorial with teach you everything you need to know.
+
+**Now, visit the installation instructions for [Windows](https://github.com/AguaClara/aguaclara_tutorial/wiki/On-Windows) or [MacOS](https://github.com/AguaClara/aguaclara_tutorial/wiki/On-MacOS).**

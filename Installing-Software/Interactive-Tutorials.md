@@ -73,4 +73,6 @@ Now we'll *clone*, or download, the repository that you just forked.
 
 <!-- TODO: Add a screen recording of cloning the repo. -->
 
-**Now, continue with the [Atom tutorial](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom).**
+**Congratulations, you've completed the [Installing Software](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software) section!**
+
+**Now, continue with the [Atom and Markdown](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom-and-Markdown) section.**
