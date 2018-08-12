@@ -42,13 +42,13 @@
   </summary>
   <ul>
     <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Basics">Python-Basics</a>
+    </li>
+    <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Transitioning-from-MATLAB">Transitioning from MATLAB</a>
     </li>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Syntax">Syntax</a>
-    </li>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Packages">Packages</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Packages">Python-Packages</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-Basics">Hydrogen Basics</a>
