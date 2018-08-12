@@ -1,28 +1,14 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Interactive Tutorial](#interactive-tutorial)
-- [Hydrogen for Atom](#hydrogen-for-atom)
-  - [What is Hydrogen and why is it important to us?](#what-is-hydrogen-and-why-is-it-important-to-us)
-- [Using Hydrogen and Markdown in the context of AguaClara](#using-hydrogen-and-markdown-in-the-context-of-aguaclara)
+
 - [How do I write Python code in a `.md` file?](#how-do-i-write-python-code-in-a-md-file)
 - [Running the code with Hydrogen](#running-the-code-with-hydrogen)
   - [`Hydrogen: Run`](#hydrogen-run)
   - [`Hydrogen: Run All` and `Hydrogen: Run All Above`](#hydrogen-run-all-and-hydrogen-run-all-above)
 - [How do I know if my code has been executed by Hydrogen?](#how-do-i-know-if-my-code-has-been-executed-by-hydrogen)
-- [LaTeX formatting in Markdown](#latex-formatting-in-markdown)
-- [What are some resources for Hydrogen in case I get stuck?](#what-are-some-resources-for-hydrogen-in-case-i-get-stuck)
-- [What are some resources to learn about writing in Markdown?](#what-are-some-resources-to-learn-about-writing-in-markdown)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# Hydrogen for Atom
-## What is Hydrogen and why is it important to us?
-Hydrogen is an Atom package that provides an interactive coding environment that supports Python and other Jupyter kernels. It allows you to run code interactively, check data, perform calculation, and make plots similar to Python in Jupyter Notebooks, but through the Atom IDE. One of the main objectives for the switch to Hydrogen and Python is that it makes the work of our research teams more accessible and open-source -- an underlying philosophy of AguaClara. This means that calculations and data manipulation will shift from Mathcad to Python! Hydrogen also allows you to run Python code within any Markdown file.
-
-# Using Hydrogen and Markdown in the context of AguaClara
-AguaClara research teams will be using Hydrogen within Markdown or `.md` files to run Python code just like Jupyter Notebooks. Within these `.md` files, you'll be able to write text, create tables, insert images, and with the help of Hydrogen, perform calculations in Python. Think of this as a merge between the capabilities of Overleaf and Mathcad, but in a user-friendly, open-source format.
 
 # How do I write Python code in a `.md` file?
 Markdown has a wonderfully easy function that enables you to insert blocks of code written in dozens of common programming languages like Python directly into the file itself. To do this, simply type three consecutive backticks/backquotes, that key with the tilda that you probably seldomly use, followed by the name of the programming language you wish to write in. In our case, we'll always use Python. On a new line, you can begin writing your block of code. Once you finish writing your code, make sure to end the block with three more backticks/backquotes on the line below your final line of code. You should end up with something that looks like this:

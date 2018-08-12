@@ -1,18 +1,20 @@
-![](https://www.python.org/static/opengraph-icon-200x200.png)
-
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
 
 - [What is Python?](#what-is-python)
   - [Why Code in Python?](#why-code-in-python)
-- [Learning Python](#learning-python)
-  - [Debugging](#debugging)
-  - [External Resources](#external-resources)
+  - [Learning Python](#learning-python)
+    - [Debugging](#debugging)
+    - [External Resources](#external-resources)
+- [What is Hydrogen?](#what-is-hydrogen)
+  - [Why use Hydrogen?](#why-use-hydrogen)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # What is Python?
+
+![](https://www.python.org/static/opengraph-icon-200x200.png)
 
 **A powerful, yet easy to use, programming language.**
 
@@ -24,13 +26,13 @@ Python is one of the most popular general-purpose programming languages, used by
 
 AguaClara is making the switch from Mathcad to Python in order to keep up with the times and stay true to our open-source philosophy.
 
-# Learning Python
+## Learning Python
 
 **It's okay to feel uncomfortable around a new programming language!**
 
 As long as you've learned how to program before in MATLAB, Java, or any other language, there's very little difference in the overall programming mindset. The only differences that you might find are little nuances in syntax.
 
-## Debugging
+### Debugging
 
 If you run into any errors or bugs while writing Python code, follow these general steps to resolve them:
 
@@ -40,7 +42,7 @@ If you run into any errors or bugs while writing Python code, follow these gener
     - What you're trying to do with the code
 3. ***Ask someone for help.*** Sometimes you may not find the answer online - ask your subteam lead, RA, or someone on Apps & Algorithms for help. Better yet, open an issue on [Github](https://github.com/AguaClara/aguaclara_tutorial/issues/new) or a question on [Stack Overflow](https://stackoverflow.com) so that more people can see it and try to figure it out.
 
-## External Resources
+### External Resources
 
 Apart from these tutorials, there are a number of great resources to learn more about coding in Python on the Internet:
 
@@ -49,3 +51,21 @@ Apart from these tutorials, there are a number of great resources to learn more 
 - [*Think Python*](http://greenteapress.com/thinkpython2/thinkpython2.pdf) is a great, free book that teaches the basics of programming in Python.
 - [Stack Overflow](https://stackoverflow.com) is a community-based website that has millions of questions and answers related to coding.
 - [Code Academy](https://www.codecademy.com/catalog/subject/web-development) and [Learn Python](https://www.learnpython.org) have great interactive tutorials to learn how to code in Python.
+
+# What is Hydrogen?
+
+![](https://i.github-camo.com/9e74bd571d2566963428069319f0db831a0d2463/68747470733a2f2f63646e2e7261776769742e636f6d2f6e7465726163742f687964726f67656e2f31376564613234352f7374617469632f616e696d6174652d6c6f676f2e737667)
+
+**An Atom package that lets you run Python code within Markdown files.**
+
+If you have previous experience with Jupyter Notebooks, you'll find many of the same features with Hydrogen:
+
+- Running code interactively
+- Checking data from experiments
+- Performing calculations
+- Drawing data plots
+
+## Why use Hydrogen?
+
+- Hydrogen allows you to complement the information in your reports with Python code.
+- Hydrogen and Python are open source, fulfilling AguaClara's devotion to open source software.
