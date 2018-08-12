@@ -164,7 +164,7 @@ True
 >>> a_dict['key']
 value
 >>> a_dict['integer']
-1
+5
 
 >>> a_dict['key'] = 'change an entry'
 >>> a_dict
@@ -183,7 +183,7 @@ value
 ...     print('x is less than 10.')
 ... else:
 ...     print('x is exactly 10.')
-... 
+... # elif and else are optional.
 x is exactly 10.
 
 # What if x was something different?
