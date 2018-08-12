@@ -45,7 +45,7 @@ We've omitted an Atom-specific tutorial because it's so easy to use. But if you 
 
 ![](https://www.fullstackpython.com/img/logos/markdown.png)
 
-**A text file format that is easy to use and read.**
+**A text file format that is easy to use and read - perfect for research reports!**
 
 Markdown is derived from **HTML**, which makes up much of the websites you visit on a daily basis. Because of that, Markdown is used to format user-submitted content on many websites, like Github - *you're reading a Markdown file right now!*
 
