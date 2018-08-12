@@ -2,8 +2,6 @@
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki">Home</a>
 
-<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Contributing-to-the-Wiki">Contributing to the Wiki</a>
-
 <details>
   <summary>
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Installing-Software-Tools">Installing Software Tools</a>
@@ -98,6 +96,9 @@
 <br>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Issues">Common Issues</a>
+<br>
+
+<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Contributing-to-the-Wiki">Contributing to the Wiki</a>
 <br>
 
 <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Video-Tutorials">Video Tutorials</a>
