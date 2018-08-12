@@ -31,7 +31,7 @@
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Saving-Markdown-to-PDF">Saving Markdown to PDF</a>
     </li>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype">Teletype</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Teletype-Basics">Teletype Basics</a>
     </li>
   </ul>
 </details>
