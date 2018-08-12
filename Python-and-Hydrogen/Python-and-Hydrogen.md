@@ -70,6 +70,6 @@ If you have previous experience with Jupyter Notebooks, you'll find many of the 
 - Hydrogen allows you to complement the information in your reports with Python code.
 - Hydrogen and Python are open source, fulfilling AguaClara's devotion to open source software.
 
-**If you're new to Python, or would like a refresher, start with the [Writing Python](https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python) tutorial.**
+**If you're new to Python, or would like a refresher, start with the [Writing Python Code](https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python-Code) tutorial.**
 
 **If you have experience with Python, go to the [Python Packages](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Packages) tutorial.**

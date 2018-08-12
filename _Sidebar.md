@@ -42,7 +42,7 @@
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python">Writing Python</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python-Code">Writing Python Code</a>
     </li>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Packages">Python Packages</a>
