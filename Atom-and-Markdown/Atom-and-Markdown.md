@@ -39,7 +39,7 @@ Atom starts out as a blazingly fast text editor with unlimited customization. Be
 - Atom can be automatically customized to be ready for use in AguaClara.
 - Atom lets you collaborate with other team members on the same document in real time, much like with Google Drive.
 
-We've omitted an Atom tutorial because it's so easy to use. But if you want to learn more about Atom, check out the [Atom Flight Manual](http://flight-manual.atom.io/getting-started/sections/why-atom/).
+We've omitted an Atom-specific tutorial because it's so easy to use. But if you want to learn more about Atom, check out the [Atom Flight Manual](http://flight-manual.atom.io/getting-started/sections/why-atom/).
 
 # What is Markdown?
 
