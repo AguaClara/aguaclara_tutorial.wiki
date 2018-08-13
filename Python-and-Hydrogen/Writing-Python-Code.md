@@ -205,10 +205,10 @@ x is greater than 10.
 ## `for`
 
 ```python
->>> treatment_methods = ['flocculation', 'sedimentation', 'filtration']
->>> for process in treatment_methods:
+>>> hydraulic_processes = ['flocculation', 'sedimentation', 'filtration']
+>>> for process in hydraulic_processes:
 ...     print(process)
-... # "process" can be replaced with any word, and "treatment_method" can be any list.
+... # "process" can be replaced with any word, and "hydraulic_processes" can be any list.
 flocculation
 sedimentation
 filtration
