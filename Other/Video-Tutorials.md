@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Video Tutorials](#video-tutorials)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# Video Tutorials
 This page will link you to video tutorials for things like GitHub, Hydrogen, Markdown, and Teletype. If there's a tutorial that you'd like to see become a video, let us know in the issues section of this repository.
 
 * [Setting Up Atom for AguaClara Development](http://autode.sk/2nEmgRS)
