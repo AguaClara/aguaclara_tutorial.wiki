@@ -1,7 +1,8 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+
+- [`python` Command Not Found](#python-command-not-found)
 - [If-Else Statements in Hydrogen](#if-else-statements-in-hydrogen)
 - [Linter/Pycodestyle and Teletype](#linterpycodestyle-and-teletype)
 - [Clone Error Using `https`](#clone-error-using-https)
@@ -9,7 +10,14 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# `python` Command Not Found
+
+If you get an error that the `python` command can't be found in the command line, that means that your command line doesn't know where your Python interpreter is.
+
+Follow the steps for [Windows](https://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/) or [MacOS](https://python-docs.readthedocs.io/en/latest/starting/install3/osx.html) to reinstall Python and add it to your computer's PATH.
+
 # If-Else Statements in Hydrogen
+
 If you are using Hydrogen and are using `Shift + Enter`, `Cmnd + Enter`, or `Cntrl + Enter` to run python code then you may have noticed an error when trying to use if-else statements similar to the one below.
 
 ![IfElseError](https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/IfElse1.png)

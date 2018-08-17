@@ -26,12 +26,12 @@
 
 # Writing Python in Atom
 
-Like with Markdown, we'll be using **Atom** to edit Python files:
+Like with Markdown, we'll be using **Atom** to edit Python files (also known as *scripts*):
 
 1. Open **Atom** and open the `aguaclara_tutorial/` repository folder that you cloned (or any other project folder you have).
 2. Click on one of the `*.py` files in the left Project pane to open it.
 
-All Python files must be **files with the `.py` file extension**.
+All Python scripts must be **files with the `.py` file extension**.
 
 ## How this tutorial works
 
