@@ -74,9 +74,6 @@
     <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Research">Research</a>
   </summary>
   <ul>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA">ProCoDA</a>
-    </li>
     <details>
       <summary> <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeters">Turbidimeters</a>
       </summary>
@@ -92,19 +89,19 @@
         </li>
       </ul>
     </details> 
-  </ul>
-</details>
-<br>
-<details>
-  <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python Code Templates</a>
-  </summary>
-  <br>
-  <ul>
+    <details>
+      <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python Code Templates</a>
+      </summary>
+      <ul>
+        <li>
+          <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Graphing-and-Analyzing-Data">Graphing and Analyzing Data</a>
+        </li>
+      </ul>
+    </details>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Graphing-and-Analyzing-Data">Graphing and Analyzing Data</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA">ProCoDA</a>
     </li>
   </ul>
-</details>
 </details>
 <br>
 
