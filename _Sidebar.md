@@ -77,16 +77,32 @@
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA">ProCoDA</a>
     </li>
+    <details>
+      <summary> <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeters">Turbidimeters</a>
+      </summary>
+      <ul>
+        <li>
+          <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Calibration">Turbidimeter Calibration</a>
+        </li>
+        <li>
+          <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Cleaning">Turbidimeter Cleaning</a>
+        </li>
+        <li>
+          <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Turbidimeter-Problems">Common Turbidimeter Problems</a>
+        </li>
+      </ul>
+    </details> 
+  </ul>
+</details>
+<details>
+  <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python-Code Templates</a>
+  </summary>
+  <ul>
     <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Calibration">Turbidimeter Calibration</a>
-    </li>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeter-Cleaning">Turbidimeter Cleaning</a>
-    </li>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Turbidimeter-Problems">Common Turbidimeter Problems</a>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Graphing-and-Analyzing-Data">Graphing and Analyzing Data</a>
     </li>
   </ul>
+</details>
 </details>
 <br>
 
