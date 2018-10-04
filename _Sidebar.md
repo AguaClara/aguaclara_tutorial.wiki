@@ -94,6 +94,7 @@
     </details> 
   </ul>
 </details>
+<br>
 <details>
   <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python Code Templates</a>
   </summary>
