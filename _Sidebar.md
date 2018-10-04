@@ -95,8 +95,9 @@
   </ul>
 </details>
 <details>
-  <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python-Code Templates</a>
+  <summary><a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates">Python Code Templates</a>
   </summary>
+  <br>
   <ul>
     <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Graphing-and-Analyzing-Data">Graphing and Analyzing Data</a>
