@@ -71,7 +71,7 @@
 <br>
 <details>
   <summary>
-    Research
+    <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Research">Research</a>
   </summary>
   <ul>
     <li>
