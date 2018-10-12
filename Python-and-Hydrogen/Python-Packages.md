@@ -89,7 +89,7 @@ A lot of us are comfortable plotting in Excel or MATLAB, but did you know Python
 
 Using `pandas` to read and use data is relatively simple, and the developers have created nice tutorials on how to use the package [here](http://pandas.pydata.org/pandas-docs/stable/tutorials.html).
 
-Plotting in Python is relatively straight forward. Below is an example of how to plot the entrance length of fully developed flow of water with velocity of 1 m/s at room temperature as a function of pipe diameter, d, using the Blasius Equation:
+Plotting in Python is relatively straightforward. Below is an example of how to plot the entrance length of fully developed flow of water with velocity of 1 m/s at room temperature as a function of pipe diameter, d, using the Blasius Equation:
 
 <img src="https://github.com/AguaClara/aguaclara_tutorial/wiki/Images/BlasiusEq.png"  width=200>
 
