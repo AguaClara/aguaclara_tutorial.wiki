@@ -123,21 +123,21 @@ When I run the above code, I get the following plot:
 ### Load Data from CSV Files
 CSV files are good for transferring and storing data, good for business and data analysis. Pandas is the most popular data manipulation package in Python, and DataFrames are the Panda data type for storing tabular 2D data. To load data from CSV files, one can use the read_csv function in Pandas. 
 
-To start, one must first load the Pandas libraries with alias 'pd'
+To start, one must first load the Pandas libraries with alias 'pd.'
+
+```python
 import pandas as pd 
+```
 
-#Read data from file "filename.csv"
-#Control delimiters, rows, column names with read_csv
-
+Then, one can read data from the file "filename.csv." 
 data = pd.read_csv("filename.csv")
-#Add path to csv file in parentheses 
-#Assign this to variable data
 
-#There are several concepts that are important for understanding CSV files
-#1) Filetypes and file extensions: data is stored in files with different names with different types
-#File is read by file extension: code following dot
+One must add the path to the csv file in parentheses and assign this to the variable data.
 
-#2) CSV is a basic text file and any text editor can open it
+There are several concepts that are important for understanding CSV files:
+1) Filetypes and file extensions: data is stored in files with different names of different types. File is read by file extensions, which is the code following the dot.
+
+2) CSV is a basic text file and any text editor can open it
 #Commas separate different columns and newlines separate rows 
 
 #3) Python looks in current working directory
