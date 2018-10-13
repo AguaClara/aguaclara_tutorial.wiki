@@ -120,6 +120,33 @@ When I run the above code, I get the following plot:
 
 [[/Images/Blasius_Plot.png|PlotExample]]
 
+### Load Data from CSV Files
+CSV files are good for transferring and storing data, good for business and data analysis. Pandas is the most popular data manipulation package in Python, and DataFrames are the Panda data type for storing tabular 2D data. To load data from CSV files, one can use the read_csv function in Pandas. 
+
+To start, one must first load the Pandas libraries with alias 'pd'
+import pandas as pd 
+
+#Read data from file "filename.csv"
+#Control delimiters, rows, column names with read_csv
+
+data = pd.read_csv("filename.csv")
+#Add path to csv file in parentheses 
+#Assign this to variable data
+
+#There are several concepts that are important for understanding CSV files
+#1) Filetypes and file extensions: data is stored in files with different names with different types
+#File is read by file extension: code following dot
+
+#2) CSV is a basic text file and any text editor can open it
+#Commas separate different columns and newlines separate rows 
+
+#3) Python looks in current working directory
+#Use relative paths: start at current working directory
+
+# Possible Errors
+#1. File Not Found: path setup, current directory, or file name confusion
+#2. Unicode Decode: 
+
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
