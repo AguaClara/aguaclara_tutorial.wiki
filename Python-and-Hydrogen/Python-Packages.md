@@ -137,15 +137,14 @@ One must add the path to the csv file in parentheses and assign this to the vari
 There are several concepts that are important for understanding CSV files:
 1) Filetypes and file extensions: data is stored in files with different names of different types. File is read by file extensions, which is the code following the dot.
 
-2) CSV is a basic text file and any text editor can open it
-#Commas separate different columns and newlines separate rows 
+2) CSV is a basic text file and any text editor can open it. Commas separate different columns and newlines separate rows. 
 
-#3) Python looks in current working directory
-#Use relative paths: start at current working directory
+3) Python looks in current working directory. Using relative paths is more common, which means starting at the current working directory until ending at the desired file location.
 
-# Possible Errors
-#1. File Not Found: path setup, current directory, or file name confusion
-#2. Unicode Decode: 
+Possible Errors
+1. File Not Found: path setup, current directory, or file name confusion
+2. Unicode Decode: not specifying encoding which happens with non-standard characters
+3. Parse Error: data format. If one adds the parameter engine='python', the data reading function is slower but more stable.
 
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
