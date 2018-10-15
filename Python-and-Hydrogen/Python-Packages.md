@@ -146,6 +146,26 @@ Possible Errors
 2. Unicode Decode: not specifying encoding which happens with non-standard characters
 3. Parse Error: data format. If one adds the parameter engine='python', the data reading function is slower but more stable.
 
+### Helpful Pandas Functions
+
+## Boolean Indexing
+This would filter values of a column based on conditions from another set of columns. The conditions would be true or false. 
+
+```python
+data.loc[(data["Column 1"]=="Condition 1") & (data["Column 2"]=="Condition 2") & (data["Column 3"]=="Condition 3"), [Column 1, Column 2, Column 3]]
+```
+## Apply Function
+Returns some value after passing each row/column of a data frame with some function. Very common for playing with data and creating new variables.
+
+```python
+#Applying per column
+data.apply(function, axis=0) #axis=0 defines that function is to be applied to each column
+
+#Applying per row
+data.apply(function, axis=1) #axis=1 defines that function is to be applied on each row
+#use .head() after axis=#)
+```
+
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
