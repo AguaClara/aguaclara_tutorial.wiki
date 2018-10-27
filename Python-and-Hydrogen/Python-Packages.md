@@ -163,9 +163,64 @@ data.apply(function, axis=0) #axis=0 defines that function is to be applied to e
 
 #Applying per row
 data.apply(function, axis=1) #axis=1 defines that function is to be applied on each row
-#use .head() after axis=#)
+#use .head() after axis=#) if there are many rows
 ```
 
+## Input Missing Files
+Can update missing values with mean/mode/median of the column. In this example we will use mode.
+
+To find the mode you first need to import a function to determine the mode.
+```python
+from scipy.stats import mode
+mode(data['Column name'])
+```
+This will return both the mode and count. Mode can be an array since there can be multiple values with high frequency. We take the first one by default:
+```python
+mode(data['Gender']).mode[0]
+```
+This function is everything integrated together:
+```python
+data['Column name'].fillna(mode(data['Column name']).mode[0], inplace=True)
+data['Column name 2'].fillna(mode(data['Column name 2']).mode[0], inplace=True)
+data['Column name 3'].fillna(mode(data['Column name 3']).mode[0], inplace=True)
+
+#To check missing values to confirm:
+print data.apply(num_missing, axis=0)
+```
+
+## Pivot Table
+Input missing values.
+```python
+impute_grps = data.pivot_table(values=["Column 1"], index=["Group 1"], index=["Group 2", "Group 3", "Group 4"], aggfunc=np.mean)
+print impute_grps
+```
+
+## Multi-Indexing
+One index can be a combination of several values, and it helps to perform operations really fast. 
+```python
+for i, row in data.loc[data['Column 1'].isnull(),:].iterrows():
+   ind = tuple([row['Group 1'], row['Group 2'], row['Group 3']])
+   data.loc[i, 'Column 1'] = impute_grps.loc[ind].values[0]
+
+```
+It requires a tuple to hav ea loc statement. The values[0] suffix is required because by default, the answer returned would not match with the answer that you are looking for.
+
+## Crosstab
+Gets an initial "feel," or view, of the data. Can validate some basic hypothesis. 
+```python
+pd.crosstab(data["Column 1"], data["Column 2"], margins=True)
+```
+You can also use percentages instead of absolute numbers to make quick insights by the apply function. 
+```python
+def percConvert(ser):
+   return ser/float(ser[-1])
+   pd.crosstab(data["Column 1"], data["Column 2"], margins=True).apply(percConvert, axis=1)
+```
+
+## Merge DataFrames
+Need to collate information from different sources.
+```python
+data = pd.DataFrame([#1, #2, #3], index=['Column 1', 'Column 2', 'Column 3'], columns=['
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
