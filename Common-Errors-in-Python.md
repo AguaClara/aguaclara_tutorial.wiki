@@ -76,6 +76,7 @@ What may help: call the type() function on an object
 - Code calls a function before it's defined
 - Tries to print a single word and forgot the quotes
 
+For example, try to print variable name hello in this file:
 ```python
 Traceback (most recent call last):
   File ".../filename.py", line 7, in main()
@@ -106,3 +107,6 @@ Traceback (most recent call last):
 KeyError: 4
 ```
 Reasoning: keys at index 1 and 3 exist so the respective values for those keys are displayed. Key 4 does not exist.
+
+## If you don't get an error while running the code...
+#### hi
