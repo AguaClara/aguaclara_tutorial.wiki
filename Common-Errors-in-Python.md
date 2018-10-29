@@ -12,18 +12,24 @@ AttributeError: 'int' object has no attribute 'append'
 ```
 Reasoning: different object types have different attributes. For example, lists have insert, remove, and sort, etc. However, not all objects have these attributes. So if we try to access attributes on an object type that does not have these attributes, we may run into an error. Above, we use append on an integer and receive an AttributeError because integer types do not have that attribute. 
 
+What may help: calling the help() method on a type object returns what attributes are possible for that type. 
+```python
+>>> help(list)
+```
+
 ### Syntax Error
 Made a typo, such as:
 - Forgot quotes around a string
 - Forgot a colon at the end of a def/if/for line
 - Different number of open and close brackets in a statement
+For example:
 ```python
 whille x%2 == 0:
     print('You have entered an even number.')
 else:
     print('You have entered an odd number.')
 ```
-Since the keyword *whille* is misspelled, the python interpreter will give the following error: 
+Since the keyword **whille** is misspelled, the python interpreter will give the following error: 
 ```python
 File "filename.py", line 1
   whille x%2 == 0:
@@ -31,25 +37,72 @@ File "filename.py", line 1
 SyntaxError: invalid syntax
 ```
 ### Type Error
-Used an operator on the wrong type of objects
-Object which you think has a value is actually None
-Used non-integer numbers in a list slice 
-Called a method or function with the wrong number or type of arguments 
-
+- Used an operator on the wrong type of objects
+- Object which you think has a value is actually None
+- Used non-integer numbers in a list slice 
+- Called a method or function with the wrong number or type of arguments 
+Example for using an operator on incompatible types:
+```python
+>>> 2 + "two"
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: unsupported operand type(s) for +:
+'int' and 'str'
+```
+Reasoning: plus operator (+) expects two numeric parameters. One parameter was the incorrect type.
+Example for doing something incorrectly with a type:
+```python
+>>> Number = 20
+>>> Number[1]
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: 'int' object is not subscriptable
+```
+Reasoning: can't access int type objects by index like with list, tuple, and string type objects. 
 ### Indentation Error
 Used a mixture of tabs and spaces
 Haven't indented all lines in a block equally
 
+What may help: call the type() function on an object
+```python
+>>> type("lovely")
+<type 'str'>
+```
 ### Name Error
-Misspelled variable function or method name 
-Forgotten to import a module
-Forgotten to define a variable
-Uses a variable outside scope of where it's defined
-Code calls a function before it's defined
-Tries to print a single word and forgot the quotes
+- Misspelled variable function or method name 
+- Forgotten to import a module
+- Forgotten to define a variable
+- Uses a variable outside scope of where it's defined
+- Code calls a function before it's defined
+- Tries to print a single word and forgot the quotes
+
+```python
+Traceback (most recent call last):
+  File ".../filename.py", line 7, in main()
+  File ".../filename.py", line 5, in main
+    print hello
+NameError: global name 'hello' is not defined
+```
+Reasoning: the first part tells you what file had the error. In the example above, the file is filename.py and the error occurs on line 7. The next line shows the actual line of code where the error occurred, which executes the main() function. Then the next two lines say that the error occurred on line 5, within main, and that the line with the error is print hello. The error is that the global name 'hello' is not defined, which means that Python tried to use the variable name hello but it hasn't been defined at this point.
 
 ### IO Error
-Tries to open a file that doesn't exist
+Tries to open a file that doesn't exist. Make sure the file in question exists and the file path is correct. The file path can be found in Folders. 
 
 ### Key Error
-Tries to look up a key that doesn't exist in a dict 
+Tries to look up a key that doesn't exist in a dict.
+One example is making this simple dictionary: 
+```python
+a_dict = {1:'Hello', 2:'World', 3:'Python}
+```
+
+Try accessing the values by keys:
+```python
+>>> a_dict[1]
+'Hello'
+>>> a_dict[4]
+Traceback (most recent call last):
+  File "filename.py", line 1, in <module>
+    a_dict[4]
+KeyError: 4
+```
+Reasoning: keys at index 1 and 3 exist so the respective values for those keys are displayed. Key 4 does not exist.
