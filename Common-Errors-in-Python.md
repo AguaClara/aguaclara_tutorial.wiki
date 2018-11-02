@@ -110,8 +110,49 @@ Reasoning: keys at index 1 and 3 exist so the respective values for those keys a
 
 # If you don't get an error while running the code...
 ## If the code uses if statements:
-Two number which should be equal are not
+Two number which should be equal are not.
+For example: compare a number with a string representation of that number.
 ```python
 if 3=='3':
 ```
+A complex condition is not giving the expected result.
+For example: the order of precedence in the condition is ambiguous, so it is important to add some parentheses. Like, in PEMDAS, if there is an addition operator before a multiplication operator, one would need some parentheses. 
 
+## If the code uses loops:
+### List only has one value 
+For example: you defined the list inside the loop, so you should move it outside.
+```python
+for x in newlist:
+   newlist = [0, 1, 2]
+```
+
+If the list originally only has one value:
+```python
+newlist = [0]
+for x in newlist:
+   ## do something to the list
+```
+
+### Loop that uses the range function misses the last value
+Remember that the range function uses size, which starts at 1, but index starts at 0.
+For example, if you wanted to print numbers between 1 and 5, since index starts at 0, you would not be able to do range(5):
+```python
+>>> for i in range(5):
+...     print(i)
+0
+1
+2
+3
+4
+```
+You would have to do range(1, 6):
+```python
+>>> for i in range(1, 6):
+...     print(i)
+1 
+2 
+3 
+4
+5
+```
+Also remember that for index, the last number is omitted.
