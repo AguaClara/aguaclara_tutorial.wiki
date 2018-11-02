@@ -50,6 +50,9 @@
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Packages">Python Packages</a>
     </li>
     <li>
+      <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Common-Errors-in-Python">Common Errors in Python</a>
+    </li>
+    <li>
       <a href="https://github.com/AguaClara/aguaclara_tutorial/wiki/Hydrogen-Basics">Hydrogen Basics</a>
     </li>
     <li>
