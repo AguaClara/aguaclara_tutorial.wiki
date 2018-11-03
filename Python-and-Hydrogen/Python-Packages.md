@@ -146,15 +146,15 @@ Possible Errors
 2. Unicode Decode: not specifying encoding which happens with non-standard characters
 3. Parse Error: data format. If one adds the parameter engine='python', the data reading function is slower but more stable.
 
-### Helpful Pandas Functions
+## Helpful Pandas Functions
 
-## Boolean Indexing
+### Boolean Indexing
 This would filter values of a column based on conditions from another set of columns. The conditions would be true or false. 
 
 ```python
 data.loc[(data["Column 1"]=="Condition 1") & (data["Column 2"]=="Condition 2") & (data["Column 3"]=="Condition 3"), [Column 1, Column 2, Column 3]]
 ```
-## Apply Function
+### Apply Function
 Returns some value after passing each row/column of a data frame with some function. Very common for playing with data and creating new variables.
 
 ```python
@@ -166,7 +166,7 @@ data.apply(function, axis=1) #axis=1 defines that function is to be applied on e
 #use .head() after axis=#) if there are many rows
 ```
 
-## Input Missing Files
+### Input Missing Files
 Can update missing values with mean/mode/median of the column. In this example we will use mode.
 
 To find the mode you first need to import a function to determine the mode.
@@ -188,14 +188,14 @@ data['Column name 3'].fillna(mode(data['Column name 3']).mode[0], inplace=True)
 print data.apply(num_missing, axis=0)
 ```
 
-## Pivot Table
+### Pivot Table
 Input missing values.
 ```python
 impute_grps = data.pivot_table(values=["Column 1"], index=["Group 1"], index=["Group 2", "Group 3", "Group 4"], aggfunc=np.mean)
 print impute_grps
 ```
 
-## Multi-Indexing
+### Multi-Indexing
 One index can be a combination of several values, and it helps to perform operations really fast. 
 ```python
 for i, row in data.loc[data['Column 1'].isnull(),:].iterrows():
@@ -205,7 +205,7 @@ for i, row in data.loc[data['Column 1'].isnull(),:].iterrows():
 ```
 It requires a tuple to hav ea loc statement. The values[0] suffix is required because by default, the answer returned would not match with the answer that you are looking for.
 
-## Crosstab
+### Crosstab
 Gets an initial "feel," or view, of the data. Can validate some basic hypothesis. 
 ```python
 pd.crosstab(data["Column 1"], data["Column 2"], margins=True)
@@ -217,10 +217,59 @@ def percConvert(ser):
    pd.crosstab(data["Column 1"], data["Column 2"], margins=True).apply(percConvert, axis=1)
 ```
 
-## Merge DataFrames
+### Merge DataFrames
 Need to collate information from different sources.
+```python 
+data = pd.DataFrame([#1, #2, #3], index=['Type 1', 'Type 2', 'Type 3'], columns=['factors'])
+data
+```
+
+Now can merge this information with the original dataframe as:
 ```python
-data = pd.DataFrame([#1, #2, #3], index=['Column 1', 'Column 2', 'Column 3'], columns=['
+data_merged = data.merge(right=certain_factors, how='inner', left_on='Columns', right_index=True, sort=False)
+data_merged.pivot_table(values='subject', index=['Columns', 'factors'], aggfunc=len)
+```
+The pivot table validates successful merge operation. The 'values' argument is irrelevant here because we are counting the values.
+
+### Sorting DataFrames
+Pandas allow easy sorting based on multiple columns, as shown here:
+```python
+data_sorted = data.sort_values(['Column 1', 'Column 2'], ascending=False)
+data_sorted[['Column 1', 'Column 2']].head(10)
+```
+
+### Plotting (Boxplot & Histogram)
+Boxplots and histograms can be directly plotted in Pandas, so calling matplotlib separately is unnecessary. It is just a one-line command. An example is comparing the distribution of the two columns:
+```python
+import matplotlib.pyplot as plt
+%matplotlib inline
+data.boxplot(column="Column 1", by="Column 2")
+```
+```python
+data.hist(column="Column 1", by="Column 2",bins=30)
+```
+
+### Cut function for binning
+Numerical values can make more sense if clustered together. Modeling this way is more intuitive and will avoid overfitting. This is a simple function which can be reused for binning any variable pretty easily:
+```python
+def binning(col, cut_points, labels=None):
+  #Define min and max values:
+  minval = col.min()
+  maxval = col.max()
+
+  #create list by adding min and max to cut_points
+  break_points = [minval] + cut_points + [maxval]
+
+  #if no labels provided, use default labels 0 ... (n-1)
+  if not labels:
+     labels = range(len(cut_points)+1)
+
+  #Binning using cut function of pandas
+  colBin = pd.cut(col,bins=break_points,labels=labels,
+  include_lowest=True)
+
+```
+
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
