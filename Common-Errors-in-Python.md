@@ -156,3 +156,25 @@ You would have to do range(1, 6):
 5
 ```
 Also remember that for index, the last number is omitted.
+
+## If the code doesn't have for loops or if statements:
+### A variable that should have a value does not
+You are storing the return value of a function which changes the variable itself:
+```python
+def no_return(x, y):
+    c = x + y
+
+res = no_return(4, 5)
+print(res)
+```
+None will be printed, because in the function body, there is no return statement. 
+
+A return statement is needed in the function body.
+```python
+def empty_return(x, y):
+    c = x + y
+    return c
+
+res = return_sum(4, 5)
+print(res)
+```
