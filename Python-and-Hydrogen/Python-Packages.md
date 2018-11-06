@@ -267,9 +267,38 @@ def binning(col, cut_points, labels=None):
   #Binning using cut function of pandas
   colBin = pd.cut(col,bins=break_points,labels=labels,
   include_lowest=True)
-
+  return colBin
 ```
 
+### Coding nominal data
+Sometimes it is necessary to modify nominal variable categories. This may be because of:
+* Algorithms like Logistic Regression needing all inputs to be numeric, so nominal variables are usually coded as 0, 1...(n-1)
+* Category may be represented in two ways. For example, temperature might be recorded as "High," "medium," "low," "H," "Low." "High" and "H" are the same category, and "low" and "Low" are, but python would read them as different
+* Some categories may have low frequencies so one should combine them
+```python
+#Replace function
+def coding(col, codeDict):
+  colCoded = pd.Series(col, copy=True_
+  for key, value in codeDict.items():
+    colCoded.replace(key, value, inplace=True)
+  return colCoded
+
+#Coding Status as Y=1, N=0:
+print 'Before Coding:'
+print pd.value_counts(data["Status"])
+data["Status"] = coding(data["Status"], {'N':0, 'Y':1})
+print '\nAfter Coding:'
+print pd.value_counts(data["Status_Coded"])
+```
+
+### Iterating over rows of a dataframe 
+Though this operation isn't frequently used, there are times when you may have to iterate through all rows using a for loop. For example, a common problem is treating variables incorrectly in Python. Usually, this happens when: nominal variables with numeric categories are treated as numerical, or numeric variables with characters entered in one of the rows because of a data error are considered categorical.
+
+It's usually a good idea to manually define column types. If we check current data types of all columns: 
+```python
+data.dtypes
+```
+The next syrreate a 
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
