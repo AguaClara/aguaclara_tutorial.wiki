@@ -298,7 +298,7 @@ It's usually a good idea to manually define column types. If we check current da
 ```python
 data.dtypes
 ```
-The next syrreate a 
+
 ### Functions Within `matplotlib.plt`
 * `plt.plot()`
   - This function takes in x values (typically an array), y values (sometimes an array or sometimes a function), a plot type (usually `'.'` for dots and `'-'` for smooth) to generate a plot, and label (a string that identifies the name of your plot).
