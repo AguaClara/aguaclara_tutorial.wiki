@@ -1,7 +1,8 @@
 # Syntax Errors
 ## If you get an error when you run the code...
 ### Attribute Error
-Call a method on wrong type of object. 
+This occurs if you call a method on the wrong type of object. 
+
 Example:
 ```python
 >>> number = 8
@@ -10,7 +11,7 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 AttributeError: 'int' object has no attribute 'append'
 ```
-Reasoning: different object types have different attributes. For example, lists have insert, remove, and sort, etc. However, not all objects have these attributes. So if we try to access attributes on an object type that does not have these attributes, we may run into an error. Above, we use append on an integer and receive an AttributeError because integer types do not have that attribute. 
+Reasoning: different object types have different attributes, including functions you can perform on them. For example, lists have insert(), remove(), and sort(), etc. However, not all objects have these attributes. So if we try to access attributes on an object type that does not have these attributes, we may run into an error. Above, we use append on an integer and receive an AttributeError because integer types do not have that attribute. 
 
 What may help: calling the help() method on a type object returns what attributes are possible for that type. 
 ```python
@@ -20,16 +21,15 @@ What may help: calling the help() method on a type object returns what attribute
 ### Syntax Error
 Made a typo, such as:
 - Forgot quotes around a string
-- Forgot a colon at the end of a def/if/for line
+- Forgot a colon at the end of a `def`/`if`/`for` line
 - Different number of open and close brackets in a statement
+
 For example:
 ```python
 whille x%2 == 0:
     print('You have entered an even number.')
-else:
-    print('You have entered an odd number.')
 ```
-Since the keyword **whille** is misspelled, the python interpreter will give the following error: 
+Since the keyword **whille** is misspelled, the python interpreter will give the following error. Python often points to the first character after the actual syntax error. As seen below, the error is in the word "while", not the variable x.
 ```python
 File "filename.py", line 1
   whille x%2 == 0:
@@ -37,11 +37,12 @@ File "filename.py", line 1
 SyntaxError: invalid syntax
 ```
 ### Type Error
-- Used an operator on the wrong type of objects
 - Object which you think has a value is actually None
 - Used non-integer numbers in a list slice 
 - Called a method or function with the wrong number or type of arguments 
-Example for using an operator on incompatible types:
+- Used an operator on the wrong type of objects
+
+Two examples of the last type of TypeError are shown below:
 ```python
 >>> 2 + "two"
 Traceback (most recent call last):
@@ -50,7 +51,7 @@ TypeError: unsupported operand type(s) for +:
 'int' and 'str'
 ```
 Reasoning: plus operator (+) expects two numeric parameters. One parameter was the incorrect type.
-Example for doing something incorrectly with a type:
+
 ```python
 >>> Number = 20
 >>> Number[1]
@@ -59,15 +60,23 @@ Traceback (most recent call last):
 TypeError: 'int' object is not subscriptable
 ```
 Reasoning: can't access int type objects by index like with list, tuple, and string type objects. 
-### Indentation Error
-Used a mixture of tabs and spaces
-Haven't indented all lines in a block equally
 
-What may help: call the type() function on an object
+Something that might help troubleshoot a TypeError is calling the type() function on an object.
 ```python
 >>> type("lovely")
 <type 'str'>
 ```
+
+### Indentation Error
+This happens if you use a mixture of tabs and spaces when trying to indent your lines, or if you haven't indented all lines in a block equally. Also, python is whitespace-sensitive, so you must indent lines in an `if` statement or a `for` loop to show they are in the body.
+
+<!--```python
+x = 2
+if x%2 == 0:
+   even = True
+print(even)
+```-->
+
 ### Name Error
 - Misspelled variable function or method name 
 - Forgotten to import a module
