@@ -21,6 +21,7 @@
   - [`while`](#while)
   - [Nesting](#nesting)
 - [Functions](#functions)
+  - [Scope](#scope)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -281,6 +282,9 @@ The volume of the cube is 27 inches.
 >>> parity(40)
 40 is even.
 ```
+
+## Scope
+To Do.
 
 **Now, complete Lesson 2 of the interactive tutorials. It's in the `Interactive-Tutorial-2-Python-Basics.py` file in your `aguaclara_tutorial` repository.**
 
