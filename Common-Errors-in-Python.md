@@ -70,18 +70,22 @@ Something that might help troubleshoot a TypeError is calling the type() functio
 ### Indentation Error
 This happens if you use a mixture of tabs and spaces when trying to indent your lines, or if you haven't indented all lines in a block equally. Also, python is whitespace-sensitive, so you must indent lines in an `if` statement or a `for` loop to show they are in the body.
 
-<!--```python
+```python
 x = 2
 if x%2 == 0:
-   even = True
-print(even)
-```-->
+print("even")
+
+File "<stdin>", line 2
+  print("even")
+      ^
+IndentationError: expected an indented block
+```
 
 ### Name Error
 - Misspelled variable function or method name 
 - Forgotten to import a module
 - Forgotten to define a variable
-- Uses a variable outside scope of where it's defined
+- Uses a variable outside scope of where it's defined *See ![scope](https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python-Code#scope) in Writing Python Code 
 - Code calls a function before it's defined
 - Tries to print a single word and forgot the quotes
 
