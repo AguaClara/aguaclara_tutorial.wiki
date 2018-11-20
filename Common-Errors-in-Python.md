@@ -1,5 +1,6 @@
 # Syntax Errors
 ## If you get an error when you run the code...
+## 
 ### Attribute Error
 This occurs if you call a method on the wrong type of object. 
 
@@ -85,15 +86,12 @@ IndentationError: expected an indented block
 - Misspelled variable function or method name 
 - Forgotten to import a module
 - Forgotten to define a variable
-- Uses a variable outside scope of where it's defined *See ![scope](https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python-Code#scope) in Writing Python Code 
+- Uses a variable outside scope of where it's defined (See [Scope](https://github.com/AguaClara/aguaclara_tutorial/wiki/Writing-Python-Code#scope) in Writing Python Code) 
 - Code calls a function before it's defined
 - Tries to print a single word and forgot the quotes
 
-For example, try to print variable name hello in this file:
+For example, try to print variable name `hello` in this file:
 ```python
-Traceback (most recent call last):
-  File ".../filename.py", line 7, in main()
-  File ".../filename.py", line 5, in main
     print hello
 NameError: global name 'hello' is not defined
 ```
