@@ -16,8 +16,7 @@ There are a few pieces of software that you'll need to install before beginning 
 - [Anaconda](https://www.anaconda.com/download/#linux): for installing/maintaining Python and its packages.
   - [Python](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python): for running your code.
   - `pip`: for installing Python packages (collections of code with useful functions)
-    - The [`aguaclara_research`](https://github.com/AguaClara/aguaclara_research) Python package
-    - The [`aide_design`](https://github.com/AguaClara/aide_design.git) Python package
+    - The [`aguaclara`](https://github.com/AguaClara/aguaclara) Python package
 - [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/wiki/Interactive-Tutorials): for practice with using these pieces of software.
 
 # Why install these software tools?
