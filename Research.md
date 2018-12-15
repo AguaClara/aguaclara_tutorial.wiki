@@ -7,4 +7,4 @@ For information and tutorials specific to individual research or fabrication tea
 Table of Contents:
 - [Turbidimeters](https://github.com/AguaClara/aguaclara_tutorial/wiki/Turbidimeters)
 - [Python Code Templates](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python-Code-Templates)
-- [ProCoDA](https://github.com/AguaClara/aguaclara_tutorial/wiki/ProCoDA)
+- [ProCoDA](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html)
