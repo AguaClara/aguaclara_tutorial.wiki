@@ -11,7 +11,7 @@
 There are a few pieces of software that you'll need to install before beginning work on AguaClara:
 
 - [Atom](https://github.com/AguaClara/aguaclara_tutorial/wiki/Atom): for writing code.
-  - [Sync Settings](https://github.com/AguaClara/aguaclara_tutorial/wiki/Installation#setting-up-atom-for-aguaclara-development): for making your Atom settings and plug-ins ready for AguaClara development.
+  - Sync Settings: for making your Atom settings and plug-ins ready for AguaClara development.
 - [Git](https://github.com/AguaClara/aguaclara_tutorial/wiki/Git-and-Github): for maintaining and uploading your code to github.com.
 - [Anaconda](https://www.anaconda.com/download/#linux): for installing/maintaining Python and its packages.
   - [Python](https://github.com/AguaClara/aguaclara_tutorial/wiki/Python): for running your code.
