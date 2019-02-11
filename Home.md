@@ -1,6 +1,6 @@
 # Welcome to the AguaClara Tutorial Wiki!
 
-## ATTENTION: As of 2019, the AguaClara Tutorial Wiki has been moved to its own website, found at: https://aguaclara.github.io/aguaclara_tutorial/index.html.
+## ATTENTION: As of 2019, the AguaClara Tutorial Wiki has been moved to its own website, found [here](https://aguaclara.github.io/aguaclara_tutorial/index.html).
 **The old tutorials will remain in this wiki, but new tutorials will be added to the website only.**
 
 Here, you will find useful tutorials on Atom, Git and Github, Python, and other software tools used in AguaClara. All of these tutorials are meant to give you a basic understanding of these software tools, and how to best use them for your work.
